@@ -46,7 +46,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.6,
-      "opiniones": 3645
+      "opiniones": 3645,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Zaca%2C%20Real%20Sitio%20de%20San%20Ildefonso%20Segovia",
@@ -59,7 +60,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 9.1,
-      "opiniones": 1165
+      "opiniones": 1165,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Reina%20XIV%2C%20Real%20Sitio%20de%20San%20Ildefonso%20Segovia",
@@ -72,7 +74,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.9,
-      "opiniones": 1365
+      "opiniones": 1365,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Fundici%C3%B3n%2C%20Real%20Sitio%20de%20San%20Ildefonso%20Segovia",
@@ -100,7 +103,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.7,
-      "opiniones": null
+      "opiniones": null,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Fog%C3%B3n%20del%20Valle%2C%20Benasque%20Huesca",
@@ -113,7 +117,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.6,
-      "opiniones": null
+      "opiniones": null,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Borda%20del%20Mast%C3%ADn%2C%20Benasque%20Huesca",
@@ -126,7 +131,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.5,
-      "opiniones": null
+      "opiniones": null,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Veedor%20de%20Viandas%2C%20Benasque%20Huesca",
@@ -154,7 +160,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 3725
+      "opiniones": 3725,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Corral%20del%20Casta%C3%B1o%2C%20Capileira%20Granada",
@@ -167,7 +174,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.6,
-      "opiniones": 1008
+      "opiniones": 1008,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Bar%20El%20Tinao%2C%20Capileira%20Granada",
@@ -180,7 +188,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.9,
-      "opiniones": 3008
+      "opiniones": 3008,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20Joaqu%C3%ADn%2C%20Trev%C3%A9lez%20Granada",
@@ -193,7 +202,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.9,
-      "opiniones": 1877
+      "opiniones": 1877,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20Haraicel%2C%20Trev%C3%A9lez%20Granada",
@@ -219,18 +229,22 @@
      "localidad": "Riaza",
      "destaca": "Lechazo asado en horno de leña",
      "valoracion": {
-      "fuente": "El Cronista (reportaje)"
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 849,
+      "consultado": "2026-12"
      },
      "web": "https://restaurantedecasa.com",
      "mapa": "https://www.google.com/maps/search/?api=1&query=DeCasa%2C%20Riaza%20Segovia",
-     "fuente": "https://www.cronista.com/espana/viajes-recetas/donde-comer-en-riaza-el-restaurante-parrilla-que-ofrece-uno-de-los-mejores-lechazos-asados-de-castilla-y-leon"
+     "fuente": "https://gastroranking.es/r/restaurante-decasa_209157/"
     },
     {
      "nombre": "La Fragua",
      "localidad": "Campillo de Ranas",
      "destaca": "Cabrito y cordero asados, sopa castellana",
      "valoracion": {
-      "fuente": "Casa Coche Curro (guía)"
+      "fuente": "Casa Coche Curro (guía)",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Fragua%2C%20Campillo%20de%20Ranas%20Guadalajara",
@@ -241,7 +255,8 @@
      "localidad": "Majaelrayo",
      "destaca": "Cabrito asado y cocina casera",
      "valoracion": {
-      "fuente": "Casa Coche Curro (guía)"
+      "fuente": "Casa Coche Curro (guía)",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20Jabal%C3%AD%2C%20Majaelrayo%20Guadalajara",
@@ -269,7 +284,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.5,
-      "opiniones": 278
+      "opiniones": 278,
+      "consultado": "2026-12"
      },
      "web": "https://virosvallferrera.cat/es",
      "mapa": "https://www.google.com/maps/search/?api=1&query=Refugi%20Gall%20Fer%2C%20Alins%20Lleida",
@@ -282,7 +298,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.4,
-      "opiniones": 482
+      "opiniones": 482,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Hostal%20Restaurant%20Noguera%2C%20Llavors%C3%AD%20Lleida",
@@ -295,7 +312,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 7.5,
-      "opiniones": 1207
+      "opiniones": 1207,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Riberies%2C%20Llavors%C3%AD%20Lleida",
@@ -325,7 +343,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.3,
-      "opiniones": 2026
+      "opiniones": 2026,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Venta%20de%20Juan%20Pinto%2C%20Isaba%20Navarra",
@@ -338,7 +357,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 1186
+      "opiniones": 1186,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Tapia%2C%20Isaba%20Navarra",
@@ -351,7 +371,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 7.9,
-      "opiniones": 1506
+      "opiniones": 1506,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Borda%20Chiquin%2C%20Ans%C3%B3%20Huesca",
@@ -364,7 +385,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 1457
+      "opiniones": 1457,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Berari%2C%20Ans%C3%B3%20Huesca",
@@ -392,7 +414,8 @@
      "localidad": "Puebla de Sanabria",
      "destaca": "Chuletón de ternera de Sanabria a la brasa",
      "valoracion": {
-      "fuente": "Sensación Rural (guía)"
+      "fuente": "Sensación Rural (guía)",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Asador%20Casa%20Paca%2C%20Puebla%20de%20Sanabria%20Zamora",
@@ -403,7 +426,8 @@
      "localidad": "Puebla de Sanabria",
      "destaca": "Cocina de producto local; en la Guía Repsol",
      "valoracion": {
-      "fuente": "Guía Repsol / Turismo Castilla y León"
+      "fuente": "Guía Repsol / Turismo Castilla y León",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Posada%20de%20las%20Misas%2C%20Puebla%20de%20Sanabria%20Zamora",
@@ -414,7 +438,8 @@
      "localidad": "Puebla de Sanabria",
      "destaca": "Cocina sanabresa tradicional: habones, trucha",
      "valoracion": {
-      "fuente": "Guía Repsol"
+      "fuente": "Guía Repsol",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Posada%20de%20la%20Puebla%20de%20Sanabria%2C%20Puebla%20de%20Sanabria%20Zamora",
@@ -440,7 +465,8 @@
      "localidad": "Candelario",
      "destaca": "Cocina tradicional con toque moderno; carne morucha",
      "valoracion": {
-      "fuente": "Sensación Rural (guía)"
+      "fuente": "Sensación Rural (guía)",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Artesa%2C%20Candelario%20Salamanca",
@@ -451,7 +477,8 @@
      "localidad": "Candelario",
      "destaca": "Patatas revolconas (meneás), chuletón, rabo",
      "valoracion": {
-      "fuente": "GastroRanking / Sensación Rural"
+      "fuente": "GastroRanking / Sensación Rural",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20El%20Ruedo%2C%20Candelario%20Salamanca",
@@ -462,7 +489,8 @@
      "localidad": "Candelario",
      "destaca": "Cocina charra y carnes a la brasa",
      "valoracion": {
-      "fuente": "GastroRanking / Sensación Rural"
+      "fuente": "GastroRanking / Sensación Rural",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20La%20Candela%2C%20Candelario%20Salamanca",
@@ -490,7 +518,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 7.8,
-      "opiniones": 458
+      "opiniones": 458,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Sierra%20de%20Mazuza%2C%20Moratalla%20Murcia",
@@ -503,7 +532,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 3139
+      "opiniones": 3139,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Cas%C3%B3n%20de%20los%20Reyes%2C%20Caravaca%20de%20la%20Cruz%20Murcia",
@@ -516,7 +546,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.7,
-      "opiniones": 718
+      "opiniones": 718,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Bar-Restaurante%20El%20Progreso%2C%20Caravaca%20de%20la%20Cruz%20Murcia",
@@ -544,7 +575,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 446
+      "opiniones": 446,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Txopekua%20Jatetxea%2C%20O%C3%B1ati%20Gipuzkoa",
@@ -555,7 +587,8 @@
      "localidad": "Oñati",
      "destaca": "Cocina vasca clásica; recomendado en la Guía Michelin",
      "valoracion": {
-      "fuente": "Guía Michelin"
+      "fuente": "Guía Michelin",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Zelai%20Zabal%2C%20O%C3%B1ati%20Gipuzkoa",
@@ -568,7 +601,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.4,
-      "opiniones": 571
+      "opiniones": 571,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Mauxka%20Jatetxea%2C%20O%C3%B1ati%20Gipuzkoa",
@@ -596,7 +630,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 3232
+      "opiniones": 3232,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Portal%20de%20Echaurren%2C%20Ezcaray%20La%20Rioja",
@@ -609,7 +644,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 3954
+      "opiniones": 3954,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Echaurren%20Tradici%C3%B3n%2C%20Ezcaray%20La%20Rioja",
@@ -622,7 +658,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 7.9,
-      "opiniones": 2791
+      "opiniones": 2791,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Masip%2C%20Ezcaray%20La%20Rioja",
@@ -651,7 +688,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.0,
-      "opiniones": 693
+      "opiniones": 693,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Bar%20Pitoches%2C%20Ademuz%20Valencia",
@@ -662,11 +700,14 @@
      "localidad": "Castielfabib",
      "destaca": "Hotel-restaurante con más de 30 años de cocina de la comarca",
      "valoracion": {
-      "fuente": "Valencia Bonita (Comer Territorio)"
+      "fuente": "GastroRanking",
+      "nota": 8.9,
+      "opiniones": 624,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Los%20Centenares%2C%20Castielfabib%20Valencia",
-     "fuente": "https://www.valenciabonita.es/2025/12/16/comer-territorio/"
+     "fuente": "https://gastroranking.es/r/los-centenares_5073/"
     }
    ],
    "recomendacionesAutor": [],
@@ -688,7 +729,8 @@
      "localidad": "Potes",
      "destaca": "Cocido lebaniego, quesos y carnes a la brasa",
      "valoracion": {
-      "fuente": "Guía Repsol"
+      "fuente": "Guía Repsol",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Asador%20Llorente%2C%20Potes%20Cantabria",
@@ -699,7 +741,8 @@
      "localidad": "Potes",
      "destaca": "Cocido lebaniego y carne tudanca",
      "valoracion": {
-      "fuente": "Sensación Rural (guía)"
+      "fuente": "Sensación Rural (guía)",
+      "consultado": "2026-12"
      },
      "web": "https://elcenadordelcapitan.com",
      "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Cenador%20del%20Capit%C3%A1n%2C%20Potes%20Cantabria",
@@ -710,7 +753,8 @@
      "localidad": "Potes",
      "destaca": "Cocido, callos y cordero asado; bodega propia",
      "valoracion": {
-      "fuente": "Sensación Rural (guía)"
+      "fuente": "Sensación Rural (guía)",
+      "consultado": "2026-12"
      },
      "web": "https://casacayo.com",
      "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Cayo%2C%20Potes%20Cantabria",
@@ -735,36 +779,39 @@
    "restaurantes": [
     {
      "nombre": "Sidrería Casa Niembro",
-     "localidad": "Cabrales",
+     "localidad": "Asiegu (Cabrales)",
      "destaca": "Queso de Cabrales, fabada, cordero",
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.9,
-      "opiniones": 2710
+      "opiniones": 2710,
+      "consultado": "2026-12"
      },
      "web": null,
-     "mapa": "https://www.google.com/maps/search/?api=1&query=Sidrer%C3%ADa%20Casa%20Niembro%2C%20Cabrales%20Asturias",
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Sidrer%C3%ADa%20Casa%20Niembro%2C%20Asiegu%20%28Cabrales%29%20Asturias",
      "fuente": "https://gastroranking.es/restaurantes/asturias/cabrales"
     },
     {
      "nombre": "Bar Restaurante Los Montañeros",
-     "localidad": "Cabrales",
+     "localidad": "Carreña de Cabrales",
      "destaca": "Fabada, cachopo y queso de Cabrales",
      "valoracion": {
       "fuente": "GastroRanking",
-      "nota": 8.4,
-      "opiniones": 1836
+      "nota": 8.3,
+      "opiniones": 1840,
+      "consultado": "2026-12"
      },
      "web": null,
-     "mapa": "https://www.google.com/maps/search/?api=1&query=Bar%20Restaurante%20Los%20Monta%C3%B1eros%2C%20Cabrales%20Asturias",
-     "fuente": "https://gastroranking.es/restaurantes/asturias/cabrales"
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Bar%20Restaurante%20Los%20Monta%C3%B1eros%2C%20Carre%C3%B1a%20de%20Cabrales%20Asturias",
+     "fuente": "https://gastroranking.es/r/bar-restaurante-los-montaneros_114635/"
     },
     {
      "nombre": "Hotel Restaurante Sotres",
      "localidad": "Sotres",
      "destaca": "Cocina de montaña en el inicio de la ruta",
      "valoracion": {
-      "fuente": "Turismo Asturias"
+      "fuente": "Turismo Asturias",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Hotel%20Restaurante%20Sotres%2C%20Sotres%20Asturias",
@@ -790,7 +837,8 @@
      "localidad": "La Orotava",
      "destaca": "Guachinche con vistas al valle, cocina casera y vino del país",
      "valoracion": {
-      "fuente": "Guachinche Tenerife (guía)"
+      "fuente": "Guachinche Tenerife (guía)",
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Guachinche%20El%20Cubano%2C%20La%20Orotava%20Tenerife",
@@ -803,7 +851,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.7,
-      "opiniones": 2261
+      "opiniones": 2261,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Pana%2C%20Vilaflor%20de%20Chasna%20Tenerife",
@@ -816,7 +865,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.8,
-      "opiniones": 1390
+      "opiniones": 1390,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Tasca%20Andr%C3%A9s%2C%20Vilaflor%20de%20Chasna%20Tenerife",
@@ -844,7 +894,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 8.7,
-      "opiniones": 1820
+      "opiniones": 1820,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Es%20Tur%C3%B3%2C%20Fornalutx%20Mallorca",
@@ -857,7 +908,8 @@
      "valoracion": {
       "fuente": "GastroRanking",
       "nota": 7.4,
-      "opiniones": 2682
+      "opiniones": 2682,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Ca%20N%27Antuna%2C%20Fornalutx%20Mallorca",
@@ -869,8 +921,9 @@
      "destaca": "Porcella, cordero y arroces",
      "valoracion": {
       "fuente": "GastroRanking",
-      "nota": 8.8,
-      "opiniones": 1247
+      "nota": 8.7,
+      "opiniones": 1203,
+      "consultado": "2026-12"
      },
      "web": null,
      "mapa": "https://www.google.com/maps/search/?api=1&query=Monumento%2C%20S%C3%B3ller%20Mallorca",

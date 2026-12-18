@@ -104,15 +104,15 @@ function illInto(el, d) {
 }
 
 // ---------- Estado y carga ----------
-let picos = [], byId = {}, fotos = {}, creditos = {}, excursiones = [], exById = {};
+let picos = [], byId = {}, fotos = {}, creditos = {}, excursiones = [], exById = {}, gastro = null;
 const getJSON = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
 const opt = u => getJSON(u).catch(() => null);
 
 $('#comp').innerHTML = COMPANEROS.map(n => `<li>${esc(n)}</li>`).join('');
 
-Promise.all([getJSON('data/ccaa.json'), getJSON('data/prov.json'), getJSON('data/picos.json'), opt('data/fotos.json'), opt('ilustraciones/creditos.json'), opt('data/excursiones.json'), opt('ilustraciones/manifest.json')])
-  .then(([ccaa, prov, p, f, cr, ex, ix]) => {
-    fotos = f || {}; creditos = cr || {};
+Promise.all([getJSON('data/ccaa.json'), getJSON('data/prov.json'), getJSON('data/picos.json'), opt('data/fotos.json'), opt('ilustraciones/creditos.json'), opt('data/excursiones.json'), opt('ilustraciones/manifest.json'), opt('data/gastronomia.json')])
+  .then(([ccaa, prov, p, f, cr, ex, ix, ga]) => {
+    fotos = f || {}; creditos = cr || {}; gastro = ga?.picos ? ga : null;
     if (ix?.picos) { illIndex = new Set(Object.keys(ix.picos)); illInfo = ix.picos; }
     picos = p.filter(x => x && x.id && x.lat != null && x.lon != null);
     picos.forEach(x => {
@@ -158,7 +158,8 @@ const shown = new Set();
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   let v = 'mapa', arg = null;
-  if (h.startsWith('pico-')) { v = 'pico'; arg = h.slice(5); }
+  let sub = null;
+  if (h.startsWith('pico-')) { v = 'pico'; [arg, sub] = h.slice(5).split('/'); }
   else if (h.startsWith('exc-')) { v = 'exc'; arg = h.slice(4); }
   else if (VIEWS.includes(h)) v = h;
   if (v === 'pico' && !byId[arg]) v = 'cumbres';
@@ -168,7 +169,7 @@ function route() {
   $$('#tabs a').forEach(a => a.dataset.v === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (v === 'mapa') fitMap();
   if (v === 'cumbres') renderCards();
-  if (v === 'pico') renderPico(arg);
+  if (v === 'pico') renderPico(arg, sub);
   if (v === 'excursiones') renderExList();
   if (v === 'exc') renderExc(arg);
   if (v === 'alturas') renderSky();
@@ -302,7 +303,19 @@ function cumbresOrdenadas() {
   return picos.filter(d => (cFiltro === 'todos' || (cFiltro === 'pendiente' ? d.estado === 'pendiente' : d.tipo === cFiltro)) && (!cc || d.ccs.includes(cc)))
     .sort(ord === 'nombre' ? (a, b) => a.nombre.localeCompare(b.nombre, 'es') : ord === 'fecha' ? (a, b) => (b.primera || '').localeCompare(a.primera || '') : ord === 'cc' ? (a, b) => ccName(a).localeCompare(ccName(b), 'es') || b.altitud - a.altitud : (a, b) => b.altitud - a.altitud);
 }
+function renderCcGastro() {
+  const el = $('#ccGastro'), cc = $('#ccSel').value;
+  if (!cc || !gastro?.comunidades) { el.innerHTML = ''; return; }
+  const nombre = CCAA[cc][0], key = Object.keys(gastro.comunidades).find(k => codeOf(k) === cc || norm(k).endsWith(norm(nombre)));
+  const c = key && gastro.comunidades[key];
+  const ids = (c?.picos || []).filter(id => gastro.picos[id]);
+  if (!ids.length) { el.innerHTML = ''; return; }
+  el.innerHTML = `<details class="ccg"><summary>Gastronomía en ${esc(nombre)}</summary>
+    ${listaAutor('Recomendaciones de Agustín', c.recomendacionesAutor)}${listaAutor('Dónde dormir', c.alojamientos)}
+    ${ids.map(id => `<h3 class="sec" style="margin-top:22px"><a href="#pico-${esc(id)}">${esc(byId[id]?.nombre || id)}</a></h3>${gastroHtml(id)}`).join('')}</details>`;
+}
 function renderCards() {
+  renderCcGastro();
   const list = cumbresOrdenadas();
   $('#cards').innerHTML = list.map(d => `<a class="card${d.estado === 'pendiente' ? ' pend' : ''}" href="#pico-${esc(d.id)}">
     <span class="badge ${d.tipo === 'autonomico' ? 'acc' : ''} ${d.estado === 'pendiente' ? 'pend' : ''}">${d.estado === 'pendiente' ? 'Pendiente' : d.tipo === 'autonomico' ? 'Autonómico' : d.tipo === 'provincial' ? 'Provincial' : 'Emblemática'}</span>
@@ -326,10 +339,36 @@ const ENT = [['emplazamiento', 'Emplazamiento'], ['geologia', 'Geología'], ['ve
 const FACT = r => [['Fecha', r.fechaISO ? fechaCorta(r.fechaISO) : r.fecha], ['Desnivel +', r.desnivel != null && r.desnivel !== '' ? (isNaN(r.desnivel) ? r.desnivel : nf(r.desnivel) + ' m') : ''], ['Distancia', r.distanciaKm ? nf(r.distanciaKm) + ' km' : ''], ['Tiempo total', r.tiempo], ['Dificultad técnica', r.dificultad], ['Exigencia física', r.exigencia]]
   .filter(([, v]) => v).map(([l, v]) => `<div><b>${esc(v)}</b><span>${l}</span></div>`).join('');
 function fotosDe(d) {
-  const hd = (creditos[d.id]?.fotos || []).map(f => ({src: f.file, cap: [f.autor, f.licencia].filter(Boolean).join(' · '), url: f.url}));
+  const hd = (creditos[d.id]?.fotos || []).map(f => ({src: f.file, cap: 'Foto: ' + [f.autor, f.licencia, 'Wikimedia Commons'].filter(Boolean).join(' · '), url: f.url}));
   const pdf = (fotos[d.id] || []).map(f => ({src: /^img\//.test(f) ? f : `img/${f}`, cap: 'Foto del cuaderno'}));
   return [...hd, ...pdf];
 }
+// Gastronomía: texto de Agustín primero; restaurantes de ejemplo con valoraciones públicas debajo
+const urlOk = u => /^https:\/\//i.test(u || '') ? u : null;
+function gastroDe(id) {
+  if (!gastro) return null;
+  if (gastro.picos[id]) return {g: gastro.picos[id], via: null};
+  const v = gastro.zonaCompartida?.[id];
+  return v && gastro.picos[v] ? {g: gastro.picos[v], via: v} : null;
+}
+function restHtml(rs) {
+  if (!rs?.length) return '';
+  const fuentes = [...new Set(rs.map(r => r.valoracion?.fuente).filter(Boolean))];
+  return `<h4 style="margin-top:28px">Restaurantes de ejemplo en la zona</h4><div class="rests">${rs.map(r => `<div class="rest"><b>${esc(r.nombre)}</b><span class="loc">${esc(r.localidad || '')}</span>${r.destaca ? `<p>${esc(r.destaca)}</p>` : ''}
+    <div class="rl">${r.valoracion ? `<span class="val">${esc(nf(r.valoracion.nota))}${r.valoracion.nota <= 10 ? "/10" : ""} · ${esc(r.valoracion.fuente)}${r.valoracion.opiniones ? ` · ${nf(r.valoracion.opiniones)} opiniones` : ''}${/^\d{4}-\d{2}/.test(r.valoracion.consultado || '') ? ` · ${MESES[+r.valoracion.consultado.slice(5, 7) - 1]}. ${r.valoracion.consultado.slice(0, 4)}` : ''}</span>` : ''}${urlOk(r.web) ? `<a href="${esc(r.web)}" target="_blank" rel="noopener">Web</a>` : ''}${urlOk(r.mapa) ? `<a href="${esc(r.mapa)}" target="_blank" rel="noopener">Mapa</a>` : ''}${urlOk(r.fuente) ? `<a href="${esc(r.fuente)}" target="_blank" rel="noopener">Fuente</a>` : ''}</div></div>`).join('')}</div>
+    <p class="credit">Son ejemplos con buenas valoraciones públicas${fuentes.length ? ` (${fuentes.map(esc).join(', ')})` : ''}, no recomendaciones del autor.</p>`;
+}
+function listaAutor(t, arr) { return arr?.length ? `<h4 style="margin-top:24px">${t}</h4><ul class="plain">${arr.map(x => `<li>${esc(typeof x === 'string' ? x : [x.nombre, x.localidad, x.nota].filter(Boolean).join(' · '))}</li>`).join('')}</ul>` : ''; }
+function gastroHtml(id) {
+  const r = gastroDe(id); if (!r) return '';
+  const {g, via} = r;
+  return `${via ? `<p class="eyebrow" style="margin:0 0 14px">Zona de ${esc(byId[via]?.nombre || via)}</p>` : ''}${g.zona ? `<p class="muted small" style="margin:0 0 10px">${esc(g.zona)}</p>` : ''}
+    ${g.textoAutor ? `<blockquote>${paras(g.textoAutor)}</blockquote>` : ''}
+    ${listaAutor('Recomendaciones de Agustín', g.recomendacionesAutor)}${listaAutor('Dónde dormir', g.alojamientos)}
+    ${!g.recomendacionesAutor?.length ? '<p class="muted small">Próximamente: recomendaciones de Agustín.</p>' : ''}
+    ${restHtml(g.restaurantes)}`;
+}
+
 let lbList = [], lbI = 0;
 function openLb(list, i) { lbList = list; lbI = i; showLb(); $('#lightbox').hidden = false; $('#lbClose').focus(); }
 function showLb() { const f = lbList[lbI]; $('#lbImg').src = f.src; $('#lbImg').alt = f.alt || ''; $('#lbCap').textContent = f.cap || ''; }
@@ -347,18 +386,19 @@ function locator(d) {
   const p = d3.geoConicConformalSpain().fitSize([240, 200], ccaaGeo), g = d3.geoPath(p), xy = p([d.lon, d.lat]) || [0, 0];
   return `<svg class="loc" viewBox="0 0 240 200" aria-hidden="true">${ccaaGeo.features.map(f => `<path class="${d.ccs.includes(f.properties.cod_ccaa) ? 'on' : ''}" d="${g(f)}"/>`).join('')}<circle cx="${xy[0]}" cy="${xy[1]}" r="3.5"/><circle class="ring" cx="${xy[0]}" cy="${xy[1]}" r="9"/></svg>`;
 }
-function renderPico(id) {
+function renderPico(id, sub) {
   const d = byId[id];
   const ordered = picos.slice().sort((a, b) => b.altitud - a.altitud), i = ordered.indexOf(d);
   const prev = ordered[(i - 1 + ordered.length) % ordered.length], next = ordered[(i + 1) % ordered.length];
-  const ph = fotosDe(d), exs = excDePico(d.id), ent = d.entorno ? ENT.filter(([key]) => d.entorno[key]) : [];
+  const ph = fotosDe(d), exs = excDePico(d.id), ent = d.entorno ? ENT.filter(([key]) => d.entorno[key] && !(key === 'gastronomia' && gastroDe(d.id))) : [];
   const near = picos.filter(x => x.id !== d.id && x.ccs.some(c => d.ccs.includes(c))).sort((a, b) => b.altitud - a.altitud);
   const tags = [
     `<span class="tag ${d.tipo === 'autonomico' ? 'acc' : ''}">${esc(TIPO[d.tipo] || 'Cumbre')}</span>`,
     d.estado === 'pendiente' ? '<span class="tag pend">Pendiente</span>' : '<span class="tag">Coronado</span>',
     ...(d.techoDe || []).map(t => isAdmin(t) ? `<span class="tag">Techo de ${esc(t)}</span>` : `<span class="tag soft">Cumbre más alta ${esc(deArt(t))}</span>`)
   ].join('');
-  const tabs = [['resumen', 'Resumen'], ent.length && ['entorno', 'Entorno'], ['rutas', `Excursiones (${exs.length})`], ['fotos', `Fotos (${ph.length})`]].filter(Boolean);
+  const gas = gastroDe(d.id);
+  const tabs = [['resumen', 'Resumen'], ent.length && ['entorno', 'Entorno'], ['rutas', `Excursiones (${exs.length})`], gas && ['gastro', 'Gastronomía'], ['fotos', `Fotos (${ph.length})`]].filter(Boolean);
   const v = $('#v-pico');
   v.innerHTML = `<div class="wrap page" style="padding-top:0">
     <div class="crumbs"><a href="#cumbres">← Todas las cumbres</a><a href="#mapa" id="verMapa">Ver en el mapa</a></div>
@@ -383,12 +423,15 @@ function renderPico(id) {
   const body = {
     resumen: () => {
       const r0 = exs[0];
-      return `${d.comentarioAutor ? `<blockquote>${paras(d.comentarioAutor)}</blockquote>` : ''}
+      const hd = (creditos[d.id]?.fotos || [])[0];
+      return `${hd ? `<figure class="hdfig"><button data-i="0" aria-label="Ampliar foto"><img src="${esc(hd.file)}" alt="${esc(d.nombre)}" loading="lazy"></button><figcaption>Foto: ${esc(hd.autor || '')}${hd.licencia ? ' · ' + esc(hd.licencia) : ''}${urlOk(hd.url) ? ` · <a href="${esc(hd.url)}" target="_blank" rel="noopener">Wikimedia Commons</a>` : ''}</figcaption></figure>` : ''}
+        ${d.comentarioAutor ? `<blockquote>${paras(d.comentarioAutor)}</blockquote>` : ''}
         ${r0 ? `<div class="facts">${FACT(r0)}</div>` : ''}
         <div class="cols"><div class="block">${d.resumen ? paras(d.resumen) : d.entorno?.emplazamiento ? paras(d.entorno.emplazamiento) : d.estado === 'pendiente' ? '<p>Todavía pendiente de ascensión. Aquí aparecerá la excursión en cuanto se corone.</p>' : ''}</div>
         <div class="block">${exs.length ? `<h4>Excursiones</h4>${exs.map(e => `<p><a href="#exc-${esc(e.id)}">${esc(exTitulo(e))}</a><br><span class="muted small">${esc([e.fechaISO ? fechaCorta(e.fechaISO) : e.fecha, e.desnivel ? nf(e.desnivel) + ' m+' : '', e.tiempo].filter(Boolean).join(' · '))}</span></p>`).join('')}` : ''}
         ${near.length ? `<h4 style="margin-top:22px">Más cumbres en ${esc(ccName(d))}</h4><div class="rel">${near.map(x => `<a href="#pico-${esc(x.id)}">${esc(x.nombre)} · ${nf(x.altitud)} m</a>`).join('')}</div>` : ''}</div></div>`;
     },
+    gastro: () => `<div class="gastro">${gastroHtml(d.id)}</div>`,
     entorno: () => `<div class="cols">${ent.map(([key, l]) => `<div class="block"><h4>${l}</h4>${paras(d.entorno[key])}</div>`).join('')}</div>`,
     rutas: () => exs.length ? exs.map(e => `<div class="ruta"><h4><a href="#exc-${esc(e.id)}" style="text-decoration:none">${esc(exTitulo(e))} →</a></h4>
         <div><div class="facts">${FACT(e)}</div>${e.nota ? `<p class="nota">${esc(e.nota)}</p>` : ''}${e.acceso ? `<details class="more"><summary>Acceso al punto de inicio</summary>${paras(e.acceso)}</details>` : ''}
@@ -396,16 +439,16 @@ function renderPico(id) {
         <div>${e.perfil && e.perfil.length > 1 ? `<svg class="prof" data-e="${esc(e.id)}" role="img" aria-label="Perfil de altitud"></svg>` : ''}<a class="btn ghost" href="#exc-${esc(e.id)}">Ver recorrido</a></div></div>`).join('')
       : '<p class="muted">Sin excursiones registradas todavía.</p>',
     fotos: () => ph.length ? `<div class="photos">${ph.map((f, j) => `<button data-i="${j}" aria-label="Ampliar foto ${j + 1}"><img src="${esc(f.src)}" alt="Foto de ${esc(d.nombre)}" loading="lazy"></button>`).join('')}</div>
-      ${ph.some(f => f.url) ? `<p class="credit">Fotos de terceros: ${ph.filter(f => f.url).map(f => `<a href="${esc(f.url)}">${esc(f.cap || 'fuente')}</a>`).join(' · ')}</p>` : ''}` : '<p class="muted">Sin fotos todavía.</p>'
+      ${ph.some(f => f.url) ? `<p class="credit">Fotos de terceros: ${ph.filter(f => f.url).map(f => `<a href="${esc(f.url)}">${esc((f.cap || 'fuente').replace(/^Foto: /, ''))}</a>`).join(' · ')}</p>` : ''}` : '<p class="muted">Sin fotos todavía.</p>'
   };
   const show = key => {
     $$('#v-pico .ptabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === key));
     $('#pbody').innerHTML = body[key]();
     $$('#pbody .prof').forEach(s => drawProfile(s, exById[s.dataset.e].perfil));
-    $$('#pbody .photos button').forEach(b => b.onclick = () => openLb(ph.map(f => ({...f, alt: `Foto de ${d.nombre}`})), +b.dataset.i));
+    $$('#pbody .photos button, #pbody .hdfig button').forEach(b => b.onclick = () => openLb(ph.map(f => ({...f, alt: `Foto de ${d.nombre}`})), +b.dataset.i));
   };
   $$('#v-pico .ptabs button').forEach(b => b.onclick = () => show(b.dataset.t));
-  show('resumen');
+  show(tabs.some(t => t[0] === sub) ? sub : 'resumen');
 }
 
 // Perfil de altitud: puntos {km, alt, punto}; completa los PK que faltan interpolando

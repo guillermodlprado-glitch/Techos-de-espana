@@ -323,3 +323,19 @@ footer svg{width:180px;height:50px;fill:none;stroke:var(--ink);stroke-width:1.4;
 #sky .m.pend .s{stroke:var(--mute);stroke-dasharray:4 3}
 #sky .m.lab{cursor:pointer}
 @media(max-width:760px){.plate{padding:18px 14px 8px;overflow-x:visible}}
+.rests{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border-top:1px solid var(--ink);margin-top:10px}
+.rest{padding:16px 18px 14px 0;border-bottom:1px solid var(--line)}
+.rest b{display:block;font-weight:500}
+.rest .loc{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.rest p{margin:6px 0 8px;font-size:15px}
+.rest .rl{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.rest .val{color:var(--acc)}
+ul.plain{margin:8px 0 0;padding-left:18px}
+.ccg{border:1px solid var(--ink);padding:14px 20px;margin:0 0 24px}
+.ccg summary{cursor:pointer;text-transform:uppercase;letter-spacing:.16em;font-size:13px}
+.ccg .sec a{text-decoration:none}
+.hdfig{margin:0 0 30px}
+.hdfig button{display:block;width:100%;padding:0;border:1px solid var(--ink);background:none;cursor:zoom-in}
+.hdfig img{display:block;width:100%;max-height:520px;object-fit:cover}
+.hdfig figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+.hdfig figcaption a{color:inherit}

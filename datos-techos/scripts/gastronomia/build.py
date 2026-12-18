@@ -15,7 +15,7 @@ def maps(nombre, loc):
 
 def R(nombre, localidad, destaca, fuente, nota=None, opiniones=None, web=None, fuenteNombre=GR, provincia=''):
     d = {'nombre': nombre, 'localidad': localidad, 'destaca': destaca,
-         'valoracion': {'fuente': fuenteNombre, 'nota': nota, 'opiniones': opiniones} if (nota or fuenteNombre != GR) else None,
+         'valoracion': {'fuente': fuenteNombre, 'nota': nota, 'opiniones': opiniones, 'consultado': '2026-12'} if (nota or fuenteNombre != GR) else None,
          'web': web, 'mapa': maps(nombre, f'{localidad} {provincia}'.strip()), 'fuente': fuente}
     if d['valoracion'] and d['valoracion']['nota'] is None: d['valoracion'].pop('nota'); d['valoracion'].pop('opiniones')
     return d
@@ -39,7 +39,7 @@ REST = {
    R('Mesón Haraicel', 'Trevélez', 'Cocina casera alpujarreña', G+'granada/trevelez', 8.9, 1877, provincia='Granada'),
  ]),
  'pico-del-lobo': ('Riaza y los pueblos negros', [
-   R('DeCasa', 'Riaza', 'Lechazo asado en horno de leña', 'https://www.cronista.com/espana/viajes-recetas/donde-comer-en-riaza-el-restaurante-parrilla-que-ofrece-uno-de-los-mejores-lechazos-asados-de-castilla-y-leon', web='https://restaurantedecasa.com', fuenteNombre='El Cronista (reportaje)', provincia='Segovia'),
+   R('DeCasa', 'Riaza', 'Lechazo asado en horno de leña', 'https://gastroranking.es/r/restaurante-decasa_209157/', 8.8, 849, web='https://restaurantedecasa.com', provincia='Segovia'),
    R('La Fragua', 'Campillo de Ranas', 'Cabrito y cordero asados, sopa castellana', 'https://www.casacochecurro.com/los-mejores-sitios-donde-comer-en-los-pueblos-negros-de-guadalajara.html', fuenteNombre='Casa Coche Curro (guía)', provincia='Guadalajara'),
    R('Mesón Jabalí', 'Majaelrayo', 'Cabrito asado y cocina casera', 'https://www.casacochecurro.com/los-mejores-sitios-donde-comer-en-los-pueblos-negros-de-guadalajara.html', fuenteNombre='Casa Coche Curro (guía)', provincia='Guadalajara'),
  ]),
@@ -81,7 +81,7 @@ REST = {
  ]),
  'alto-de-las-barracas': ('Rincón de Ademuz', [
    R('Bar Pitoches', 'Ademuz', 'Menú casero, rabo de toro, foie', 'https://gastroranking.es/r/bar-pitoches_132463/', 8.0, 693, provincia='Valencia'),
-   R('Los Centenares', 'Castielfabib', 'Hotel-restaurante con más de 30 años de cocina de la comarca', 'https://www.valenciabonita.es/2025/12/16/comer-territorio/', fuenteNombre='Valencia Bonita (Comer Territorio)', provincia='Valencia'),
+   R('Los Centenares', 'Castielfabib', 'Hotel-restaurante con más de 30 años de cocina de la comarca', 'https://gastroranking.es/r/los-centenares_5073/', 8.9, 624, provincia='Valencia'),
  ]),
  'pena-vieja': ('Liébana (Potes y Fuente Dé)', [
    R('Asador Llorente', 'Potes', 'Cocido lebaniego, quesos y carnes a la brasa', 'https://www.guiarepsol.com/es/fichas/restaurante/asador-llorente-334964/', fuenteNombre='Guía Repsol', provincia='Cantabria'),
@@ -89,8 +89,8 @@ REST = {
    R('Casa Cayo', 'Potes', 'Cocido, callos y cordero asado; bodega propia', 'https://www.sensacionrural.es/blog/restaurantes-potes/', web='https://casacayo.com', fuenteNombre='Sensación Rural (guía)', provincia='Cantabria'),
  ]),
  'torrecerredo': ('Concejo de Cabrales', [
-   R('Sidrería Casa Niembro', 'Cabrales', 'Queso de Cabrales, fabada, cordero', G+'asturias/cabrales', 8.9, 2710, provincia='Asturias'),
-   R('Bar Restaurante Los Montañeros', 'Cabrales', 'Fabada, cachopo y queso de Cabrales', G+'asturias/cabrales', 8.4, 1836, provincia='Asturias'),
+   R('Sidrería Casa Niembro', 'Asiegu (Cabrales)', 'Queso de Cabrales, fabada, cordero', G+'asturias/cabrales', 8.9, 2710, provincia='Asturias'),
+   R('Bar Restaurante Los Montañeros', 'Carreña de Cabrales', 'Fabada, cachopo y queso de Cabrales', 'https://gastroranking.es/r/bar-restaurante-los-montaneros_114635/', 8.3, 1840, provincia='Asturias'),
    R('Hotel Restaurante Sotres', 'Sotres', 'Cocina de montaña en el inicio de la ruta', 'https://www.turismoasturias.es/en/organiza-tu-viaje/donde-comer/hotel-restaurante-sotres', fuenteNombre='Turismo Asturias', provincia='Asturias'),
  ]),
  'teide': ('La Orotava y Vilaflor', [
@@ -101,7 +101,7 @@ REST = {
  'puig-major': ('Sóller y Fornalutx', [
    R('Restaurant Es Turó', 'Fornalutx', 'Frito mallorquín, arroces y tapas', G+'illes-balears/fornalutx', 8.7, 1820, provincia='Mallorca'),
    R("Ca N'Antuna", 'Fornalutx', 'Cocina mallorquina clásica: cordero, frito', G+'illes-balears/fornalutx', 7.4, 2682, provincia='Mallorca'),
-   R('Monumento', 'Sóller', 'Porcella, cordero y arroces', G+'illes-balears/soller', 8.8, 1247, provincia='Mallorca'),
+   R('Monumento', 'Sóller', 'Porcella, cordero y arroces', G+'illes-balears/soller', 8.7, 1203, provincia='Mallorca'),
  ]),
 }
 # Picos sin texto propio que comparten zona con uno que sí lo tiene

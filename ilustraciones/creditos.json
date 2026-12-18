@@ -1,35 +1,155 @@
 {
  "penalara": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 8.4 km (desde Segovia)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/penalara-1.jpg",
+    "autor": "Roman Santos from Madrid, Spain",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistas_de_Pe%C3%B1alara_(2671533685).jpg",
+    "titulo": "Vistas de Peñalara (2671533685).jpg"
+   },
+   {
+    "file": "img/hd/penalara-2.jpg",
+    "autor": "Tanja Freibott",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Subida_al_Pe%C3%B1alara_desde_Puerto_de_Cotos_Sierra_de_Guadarrama_03.jpg",
+    "titulo": "Subida al Peñalara desde Puerto de Cotos Sierra de Guadarrama 03.jpg"
+   }
+  ]
  },
  "aneto": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el N a 3.5 km (desde La Renclusa)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/aneto-1.jpg",
+    "autor": "Manuel Velazquez",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:ULTIMO_ESFUERZO_AL_ANETO_-_panoramio.jpg",
+    "titulo": "ULTIMO ESFUERZO AL ANETO - panoramio.jpg"
+   },
+   {
+    "file": "img/hd/aneto-2.jpg",
+    "autor": "Aimaras",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pic_d%C2%B4Aneto.JPG",
+    "titulo": "Pic d´Aneto.JPG"
+   },
+   {
+    "file": "img/hd/aneto-3.jpg",
+    "autor": "Pere López Brosa",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Penanera,_Aneto_i_Tuca_Blanca_de_Pom%C3%A8ro_-_P1030673.jpg",
+    "titulo": "Penanera, Aneto i Tuca Blanca de Pomèro - P1030673.jpg"
+   }
+  ]
  },
  "mulhacen": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el N a 4.2 km (cara norte)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/mulhacen-1.jpg",
+    "autor": "Nilsf at German Wikipedia",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mulhacen_Winter.jpg",
+    "titulo": "Mulhacen Winter.jpg"
+   },
+   {
+    "file": "img/hd/mulhacen-2.jpg",
+    "autor": "Caçavertex",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:VG_n%C2%BA_102763_IGN_Mulhac%C3%A9n_I.jpg",
+    "titulo": "VG nº 102763 IGN Mulhacén I.jpg"
+   }
+  ]
  },
  "pico-del-lobo": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SE a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/pico-del-lobo-1.jpg",
+    "autor": "romanoski",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pico_del_Lobo.jpg",
+    "titulo": "Pico del Lobo.jpg"
+   }
+  ]
  },
  "pica-destats": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NO a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/pica-destats-1.jpg",
+    "autor": "Roberto Lumbreras from Madrid, Spain.",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Way_to_Pica_Estats_2009-08-15.jpg",
+    "titulo": "Way to Pica Estats 2009-08-15.jpg"
+   },
+   {
+    "file": "img/hd/pica-destats-2.jpg",
+    "autor": "Roberto Lumbreras from Madrid, Spain",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_from_pica_de_Estats.jpg",
+    "titulo": "View from pica de Estats.jpg"
+   }
+  ]
  },
  "mesa-de-los-tres-reyes": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el E a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/mesa-de-los-tres-reyes-1.jpg",
+    "autor": "Sea-Empress",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pic_and_table_de_trois_rois.jpg",
+    "titulo": "Pic and table de trois rois.jpg"
+   },
+   {
+    "file": "img/hd/mesa-de-los-tres-reyes-2.jpg",
+    "autor": "Manuel Velazquez",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:ZONA_DE_LA_MESA_DE_LOS_TRES_REYES_-_panoramio.jpg",
+    "titulo": "ZONA DE LA MESA DE LOS TRES REYES - panoramio.jpg"
+   },
+   {
+    "file": "img/hd/mesa-de-los-tres-reyes-3.jpg",
+    "autor": "Pablo Pérez López",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_ladera_de_Txamantxoia_del_pico_del_mismo_nombre,_Mesa_de_los_Tres_Reyes,_Petrechema_y_Acherito.jpg",
+    "titulo": "Vistas desde la ladera de Txamantxoia del pico del mismo nombre, Mesa de los Tres Reyes, Petrechema y Acherito.jpg"
+   }
+  ]
  },
  "pena-trevinca": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el E a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/pena-trevinca-1.jpg",
+    "autor": "Tanja Freibott",
+    "licencia": "CC BY-SA 3.0 es",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistas_desde_Pe%C3%B1a_Trevinca_(entre_Galicia_y_Castilla_y_Le%C3%B3n).JPG",
+    "titulo": "Vistas desde Peña Trevinca (entre Galicia y Castilla y León).JPG"
+   },
+   {
+    "file": "img/hd/pena-trevinca-2.jpg",
+    "autor": "Iván Cernadas",
+    "licencia": "CC BY-SA 3.0 es",
+    "url": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_Trevinca,_vista_dende_a_s%C3%BAa_base.JPG",
+    "titulo": "Peña Trevinca, vista dende a súa base.JPG"
+   }
+  ]
  },
  "el-torreon-caceres": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el E a 10.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/el-torreon-caceres-1.jpg",
+    "autor": "Caçavertex",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:VG_n%C2%BA_57637_IGN_Calvitero_(El_Torre%C3%B3n).jpg",
+    "titulo": "VG nº 57637 IGN Calvitero (El Torreón).jpg"
+   }
+  ]
  },
  "pico-del-obispo": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el N a 6.5 km",
@@ -37,31 +157,122 @@
  },
  "aitxuri": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SE a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/aitxuri-1.jpg",
+    "autor": "Iñaki LLM",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aizkorrira_Urbiatik.JPG",
+    "titulo": "Aizkorrira Urbiatik.JPG"
+   }
+  ]
  },
  "san-lorenzo": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NE a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/san-lorenzo-1.jpg",
+    "autor": "Caçavertex",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:VG_n%C2%BA_24064_IGN_San_Lorenzo.jpg",
+    "titulo": "VG nº 24064 IGN San Lorenzo.jpg"
+   }
+  ]
  },
  "alto-de-las-barracas": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el S a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/alto-de-las-barracas-1.jpg",
+    "autor": "Falconaumanni",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alto_de_las_Barracas_desde_El_Gavil%C3%A1n.JPG",
+    "titulo": "Alto de las Barracas desde El Gavilán.JPG"
+   },
+   {
+    "file": "img/hd/alto-de-las-barracas-2.jpg",
+    "autor": "Alfredo SÁNCHEZ GARZÓN",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puebla-altoBarracas_(2017)4219.jpg",
+    "titulo": "Puebla-altoBarracas (2017)4219.jpg"
+   }
+  ]
  },
  "pena-vieja": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el S a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/pena-vieja-1.jpg",
+    "autor": "Juan lacruz",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1aVieja.jpg",
+    "titulo": "PeñaVieja.jpg"
+   }
+  ]
  },
  "torrecerredo": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el S a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/torrecerredo-1.jpg",
+    "autor": "Martin Stiburek",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Torre_de_Cerredo_in_the_middle_from_Pe%C3%B1a_Vieja.jpg",
+    "titulo": "Torre de Cerredo in the middle from Peña Vieja.jpg"
+   }
+  ]
  },
  "teide": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SO a 7.0 km (desde Las Cañadas)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/teide-1.jpg",
+    "autor": "Thomas Wolf, www.foto-tw.de",
+    "licencia": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Teide_von_Nordosten_(Zuschnitt_2).jpg",
+    "titulo": "Teide von Nordosten (Zuschnitt 2).jpg"
+   },
+   {
+    "file": "img/hd/teide-2.jpg",
+    "autor": "Flocci Nivis",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20250708_Teide_03.jpg",
+    "titulo": "20250708 Teide 03.jpg"
+   },
+   {
+    "file": "img/hd/teide-3.jpg",
+    "autor": "Ingo Mehling",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Teide_Caldera_Rim_-_2.jpg",
+    "titulo": "Teide Caldera Rim - 2.jpg"
+   }
+  ]
  },
  "puig-major": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NE a 6.5 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/puig-major-1.jpg",
+    "autor": "Carlos Delgado editado por Xavigivax",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PuigMayorAvi%C3%B3n2-edit.jpg",
+    "titulo": "PuigMayorAvión2-edit.jpg"
+   },
+   {
+    "file": "img/hd/puig-major-2.jpg",
+    "autor": "Rudolphu",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stechwacholder,_im_Hintergrund_der_Puig_Major.jpg",
+    "titulo": "Stechwacholder, im Hintergrund der Puig Major.jpg"
+   },
+   {
+    "file": "img/hd/puig-major-3.jpg",
+    "autor": "Andrés Nieto Porras from Palma de Mallorca, España",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Reflejos_del_Puigmajor_(7399611006).jpg",
+    "titulo": "Reflejos del Puigmajor (7399611006).jpg"
+   }
+  ]
  },
  "el-chullo": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el S a 4.0 km",
@@ -69,7 +280,22 @@
  },
  "el-torreon-cadiz": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NE a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/el-torreon-cadiz-1.jpg",
+    "autor": "gacabo",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Torreon_grazalema.jpg",
+    "titulo": "Torreon grazalema.jpg"
+   },
+   {
+    "file": "img/hd/el-torreon-cadiz-2.jpg",
+    "autor": "El Pantera",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PicoTorre%C3%B3n.jpg",
+    "titulo": "PicoTorreón.jpg"
+   }
+  ]
  },
  "cumbre-de-los-bonales": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 2.0 km",
@@ -77,11 +303,48 @@
  },
  "moncayo": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el E a 15.0 km (desde el Somontano / Tarazona)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/moncayo-1.jpg",
+    "autor": "Willtron",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:V%C3%A9rtiz_cheodesico_Moncayo.jpg",
+    "titulo": "Vértiz cheodesico Moncayo.jpg"
+   },
+   {
+    "file": "img/hd/moncayo-2.jpg",
+    "autor": "ga",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moncayo-2.jpg",
+    "titulo": "Moncayo-2.jpg"
+   }
+  ]
  },
  "pico-de-las-nieves": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/pico-de-las-nieves-1.jpg",
+    "autor": "paciana",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_from_Pico_de_Nieves_-_panoramio.jpg",
+    "titulo": "View from Pico de Nieves - panoramio.jpg"
+   },
+   {
+    "file": "img/hd/pico-de-las-nieves-2.jpg",
+    "autor": "Gerda Arendt",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Roque_Nublo_from_Pico_de_las_Nieves.jpg",
+    "titulo": "Roque Nublo from Pico de las Nieves.jpg"
+   },
+   {
+    "file": "img/hd/pico-de-las-nieves-3.jpg",
+    "autor": "Caçavertex",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:VG_n%C2%BA_110421_IGN_Pico_de_las_Nieves.jpg",
+    "titulo": "VG nº 110421 IGN Pico de las Nieves.jpg"
+   }
+  ]
  },
  "las-cabras": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NE a 1.2 km",
@@ -93,27 +356,110 @@
  },
  "cerro-mogorrita": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el S a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/cerro-mogorrita-1.jpg",
+    "autor": "Vanbasten 23",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mogorrita.jpg",
+    "titulo": "Mogorrita.jpg"
+   }
+  ]
  },
  "rocigalgo": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NE a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/rocigalgo-1.jpg",
+    "autor": "Miguel Angel Masegosa Martínez",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Zig-zag_(46116111405).jpg",
+    "titulo": "Zig-zag (46116111405).jpg"
+   },
+   {
+    "file": "img/hd/rocigalgo-2.jpg",
+    "autor": "Nieves Colino Martínez",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pico_Rocigalgo_Los_Navalucillos.jpg",
+    "titulo": "Pico Rocigalgo Los Navalucillos.jpg"
+   }
+  ]
  },
  "almanzor": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NO a 3.5 km (cara norte, desde la Laguna Grande)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/almanzor-1.jpg",
+    "autor": "Axel Schlaefer",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2011-07-18_Laguna_Grande_desde_la_cima_del_Almanzor_-_panoramio.jpg",
+    "titulo": "2011-07-18 Laguna Grande desde la cima del Almanzor - panoramio.jpg"
+   },
+   {
+    "file": "img/hd/almanzor-2.jpg",
+    "autor": "isol",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Canales_oscuras_-_Ladera_Sur_del_Almanzor_-_panoramio.jpg",
+    "titulo": "Canales oscuras - Ladera Sur del Almanzor - panoramio.jpg"
+   },
+   {
+    "file": "img/hd/almanzor-3.jpg",
+    "autor": "Axel Schlaefer",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2011-07-18_Subiendo_el_Almanzor_-_panoramio.jpg",
+    "titulo": "2011-07-18 Subiendo el Almanzor - panoramio.jpg"
+   }
+  ]
  },
  "san-millan": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el S a 2.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/san-millan-1.jpg",
+    "autor": "Lademandamanda",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Torruco-San_Mill%C3%A1n_2131_m.JPG",
+    "titulo": "Torruco-San Millán 2131 m.JPG"
+   }
+  ]
  },
  "pena-prieta-sur": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SE a 2.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/pena-prieta-sur-1.jpg",
+    "autor": "Goldorak",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_Prieta_y_Pico_Infierno.jpg",
+    "titulo": "Peña Prieta y Pico Infierno.jpg"
+   },
+   {
+    "file": "img/hd/pena-prieta-sur-2.jpg",
+    "autor": "Teofrasto820",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistas_desde_el_Curavacas_hacia_Pe%C3%B1a_Prieta_y_algunas_cumbres_destacadas_de_la_Monta%C3%B1a_Palentina.jpg",
+    "titulo": "Vistas desde el Curavacas hacia Peña Prieta y algunas cumbres destacadas de la Montaña Palentina.jpg"
+   },
+   {
+    "file": "img/hd/pena-prieta-sur-3.jpg",
+    "autor": "Rodelar",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_Prieta.jpg",
+    "titulo": "Peña Prieta.jpg"
+   }
+  ]
  },
  "canchal-de-la-ceja": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SO a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/canchal-de-la-ceja-1.jpg",
+    "autor": "Yy2015lan",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:CaraNCanchaldelaCeja110709.jpg",
+    "titulo": "CaraNCanchaldelaCeja110709.jpg"
+   }
+  ]
  },
  "tentudia": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 2.0 km",
@@ -121,39 +467,160 @@
  },
  "gorbea": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NO a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/gorbea-1.jpg",
+    "autor": "WikiTrape",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gorbeia_(43289).jpg",
+    "titulo": "Gorbeia (43289).jpg"
+   }
+  ]
  },
  "la-tinosa": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SO a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/la-tinosa-1.jpg",
+    "autor": "Caçavertex",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:VG_n%C2%BA_98983_IGN_La_Ti%C3%B1osa.jpg",
+    "titulo": "VG nº 98983 IGN La Tiñosa.jpg"
+   }
+  ]
  },
  "magina": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 6.0 km (desde el este)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/magina-1.jpg",
+    "autor": "Ignacio Mora",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monte_en_Sierra_M%C3%A1gina.jpg",
+    "titulo": "Monte en Sierra Mágina.jpg"
+   },
+   {
+    "file": "img/hd/magina-2.jpg",
+    "autor": "Azkoiti",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pico_M%C3%A1gina_-_Ja%C3%A9n-.jpg",
+    "titulo": "Pico Mágina - Jaén-.jpg"
+   }
+  ]
  },
  "la-maroma": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/la-maroma-1.jpg",
+    "autor": "Nandicus",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:MaromaVista.jpg",
+    "titulo": "MaromaVista.jpg"
+   },
+   {
+    "file": "img/hd/la-maroma-2.jpg",
+    "autor": "Tyk",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Riogordo-la_Maroma.jpg",
+    "titulo": "Riogordo-la Maroma.jpg"
+   }
+  ]
  },
  "terril": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el E a 3.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/terril-1.jpg",
+    "autor": "Vanbasten 23",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Terril.jpg",
+    "titulo": "Terril.jpg"
+   }
+  ]
  },
  "penarroya": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el E a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/penarroya-1.jpg",
+    "autor": "Caçavertex",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:V.G._n%C2%BA_56853_IGN_Pe%C3%B1arroya.jpg",
+    "titulo": "V.G. nº 56853 IGN Peñarroya.jpg"
+   },
+   {
+    "file": "img/hd/penarroya-2.jpg",
+    "autor": "Pacopac",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2022-03-06_Cim_i_mirador_de_Pe%C3%B1arroya_06.jpg",
+    "titulo": "2022-03-06 Cim i mirador de Peñarroya 06.jpg"
+   }
+  ]
  },
  "costa-cabirolera": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el E a 3.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/costa-cabirolera-1.jpg",
+    "autor": "EliziR",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistes_a_l%27oest_des_del_Pic_de_Costa_Cabriolera,_Parc_Natural_del_Cad%C3%AD-Moixer%C3%B3_(novembre_2011)_-_panoramio.jpg",
+    "titulo": "Vistes a l'oest des del Pic de Costa Cabriolera, Parc Natural del Cadí-Moixeró (novembre 2011) - panoramio.jpg"
+   },
+   {
+    "file": "img/hd/costa-cabirolera-2.jpg",
+    "autor": "Pasdeguia",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Costa_Cabirolera.JPG",
+    "titulo": "Costa Cabirolera.JPG"
+   },
+   {
+    "file": "img/hd/costa-cabirolera-3.jpg",
+    "autor": "Isidre blanc",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SERRA_DEL_CAD%C3%8D_-_ESTANA_-_IB-557.JPG",
+    "titulo": "SERRA DEL CADÍ - ESTANA - IB-557.JPG"
+   }
+  ]
  },
  "puigmal": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el N a 2.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/puigmal-1.jpg",
+    "autor": "Jordi Iparraguirre",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Torrent_de_Noucreus,_N%C3%BAria_i_Puigmal.jpg",
+    "titulo": "Torrent de Noucreus, Núria i Puigmal.jpg"
+   },
+   {
+    "file": "img/hd/puigmal-2.jpg",
+    "autor": "Jordi Iparraguirre",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puigmal,_Fontalba_i_Olla_de_N%C3%BAria_vist_des_del_Taga.jpg",
+    "titulo": "Puigmal, Fontalba i Olla de Núria vist des del Taga.jpg"
+   }
+  ]
  },
  "caro": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SO a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/caro-1.jpg",
+    "autor": "Mont_Caro.jpg: Xvazquez\nderivative work: Quico (talk)",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont_Caro_(enhanced).jpg",
+    "titulo": "Mont Caro (enhanced).jpg"
+   },
+   {
+    "file": "img/hd/caro-2.jpg",
+    "autor": "EliziR",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistes_al_sud_des_del_mirador_del_Caro,_Els_Ports_(desembre_2012)_-_panoramio.jpg",
+    "titulo": "Vistes al sud des del mirador del Caro, Els Ports (desembre 2012) - panoramio.jpg"
+   }
+  ]
  },
  "pilar": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el N a 1.2 km",
@@ -161,7 +628,22 @@
  },
  "mustallar": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NE a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/mustallar-1.jpg",
+    "autor": "Rahico",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mostallar.jpg",
+    "titulo": "Mostallar.jpg"
+   },
+   {
+    "file": "img/hd/mustallar-2.jpg",
+    "autor": "Rahico",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pico_Mustallar.jpg",
+    "titulo": "Pico Mustallar.jpg"
+   }
+  ]
  },
  "faro": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SO a 1.2 km",
@@ -169,47 +651,205 @@
  },
  "aitana": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 2.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/aitana-1.jpg",
+    "autor": "Joanbanjo",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_de_la_serra_d%27Aitana_des_del_Puig_Campana.jpg",
+    "titulo": "Vista de la serra d'Aitana des del Puig Campana.jpg"
+   },
+   {
+    "file": "img/hd/aitana-2.jpg",
+    "autor": "Joanbanjo",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_del_mass%C3%ADs_d%27Aitana_des_de_la_serra_de_B%C3%A8rnia.JPG",
+    "titulo": "Vista del massís d'Aitana des de la serra de Bèrnia.JPG"
+   }
+  ]
  },
  "penagolosa": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/penagolosa-1.jpg",
+    "autor": "Pacopac",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2020-07-12_Vista_de_l%27acc%C3%A9s_per_la_canal_sud_al_Penyagolosa.jpg",
+    "titulo": "2020-07-12 Vista de l'accés per la canal sud al Penyagolosa.jpg"
+   }
+  ]
  },
  "la-maliciosa": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/la-maliciosa-1.jpg",
+    "autor": "David Mapletoft",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Winter_on_the_Sierra_Guadarrama,_from_Alpedrete,_Spain_-_50479482791.jpg",
+    "titulo": "Winter on the Sierra Guadarrama, from Alpedrete, Spain - 50479482791.jpg"
+   },
+   {
+    "file": "img/hd/la-maliciosa-2.jpg",
+    "autor": "Roman Santos from Madrid, Spain",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Maliciosa_y_Pe%C3%B1otillo_(2428564846).jpg",
+    "titulo": "Maliciosa y Peñotillo (2428564846).jpg"
+   },
+   {
+    "file": "img/hd/la-maliciosa-3.jpg",
+    "autor": "ferdee2",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Maliciosa_y_mar_de_nubes_-_panoramio.jpg",
+    "titulo": "Maliciosa y mar de nubes - panoramio.jpg"
+   }
+  ]
  },
  "cabezas-de-hierro": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NE a 2.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/cabezas-de-hierro-1.jpg",
+    "autor": "Nachosan",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cabras_en_Cabeza_de_Hierro_Menor3.JPG",
+    "titulo": "Cabras en Cabeza de Hierro Menor3.JPG"
+   },
+   {
+    "file": "img/hd/cabezas-de-hierro-2.jpg",
+    "autor": "Nachosan",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cabras_en_Cabeza_de_Hierro_Menor2.JPG",
+    "titulo": "Cabras en Cabeza de Hierro Menor2.JPG"
+   }
+  ]
  },
  "valdemartin": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/valdemartin-1.jpg",
+    "autor": "Miguel303xm",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Valdemart%C3%ADn_from_Cabezas.jpg",
+    "titulo": "Valdemartín from Cabezas.jpg"
+   },
+   {
+    "file": "img/hd/valdemartin-2.jpg",
+    "autor": "Miguel303xm",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cerro_de_Valdemart%C3%ADn_desde_la_Loma_del_Noruego.JPG",
+    "titulo": "Cerro de Valdemartín desde la Loma del Noruego.JPG"
+   }
+  ]
  },
  "posets": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el N a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/posets-1.jpg",
+    "autor": "Pedroantoniolazaro",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Posets-Huesca_(7).jpg",
+    "titulo": "Posets-Huesca (7).jpg"
+   }
+  ]
  },
  "monte-perdido": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SO a 4.9 km (desde Ordesa)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/monte-perdido-1.jpg",
+    "autor": "Martin Stiburek",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Arazas_and_Monte_Perdido.jpg",
+    "titulo": "Río Arazas and Monte Perdido.jpg"
+   },
+   {
+    "file": "img/hd/monte-perdido-2.jpg",
+    "autor": "EVA MARIA RUIZ AYUSO",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistas_del_Monteperdido.jpg",
+    "titulo": "Vistas del Monteperdido.jpg"
+   },
+   {
+    "file": "img/hd/monte-perdido-3.jpg",
+    "autor": "Daniel Garcia-Castellanos",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_Monte_Perdido_-_WLE_Spain_2015_(1).jpg",
+    "titulo": "Panorámica del Monte Perdido - WLE Spain 2015 (1).jpg"
+   }
+  ]
  },
  "vignemale": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NO a 3.5 km (cara norte, desde Gaube)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/vignemale-1.jpg",
+    "autor": "Guillaume Baviere",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Massif_du_Vignemale_et_glacier_d%27Ossoue_depuis_le_plateau_des_Cardous.jpg",
+    "titulo": "Massif du Vignemale et glacier d'Ossoue depuis le plateau des Cardous.jpg"
+   },
+   {
+    "file": "img/hd/vignemale-2.jpg",
+    "autor": "Victor Campolo",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vignemale_%C3%A0_l%27aube_(3298m).jpg",
+    "titulo": "Vignemale à l'aube (3298m).jpg"
+   }
+  ]
  },
  "veleta": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 7.0 km (desde la Vega de Granada)",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/veleta-1.jpg",
+    "autor": "David Adamson",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Veleta_Peak.JPG",
+    "titulo": "Veleta Peak.JPG"
+   },
+   {
+    "file": "img/hd/veleta-2.jpg",
+    "autor": "No machine-readable author provided. Miguel303xm~commonswiki assumed (based on copyright claims).",
+    "licencia": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Veleta-pico.JPG",
+    "titulo": "Veleta-pico.JPG"
+   }
+  ]
  },
  "el-ocejon": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el N a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/el-ocejon-1.jpg",
+    "autor": "José Ibáñez",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Subiendo_al_Ocej%C3%B3n_-_panoramio.jpg",
+    "titulo": "Subiendo al Ocejón - panoramio.jpg"
+   }
+  ]
  },
  "montarto": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el O a 4.0 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/montarto-1.jpg",
+    "autor": "Aimaras",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cim_del_Montardo.jpg",
+    "titulo": "Cim del Montardo.jpg"
+   },
+   {
+    "file": "img/hd/montarto-2.jpg",
+    "autor": "Isidro Jabato",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistes_des_del_Montardo,_El_Besiberri_Nord,_Estanh_de_Mar,_La_Ribera_de_Rius,_Era_Restanca_i_Estanh_deth_Cap_deth_P%C3%B2rt.JPG",
+    "titulo": "Vistes des del Montardo, El Besiberri Nord, Estanh de Mar, La Ribera de Rius, Era Restanca i Estanh deth Cap deth Pòrt.JPG"
+   }
+  ]
  },
  "el-teleno": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el NO a 6.5 km",
@@ -217,6 +857,40 @@
  },
  "roque-de-los-muchachos": {
   "ilustracion": "Dibujo propio generado del relieve real (Terrarium DEM, AWS Open Data). Vista desde el SE a 1.2 km",
-  "fotos": []
+  "fotos": [
+   {
+    "file": "img/hd/roque-de-los-muchachos-1.jpg",
+    "autor": "Gerda Arendt",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Roque_de_los_Muchachos,_to_crater.jpg",
+    "titulo": "Roque de los Muchachos, to crater.jpg"
+   },
+   {
+    "file": "img/hd/roque-de-los-muchachos-2.jpg",
+    "autor": "",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Roque_de_los_Muchachos_view1.jpg",
+    "titulo": "Roque de los Muchachos view1.jpg"
+   },
+   {
+    "file": "img/hd/roque-de-los-muchachos-3.jpg",
+    "autor": "Gerda Arendt",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Roque_de_los_Muchachos,_La_Palma.jpg",
+    "titulo": "Roque de los Muchachos, La Palma.jpg"
+   }
+  ]
+ },
+ "cuchillejo": {
+  "ilustracion": null,
+  "fotos": [
+   {
+    "file": "img/hd/cuchillejo-1.jpg",
+    "autor": "Caçavertex",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:VG_n%C2%BA_37452_IGN_Cuchillejo.jpg",
+    "titulo": "VG nº 37452 IGN Cuchillejo.jpg"
+   }
+  ]
  }
 }
