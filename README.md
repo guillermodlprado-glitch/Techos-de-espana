@@ -2,7 +2,7 @@
 
 Web interactiva del cuaderno de montaña de Agustín del Prado: el mapa de España con el techo de cada comunidad autónoma, los techos provinciales y otras cumbres emblemáticas. Al elegir un pico, el mapa vuela hasta él y muestra su ficha completa: ilustración, fotos, ruta, perfil, entorno y gastronomía.
 
-**Web publicada:** https://guillermodlprado-glitch.github.io/techos-de-espana/
+**Web publicada:** https://guillermodlprado-glitch.github.io/Techos-de-espana/
 
 ## Qué hay en este repositorio
 
