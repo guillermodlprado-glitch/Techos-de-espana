@@ -1,0 +1,3568 @@
+[
+ {
+  "id": "penalara",
+  "nombre": "Peñalara",
+  "altitud": 2428,
+  "comunidad": "Madrid",
+  "comunidades": [
+   "Madrid",
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Madrid",
+   "Segovia"
+  ],
+  "sistema": "Sierra de Guadarrama",
+  "techoDe": [
+   "Comunidad de Madrid",
+   "Madrid",
+   "Segovia"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 40.85,
+  "lon": -3.9561,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/840703994 (ele=2428) https://www.openstreetmap.org/node/840703994",
+    "Wikidata Q1478880 https://www.wikidata.org/wiki/Q1478880"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "2430",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "Debido a la proximidad y afinidad con la zona, es la montaña que más veces he ascendido por ambas vertientes, incluyendo ascensiones invernales con esquís de montaña.\n\nLa visión desde mi Segovia natal de su nevada cara norte, forma parte de esos recuerdos imborrables que perduran desde la infancia y que han sido la base de mi acercamiento a las montañas.\n\nNo solo es el “Techo” de la Comunidad de Madrid, sino que también es el “Techo” de la provincia de Segovia. Sirviendo como punto de unión de mis dos comunidades.",
+  "entorno": {
+   "emplazamiento": "Peñalara es la montaña más alta de la Sierra de Guadarrama, de la Comunidad de Madrid y de la provincia de Segovia. Se encuentra dentro del Parque Nacional de Guadarrama. Por su proximidad a la mayor concentración humana del país, está en una zona extremadamente frecuentada. Esta Sierra forma parte del llamado Sistema Central de la península que divide a las dos mesetas castellanas y a las cuencas de los ríos Tajo y Duero.\n\nLa Sierra de Guadarrama se extiende de Suroeste a Nordeste y divide las provincias de Madrid y Segovia. El Macizo de Peñalara se compone en su cresta y divisoria de Nordeste a Suroeste del Risco de los Pájaros de 2334 metros, Risco de Claveles de 2388 metros, Pico de Peñalara de 2428 metros, Hermana Mayor de 2285 metros y Hermana Menor de 2271 metros. Es una montaña muy característica y visible a grandes distancias desde cualquiera de las dos mesetas.",
+   "geologia": "Peñalara es un macizo de rocas metamórficas, sobre todo gneises, y graníticas, formadas durante la orogenia herciniana hace unos 300 millones de años. La orogenia alpina fracturó y elevó este zócalo, formando la Sierra de Guadarrama como un gran bloque levantado. Durante las glaciaciones del Cuaternario, los glaciares modelaron la montaña: circos glaciares, morrenas y lagunas como la Laguna Grande de Peñalara y la de los Pájaros. Hoy destacan también los canchales y los campos de piedras, producto de la erosión por hielo y deshielo.",
+   "vegetacion": "Lo más representativo son los pinares de pino albar o pino de Valsaín, los matorrales de piorno serrano y enebro rastrero y los pastizales de las zonas altas.",
+   "poblaciones": "En su ladera Norte, La Granja de San Ildefonso (Segovia) y en su ladera sur Rascafría (Madrid). Las ciudades de Madrid y Segovia se las puede considerar en su entorno próximo. Así como, otros núcleos importantes de población.",
+   "cultura": "Este resulta amplísimo. Por cercanía, destacaríamos el Palacio y los jardines de la Granja de San Ildefonso y el Monasterio del Paular en Rascafría. De la misma manera que en sus inmediaciones también se encuentra Segovia, ciudad patrimonio de la humanidad.",
+   "gastronomia": "La oferta gastronómica en todas las poblaciones de sus alrededores, es amplísima, muy conocida y afamada. Destacando los asados segovianos de cordero y cochinillo y los no menos conocidos judiones de la Granja."
+  },
+  "rutas": [
+   {
+    "nombre": "Ruta desde el Puerto de Cotos",
+    "acceso": "",
+    "descripcion": "El inicio es desde el aparcamiento del PUERTO DE COTOS entre las provincias de Madrid y Segovia y en la carretera del Puerto de Navacerrada a Rascafría. De aquí nos dirigimos hacia el centro de visitantes que lo dejamos a nuestra izquierda y de inmediato nos adentramos en el bosque por el camino que lleva a la laguna de Peñalara. Siguiendo esta pista dejamos a la derecha junto a una cabaña la senda que conduce a la laguna. En este punto, la pista toma pendiente hasta llegar a un collado desde donde se puede acceder directamente al refugio Zabala. Nosotros seguimos por la pista y subimos por la zona de las zetas hasta dos Hermanas. Al llegar al collado, continuamos dirección Noreste paralelos a la divisoria entre Madrid y Segovia. Tras un tramo de subida aburrida y de pendiente continuada accedemos directamente y sin dificultades a la cima.\n\nLa bajada la hacemos de manera circular, continuando por la divisoria hasta el conocido como “Risco de Claveles” formado por un pequeño caos de piedras graníticas con gran semejanza a muchos pasos pirenáicos. En alguno de los pasos de esta cresta se puede tener sensación aérea, teniendo cierto peligro en invierno si hay placas de hielo. Descendiendo por la divisoria y una vez abandonada la zona de rocas y piedras, llegamos a la confluencia con la senda PR-M-15, giramos y llegamos a la laguna de los pájaros. Desde aquí ya solo nos queda seguir la senda turística que pasa por la laguna y sigue hasta el puerto de cotos.",
+    "fecha": "Varias",
+    "desnivel": 650,
+    "tiempo": "5 horas",
+    "dificultad": "Fácil +",
+    "exigencia": "Media",
+    "paginaFicha": 14,
+    "perfil": [
+     {
+      "km": null,
+      "alt": 1800,
+      "punto": "Puerto de Cotos"
+     },
+     {
+      "km": null,
+      "alt": 2428,
+      "punto": "Peñalara"
+     }
+    ],
+    "fechaISO": null,
+    "tiempoHoras": 5
+   },
+   {
+    "nombre": "Ruta desde La Granja de San Ildefonso (Segovia)",
+    "acceso": "",
+    "descripcion": "Se trata de una preciosa excursión y muy completa que transita en su primera parte por los pinares de Valsaín, accediendo a continuación a la cumbre por zona granítica de alta montaña y posteriormente pasando por uno de los cresterios más emblemáticos de la Sierra de Guadarrama.\n\nPartimos desde el muro lateral Nordeste de los jardines del palacio de la Granja junto a la urbanización Caserío de Urgel. Empezamos por una pista de tierra hasta que en una de las curvas encontramos una pequeña senda de fuerte pendiente que discurre junto al muro que delimita los jardines. Esta senda termina en la esquina superior de los jardines donde encontramos una puerta metálica que abrimos. Desde este punto, ya podemos disfrutar de una bonita vista del Palacio. Ahora tomamos una senda que se dirige al Sureste teniendo a la derecha el representativo “cerro del moño de la tía Andrea” en donde se encuentra en su cima la silla del Rey. Desde este punto la senda discurre entre robles, helechos y pinos paralela al arroyo de los Carneros y finaliza en la pista (junto al puente sobre el arroyo) que viene desde el principio de la valla Suroeste de los jardines junto a la carretera CL-601. Es importante tomar referencia de este punto para en la bajada no equivocarnos y encontrar la senda por la que hemos subido. Continuando la pista, esta llega a un vado donde a la derecha podremos cruzar el arroyo por un pequeño paso de madera. A continuación, hay una bifurcación de sendas con cartel incluido. Elegimos la de la derecha que enlaza con una pista de laboreo maderero de fuerte pendiente. Al final de esta subida enlazamos de nuevo con una de las múltiples pistas forestales. Ascendiendo la pista y hacia la cota 1840 giramos a la derecha por una senda que nos lleva hasta la choza-refugio de Aranguez. En este punto abandonamos el sombrío recorrido por los pinares de Valsaín y comenzamos una fuerte subida en zigzag hasta pasado Dos Hermanas empalmar con la subida desde Cotos.\n\nLa vuelta la haremos siguiendo la ruta de la cresta de Claveles (al igual que la circular de Cotos) pero en vez de bajar hasta la Laguna de los Claveles seguimos hasta el puerto de los Neveros donde directamente una senda en dirección Oeste nos llevara hasta el punto en que nos desviamos hacia la choza Aranguez donde enlazaremos con la ruta de subida.",
+    "fecha": "Varias",
+    "desnivel": 1250,
+    "tiempo": "8 horas",
+    "dificultad": "Media -",
+    "exigencia": "Media-Alta",
+    "paginaFicha": 15,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1200,
+      "punto": "La Granja"
+     },
+     {
+      "km": null,
+      "alt": 1880,
+      "punto": "Choza Aranguez"
+     },
+     {
+      "km": null,
+      "alt": 2428,
+      "punto": "Peñalara"
+     }
+    ],
+    "fechaISO": null,
+    "tiempoHoras": 8
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   11,
+   15
+  ],
+  "notasRevision": [
+   "También es techo de Segovia (aparece en el listado de Castilla y León); aquí está como una sola entrada."
+  ]
+ },
+ {
+  "id": "aneto",
+  "nombre": "Aneto",
+  "altitud": 3404,
+  "comunidad": "Aragón",
+  "comunidades": [
+   "Aragón"
+  ],
+  "provincias": [
+   "Huesca"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [
+   "Aragón",
+   "Huesca",
+   "Pirineos"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 42.6311,
+  "lon": 0.6566,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/4252339778 (ele=3404) https://www.openstreetmap.org/node/4252339778",
+    "Wikidata Q115499206 https://www.wikidata.org/wiki/Q115499206 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "3403.349",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "EL ANETO con sus 3.404 metros es la montaña más alta de todos los Pirineos, de la Comunidad de ARAGÓN y de la provincia de Huesca. Se encuentra dentro del Parque Nacional Posets-Maladeta y dentro de este parque forma parte del macizo de las Maladetas.\n\nEl Macizo de las Maladetas se extiende de noroeste a sureste en el fondo del valle de Benasque y todo su cresterio está formado por cumbres que superan los 3.000 m. Siendo las principales de este a oeste, Pico del Alba, Maladetas Occidentales, Pico de la Maladeta, Abadías, Pico Maldito, Pico de Coronas, Aneto, Tempestades, Margalide y Russel.",
+   "geologia": "Los pirineos se formaron en la época terciaria por la compresión producida al colisionar las placas africana y euroasiática y la placa Ibérica. La zona del Aneto está principalmente constituida por terrenos de naturaleza granítica. La glaciación del cuaternario dio la forma y carácter a esta montaña. En su cara norte, a partir de los 2850 m aproximadamente, se encuentra el mayor glaciar de los Pirineos, con unas 100 ha de superficie que está en franca regresión, al igual que el resto de los glaciares en Europa. Es de reseñar que, en su vertiente norte, aún siendo cuenca del Ésera-Ebro, todas las aguas procedente de su glaciar se filtran por una sima (Forau de Aigualluts) y terminan en el rio Garona.",
+   "vegetacion": "En las zonas altas y por encima de los 2.500 m la vegetación es prácticamente inexsistente. En el resto del valle y dependiendo de la altitud, podemos encontrar, Robles, Hayas, Fresnos, Pino Negro y pastos ganaderos.",
+   "poblaciones": "Es una zona totalmente alejada de poblaciones de cierta entidad, siendo el pueblo de Benasque perteneciente a la comarca de la Ribagorza, la población más cercana.",
+   "cultura": "Es aconsejable visitar el pueblo de Benasque y su casco histórico medieval. Destacando la iglesia de Santa María, el Palacio de los Condes de Ribagorza y el Torreón de Casa Juste. También es interesante la visita a todos los pueblos de la llamada Solana y el pueblo de Chía.",
+   "gastronomia": "Debido a que es una zona turística tanto invernal como estival, la oferta gastronómica es amplia y de gran calidad. Como productos más autóctonos de la zona, destacaríamos la carne de vacuno del valle, el ternasco de Chía, las longanizas de Graus, La carne de caza mayor, las trufas, las judietas del valle, los tomates rosas…etc."
+  },
+  "rutas": [
+   {
+    "nombre": "Ruta clásica por La Renclusa (norte)",
+    "acceso": "Las rutas por la cara norte en época estival, parten todas desde la Besurta. Existen autobuses (junio-septiembre) de línea regular desde la barrera de Llanos del Hospital. Existe la opción en determinadas horas de autobús directo desde el pueblo de Benasque.\n\nPara las ascensiones por la cara sur desde el Plan de Senarta, parte una pista algo aérea que nos lleva al Puente de Coronas (Cabaña de Pescadores), desde donde se inicia la ascensión. También existen autobuses que hacen este trayecto, tanto desde el Plan de Senarta como desde el pueblo de Benasque. Desde noviembre a junio esta pista suele estar impracticable.",
+    "descripcion": "Desde la parada de autobuses de la Besurta (1.900 m.) parte una senda perfectamente señalizada que en 40’ y, salvando unos 240 m. de desnivel, llegamos al refugio de la Renclusa (2.140 m.). La pernoctación en este refugio es posiblemente la forma más razonable de realizar la ascensión.\n\nDesde el refugio salimos en dirección sur enfilando el pico de La Maladeta. Ya desde el inicio, comienza una inclinada pala de roca granítica, en donde hay que guiarse por los hitos marcados y, para no equivocarnos, vamos siempre en paralelo a la llamada cresta de los portillones que queda a nuestra izquierda. A las 2:30-3:00 horas de nuestra partida y cercanos a los 2.900 m. deberemos de divisar un pluviómetro. En este punto, giraremos a nuestra izquierda para encontrarnos con el paso del Portillón Superior. Es importante estar atento a la cota, pues un despiste o mala visibilidad nos conduciría al glaciar de la Maladeta, equivocando nuestro objetivo.\n\nEn el Portillón Superior (2,890 m.) tendremos por primera vez la vista del glaciar del Aneto, viéndose al fondo la montaña que le da nombre. Desde el Portillón realizamos un pequeño descenso que nos conduce al Glaciar. En época estival tendremos que remontar por un caos de rocas de grandes dimensiones hasta empezar a pisar los primeros hielos. Desde este punto el uso de material apropiado (piolet, crampones, pantalón largo…etc) se hace imprescindible. A continuación, cruzamos en diagonal el glaciar hasta llegar al collado de Coronas (3.200 m.), lugar donde se une la ascensión realizada por la ruta sur.\n\nA partir del collado, el glaciar gana en pendiente y al llegar a la cota 3.300 m. en época estival suele ser necesario el quitarse los crampones. Desde este punto y hasta la antecima ascendemos la llamada “cuesta del silencio”, cuyo nombre lo describe todo. Desde la antecima ya solo nos queda cruzar el famoso “Paso de Mahoma” de unos 40-50 metros de longitud, de roca muy sana pero tremendamente aéreo a ambos lados. Superada esta última dificultad habremos llegado a la cumbre a 3.404m. Y a unas 5-6 horas de nuestra partida.",
+    "fecha": "Varias",
+    "desnivel": null,
+    "tiempo": null,
+    "dificultad": null,
+    "exigencia": null,
+    "paginaFicha": null,
+    "perfil": [
+     {
+      "km": null,
+      "alt": 1893,
+      "punto": "La Besurta"
+     },
+     {
+      "km": null,
+      "alt": 2140,
+      "punto": "Refugio La Renclusa"
+     },
+     {
+      "km": null,
+      "alt": 2900,
+      "punto": "Portillón Superior"
+     },
+     {
+      "km": null,
+      "alt": 3201,
+      "punto": "Collado de Coronas"
+     },
+     {
+      "km": null,
+      "alt": 3404,
+      "punto": "Aneto"
+     }
+    ],
+    "nota": "El PDF solo incluye una ficha (pág. 22) al final de las dos rutas; aquí se asigna a la ruta sur. Según el texto, la cumbre se alcanza a unas 5-6 horas desde La Renclusa.",
+    "fechaISO": null,
+    "tiempoHoras": null
+   },
+   {
+    "nombre": "Ruta sur por Coronas",
+    "acceso": "Las rutas por la cara norte en época estival, parten todas desde la Besurta. Existen autobuses (junio-septiembre) de línea regular desde la barrera de Llanos del Hospital. Existe la opción en determinadas horas de autobús directo desde el pueblo de Benasque.\n\nPara las ascensiones por la cara sur desde el Plan de Senarta, parte una pista algo aérea que nos lleva al Puente de Coronas (Cabaña de Pescadores), desde donde se inicia la ascensión. También existen autobuses que hacen este trayecto, tanto desde el Plan de Senarta como desde el pueblo de Benasque. Desde noviembre a junio esta pista suele estar impracticable.",
+    "descripcion": "Se inicia desde el puente de Coronas (Refugio de Pescadores 1.950 m.) justo en el lugar donde nos deja el autobús. Se puede comenzar siguiendo el GR-11 hasta llegar a un cruce que nos desvía de la GR a la izquierda en dirección al Ibonet de Coronas. También se puede seguir el margen izquierdo del río (sin cruzar el puente de Coronas). Por ambas vías, atravesamos un bosque de pino negro y, por sendero empinado, llegamos al Ibonet (2.230 m.). Desde la pequeña Pleta del Ibonet, tenemos una subida en pendiente pero cómoda que nos lleva al Ibón Inferior de Coronas (2.600 m.) que atravesamos por su zona de desagüe girando a la izquierda 90º y dejando el Ibón a nuestra derecha. Siguiendo primero una suave cresta y a continuación un caos de piedras graníticas, llegamos a los Ibones del Medio y Superior (2.720 m.) de Coronas. En este lugar, tendremos una perfecta vista de nuestra ruta hasta el collado de Coronas, elevándose a su derecha la mole de la cima del Aneto y a la izquierda destacando el Pico Maldito. Más a la derecha veremos perfectamente perfilada la cresta de Llosás y totalmente a nuestra izquierda la cresta de Cregüeña con el Pico Aragüels en su parte final.\n\nDesde el Ibon superior empezamos una pronunciada subida por una zona de morrena que nos llevará a la base del collado de Coronas. Para acceder al collado (3.200 m.) será necesario el hacer una pequeña trepada donde el uso de las manos es imprescindible. Una vez en el collado, estaremos en la zona del glaciar y empalmaremos con la ruta norte que desde este punto nos lleva a la cima. Como alternativas para el descenso en cualquiera de las rutas, están las rutas del Salterillo y Barrancs. Aconsejadas ambas como idóneas para en época invernal y primaveral hacer el descenso con esquís.",
+    "fecha": "Varias",
+    "desnivel": 1600,
+    "tiempo": "12 horas",
+    "dificultad": "Media-Alta",
+    "exigencia": "Alta",
+    "paginaFicha": 22,
+    "perfil": [
+     {
+      "km": null,
+      "alt": 1950,
+      "punto": "Puente de Coronas"
+     },
+     {
+      "km": null,
+      "alt": 3201,
+      "punto": "Collado de Coronas"
+     },
+     {
+      "km": null,
+      "alt": 3404,
+      "punto": "Aneto"
+     }
+    ],
+    "fechaISO": null,
+    "tiempoHoras": 12
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   18,
+   22
+  ],
+  "notasRevision": [
+   "Solo hay una ficha (pág. 22) para las dos rutas descritas."
+  ]
+ },
+ {
+  "id": "mulhacen",
+  "nombre": "Mulhacén",
+  "altitud": 3479,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Granada"
+  ],
+  "sistema": "Sierra Nevada",
+  "techoDe": [
+   "Andalucía",
+   "Granada",
+   "Península Ibérica"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 37.0534,
+  "lon": -3.3116,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26864261 (ele=3479) https://www.openstreetmap.org/node/26864261",
+    "Wikidata Q209528 https://www.wikidata.org/wiki/Q209528"
+   ],
+   "distanciaWikidataKm": 0.02,
+   "wikidataEle": "3479",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "EL MULHACEN con sus 3.479 metros es la montaña más alta de la Península Ibérica, de la Comunidad de Andalucía, de Sierra Nevada y de la provincia de Granada. Se encuentra dentro del Parque Nacional de Sierra Nevada que es el de mayor extensión del país.\n\nSierra Nevada, forma parte de la Cordillera Penibética y esta, a su vez, del Sistema Bético que se extiende del sur al sureste de la península, empezando en el estrecho de Gibraltar hasta el cabo de la Nao y llegando a la Sierra de la Tramontana en Baleares.",
+   "geologia": "Al igual que los Pirineos, Sierra Nevada se formó durante la orogenia alpina, a mediados de la era terciaria (hace unos 30-20 millones de años), por el choque entre las placas africana y euroasiática. Estos empujes procedentes del sur plegaron y levantaron el conjunto, que sigue ascendiendo lentamente en la actualidad, lo que explica su gran altitud y su actividad sísmica.\n\nLa montaña se asienta sobre el llamado Complejo Nevado-Filábride, formado principalmente por pizarras metamórficas oscuras, las “lastras”, y esquistos micáceos, con algunos gneises y cuarcitas. Durante las glaciaciones del Cuaternario, los glaciares modelaron el relieve y dejaron circos, valles en artesa y lagunas de alta montaña, como las de la vertiente norte y la Laguna de la Caldera.",
+   "vegetacion": "Hasta los 1900 m. se pueden encontrar formaciones boscosas de robles, arces y pino silvestre. Por encima de esta altura aparecen enebros y piornos y en las cotas más altas la vegetación es muy escasa, pudiendo aparecer algún pastizal de alta montaña.",
+   "poblaciones": "En la vertiente sur nos encontramos con toda la Alpujarra granadina, siendo los pueblos más próximos Capileira y Trévelez. Por la vertiente Noroeste, destaca la cercanía de la ciudad de Granada.",
+   "cultura": "La ciudad de Granada es uno de los grandes referentes turístico-culturales a nivel mundial, en donde destaca la ciudad palatina de la Alhambra y el Generalife. De gran interés son La Catedral, Los barrios del Albaicin y Sacromonte y el Monasterio de la Cartuja. En la vertiente sur es de gran interés el visitar los pintorescos pueblos de la Alpujarra.",
+   "gastronomia": "Por la importancia de la ciudad de Granada su oferta es muy variada y extensa. Es de reseñar que nos encontramos en uno de los paraísos de las “tapas”, ¡todo un espectáculo!. En la zona de las Alpujarras sobresale el “Plato Alpujarreño”, de gran contundencia y reponedor después de una fuerte jornada montañera."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde la Hoya del Portillo (Capileira) por el refugio Poqueira",
+    "acceso": "Desde el pueble de Capileira en Las Alpujarras, hay que tomar la antigua carretera de la Sierra a lo largo de 10 km, a través de una pista de tierra, hasta alcanzar a 2.150 metros la barrera y el aparcamiento de la Hoya del Portillo..",
+    "descripcion": "La ascensión la hicimos en dos jornadas pernoctando en el refugio de Poqueira. Partimos del parking de la Hoya del Portillo por la vereda (PR-A26 perfectamente señalizada) que asciende junto a la barrera, dejando a la izquierda el Área Recreativa, adentrándonos en un pinar y comenzando la subida por amplios zig zags que seguimos hasta llegar a un amplio cortafuegos. Una vez en el cortafuegos giraremos a nuestra izquierda en un cruce perfectamente indicado. El sendero, este termina convirtiéndose de nuevo en pista donde ya se puede ver a lo lejos el refugio. La pista comenzará un ligero descenso y visualizando el refugio nos servirá como orientación para no equivocarnos en algún cruce. Tras recorrer casi 9 kms, 510 m. de desnivel positivo, 182 m. de desnivel negativo y 2 horas 45’ llegamos al refugio.\n\nA la madrugada siguiente, partimos del refugio (2.500 m) desandando la misma pista por la que habíamos llegado la tarde anterior. Al llegar a la cota 2.640 nos encontraremos un cruce que a la derecha seguiría al punto de partida del día anterior. Tomamos el de nuestra izquierda y al llegar a un collado de cota 2.705 nos encontramos con un cruce con la GR411a. A esa misma altura sale otra pista a nuestra derecha que nos conduce directamente al Mulhacen II 3.362m. y desde este punto ya solo tendremos que seguir por una loma que nos lleva directamente a la cima 3.479 m.\n\nEl descenso lo realizamos bajando a la laguna de la Caldera y desde allí por el cauce del rio Mulhacen que llega directamente al refugio. Desde este retomamos de vuelta el mismo camino del día anterior",
+    "fecha": "26/10/2013",
+    "desnivel": 1700,
+    "tiempo": "13 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Alta",
+    "paginaFicha": 30,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 2100,
+      "punto": "Hoya del Portillo (Capileira)"
+     },
+     {
+      "km": 9,
+      "alt": 2500,
+      "punto": "Refugio Poqueira"
+     },
+     {
+      "km": null,
+      "alt": 3479,
+      "punto": "Mulhacén"
+     }
+    ],
+    "fechaISO": "2013-10-26",
+    "tiempoHoras": 13
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   27,
+   30
+  ],
+  "notasRevision": [
+   "El acceso sitúa la barrera de la Hoya del Portillo a 2.150 m; el croquis dice 2.100 m."
+  ]
+ },
+ {
+  "id": "pico-del-lobo",
+  "nombre": "Pico del Lobo",
+  "altitud": 2274,
+  "comunidad": "Castilla-La Mancha",
+  "comunidades": [
+   "Castilla-La Mancha"
+  ],
+  "provincias": [
+   "Guadalajara"
+  ],
+  "sistema": "Sierra de Ayllón",
+  "techoDe": [
+   "Castilla-La Mancha",
+   "Guadalajara"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 41.1832,
+  "lon": -3.4663,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26863557 (ele=2274) https://www.openstreetmap.org/node/26863557",
+    "Wikidata Q6075132 https://www.wikidata.org/wiki/Q6075132"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "2274",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "EL PICO DEL LOBO con sus 2.274 se encuentra en la Sierra de Ayllón, la cual pertenece al Sistema Central en sus estribaciones más orientales. Es la cumbre más elevada de la Comunidad de Castilla-La Mancha y de la provincia de Guadalajara. Por estar en la divisoria de las dos mesetas castellanas y de las cuencas del Tajo y Duero, forma también parte de la provincia de Segovia. Por su ladera norte descienden las pistas de esquí de la estación de la Pinilla, ya en la vertiente segoviana.",
+   "geologia": "El Pico del Lobo pertenece al Macizo Hespérico y se formó durante la orogenia herciniana, hace unos 300 millones de años, que plegó y metamorfizó materiales muy antiguos del Paleozoico. Es una montaña compuesta principalmente por pizarras y gneises, con algunos granitos, siendo la pizarra arcillosa la roca más visible. La orogenia alpina fracturó y elevó este zócalo, dando lugar a la Sierra de Ayllón. Por último, la erosión glaciar y periglaciar del Cuaternario modeló sus laderas, de formas suaves y redondeadas, con canchales y pedreras en las zonas altas.",
+   "vegetacion": "La vegetación más extendida en esta sierra es el matorral, principalmente brezo, debido a los efectos de la ocupación humana (pastoreo y corta de leña). Aunque los bosques son escasos y no muy extensos, la zona inferior de la estación esta dentro de un pinar de repoblación.",
+   "poblaciones": "La población cercana más importante es Riaza en la provincia de Segovia. En la misma provincia y no a mucha distancia destacaríamos Ayllón y Sepúlveda. Próximo también y en la provincia de Guadalajara, está toda la zona de los pueblos negros.",
+   "cultura": "En Riaza hay que ver la Plaza Mayor, de forma circular y rodeada de soportales. También se encuentra la iglesia de Nuestra Señora del Manto del siglo XV. Otro lugar interesante que visitar es Ayllón, uno de los puebles más bonitos de la provincia de Segovia. En la zona de Guadalajara conviene visitar los pintorescos pueblos negros con su particular arquitectura en piedra de pizarra.",
+   "gastronomia": "No hay que dudarlo, estamos en la “costa” del cordero. Los asados de cordero lechal en horno de leña son un referente en cualquiera de los pueblos próximos de la vertiente segoviana. En Riaza también es afamada la torta de chicharrones. En la vertiente de Guadalajara y más concretamente en los pueblos negros, el plato más reconocido es el asado de cabrito."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde la estación de esquí de La Pinilla (Segovia)",
+    "acceso": "Aparcamiento de los apartamentos de la estación de esquí de la Pinilla en el termino municipal de Riaza en Segovia.",
+    "descripcion": "Salimos del aparcamiento por una pista asfaltada hacia la izquierda que rodea los edificios de apartamentos. Al pasar una curva, tomamos una senda que comienza a ganar altura rápidamente y con constancia. A continuación, atravesamos una cadena entre pinos. Aquí, hay un cartel indicando la distancia a la cima “4,5 km”. A partir de este punto, comienza el camino por una fuerte pendiente en zigzag, con la ventaja de ser todo en bosque y estar protegido del sol veraniego. Siguiendo las zetas acabamos en el llamado “Collado del Aventadero”, ya en la cuerda del límite de las provincias de Segovia y Guadalajara.\n\nAl llegar al Collado podemos observar desde este punto el Pico del Lobo y vemos un cartel que nos indica la distancia y el desnivel a nuestro destino. En menos de una hora desde el collado y con una prolongada subida de no excesiva pendiente, coronamos la cima. Esta se encuentra junto a las ruinas de un antiguo remonte de la estación.\n\nLa vuelta la realizamos siguiendo la misma ruta que la ascensión.",
+    "fecha": "18/07/2020",
+    "desnivel": 800,
+    "tiempo": "5 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 38,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1500,
+      "punto": "Parking La Pinilla"
+     },
+     {
+      "km": 1,
+      "alt": 1650,
+      "punto": ""
+     },
+     {
+      "km": 2,
+      "alt": 1833,
+      "punto": ""
+     },
+     {
+      "km": 3,
+      "alt": 2030,
+      "punto": ""
+     },
+     {
+      "km": 4,
+      "alt": 2180,
+      "punto": ""
+     },
+     {
+      "km": 5.1,
+      "alt": 2274,
+      "punto": "Pico del Lobo"
+     }
+    ],
+    "fechaISO": "2020-07-18",
+    "tiempoHoras": 5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   35,
+   38
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "pica-destats",
+  "nombre": "Pica d'Estats",
+  "altitud": 3143,
+  "comunidad": "Cataluña",
+  "comunidades": [
+   "Cataluña"
+  ],
+  "provincias": [
+   "Lleida"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [
+   "Cataluña",
+   "Lleida"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 42.6669,
+  "lon": 1.3979,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26864258 (ele=3143.45) https://www.openstreetmap.org/node/26864258",
+    "Wikidata Q1537733 https://www.wikidata.org/wiki/Q1537733"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "3143.45",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "LA PICA D´ESTATS con sus 3.143 m. está situada en el Parque Natural del Alto Pirineo. Es la montaña de más de 3.000 m. más oriental de la cordillera pirenaica. Se encuentra en la comarca leridana del Pallars Sobirá y dentro de esta en la Vall Ferrera. Es la cumbre más alta de la comunidad de Cataluña, de la provincia de Lérida y del departamento francés de Ariege, perteneciente a la región francesa de Ocitania. Está ubicada en el macizo del Montcalm, formado por la propia Pica, más la Punta Gabarro 3.115 m. y el Verdeguer 3.131 m.",
+   "geologia": "La Pica d’Estats se encuentra en la Zona Axial de los Pirineos, el núcleo más antiguo de la cordillera. Sus rocas, sobre todo gneises, esquistos y pizarras del Paleozoico, con intrusiones de granito, se formaron y deformaron durante la orogenia herciniana, hace unos 300 millones de años. Posteriormente, la orogenia alpina, por la colisión de la placa ibérica con la europea (hace entre 65 y 25 millones de años), fracturó y elevó este zócalo hasta crear la cordillera actual. Durante las glaciaciones del Cuaternario, los glaciares modelaron el macizo del Montcalm, dejando circos, aristas y numerosos lagos de origen glaciar, como los estanys de Sotllo y de Estats.",
+   "vegetacion": "Hasta la cota 1.900 hay bosques de pino silvestre y, principalmente, pino negro. Según se gana altura, la vegetación empieza a escasear encontrándose algún prado ganadero. Por encima de los 2.300 m es totalmente inexistente.",
+   "poblaciones": "Pese a encontrarnos en la zona central de las pirineos, se trata de una montaña lejana y en un valle de poca población. El pueblo más cercano es Areu y siguiendo el cauce del Noguera de Vallferrera, tenemos Alins y Araos hasta llegar a Llavorsí, donde nos adentramos en el cauce del Noguera Pallaresa.",
+   "cultura": "En la Vall Ferrera hay que visitar sus iglesias románicas, entre las que destacan la iglesia visigótica de San Francesc de Araós, la iglesia de Santa Maria de la Torre. las ermitas de San Quic de Alíns, la ermita prerrománica de San Lliser de Virós y Santes Creus de Buiro y la iglesia parroquial de San Julià de Ainet.",
+   "gastronomia": "Destacan sus contundentes guisos de montaña a base de carnes, verduras y legumbres. Como en todo el Pirineo la carne de vacuno es de gran calidad y como en todo Lérida se pueden degustar los caracoles a la jauna y los diferentes tipos de butifarra."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde el Pla de Boet (Vall Ferrera) por los lagos de Sotllo y Estats",
+    "acceso": "Desde la localidad de Llavorsí (Lerida)), hay que remontar la Vall Ferrera en dirección a las localidades de Araos y Allins hasta llegar al bonito pueblo de Areu, lugar ideal como base para hacer esta ascensión. Al final del pueblo sale una pista forestal de unos 11 km. (casi 1 hora en recorrerla) que nos lleva a una zona de aparcamiento cerca del Pla de Boet. La zona no tiene perdida pues una barrera impide la continuación por la pista.",
+    "descripcion": "Salimos del aparcamiento por una senda que nos lleva al refugio de Valferrera (otra alternativa como comienzo de la ascensión). A partir del refugio hay una fuerte subida en zigzag. Al final de esta subida, la senda bordea la montaña llegando a una zona de descenso donde hay una pequeña destrepada en donde unas cadenas nos facilitan el paso. A continuación, nos encontramos en el barranco de Sotllo donde subiremos a los lagos de Sotllo (2,340m.) y posteriormente Estats (2.471m.). Se trata de una preciosa zona de alta montaña en donde ya divisamos el coloso de la Pica D’Estats.\n\nA partir del último lago una empinada e inestable senda nos lleva al collado de Sotllo (2.884m.) en la divisoria entre España y Francia. Ahora descendemos en el lado francés por una senda de fuerte pendiente hasta casi llegar al lago de Coumette en donde nos incorporaremos al recorrido que viene desde el lado francés. A partir de ese punto nos queda una evidente y fuerte subida de unos 400 m. de desnivel por neveros y terreno descompuesto hasta la Pica D’Estats.",
+    "fecha": "08/08/2020",
+    "desnivel": 1800,
+    "tiempo": "12 horas",
+    "dificultad": "Media +",
+    "exigencia": "Alta",
+    "paginaFicha": 45,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1870,
+      "punto": "Parking"
+     },
+     {
+      "km": null,
+      "alt": 1940,
+      "punto": "Refugio de Vall Ferrera"
+     },
+     {
+      "km": null,
+      "alt": 2340,
+      "punto": "Lago de Sotllo"
+     },
+     {
+      "km": null,
+      "alt": 2471,
+      "punto": "Lago de Estats"
+     },
+     {
+      "km": null,
+      "alt": 2884,
+      "punto": "Collado de Sotllo"
+     },
+     {
+      "km": null,
+      "alt": 3143,
+      "punto": "Pica d'Estats"
+     }
+    ],
+    "fechaISO": "2020-08-08",
+    "tiempoHoras": 12
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   42,
+   45
+  ],
+  "notasRevision": [
+   "Altitud: el listado y el croquis dicen 3.152 m; la ficha de entorno y el mapa general dicen 3.143 m (cota oficial IGN). Se usa 3.143."
+  ]
+ },
+ {
+  "id": "mesa-de-los-tres-reyes",
+  "nombre": "Mesa de los Tres Reyes",
+  "altitud": 2446,
+  "comunidad": "Navarra",
+  "comunidades": [
+   "Navarra",
+   "Aragón"
+  ],
+  "provincias": [
+   "Navarra",
+   "Huesca"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [
+   "Navarra"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 42.9194,
+  "lon": -0.7275,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/1142984775 (ele=2446) https://www.openstreetmap.org/node/1142984775",
+    "Wikidata Q546180 https://www.wikidata.org/wiki/Q546180"
+   ],
+   "distanciaWikidataKm": 0.03,
+   "wikidataEle": "2446",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "La Mesa de los Tres Reyes 2.446 m. Es la mayor altitud de la Comunidad de Navarra. Se encuentra en el macizo de Larra-Belagua, en la zona occidental de los Pirineos. La cima es punto común a Francia, la Comunidad de Aragón y la Comunidad de Navarra. De ahí su nombre, al ser cima compartida con los Reinos de Aragón, Navarra y el Vizcondado de Rearme (Francia). En la parte de Navarra es la zona superior del valle del Roncal y en la de Aragón del valle de Ansó. Montañas cercanas son el Petrechema 2.371 m en el límite entre Aragón y Francia y el Aine 2.507 m ya en territorio francés.",
+   "geologia": "La Mesa de los Tres Reyes pertenece al Pirineo occidental, en la llamada Zona Surpirenaica, y está formada por una inmensa masa de roca caliza del Cretácico superior, depositada en un mar somero hace unos 90-70 millones de años. Estos materiales fueron plegados y elevados por la orogenia alpina. Sobre ellos actuó después la erosión glaciar del Cuaternario y, sobre todo, la disolución del agua en la roca, que ha creado un conjunto kárstico de gran importancia en el macizo de Larra- Belagua. La zona alta es irregular y quebrada, con lapiaces y profundas simas que hacen del lugar un verdadero parque espeleológico, y donde se encuentran algunas de las simas más profundas del mundo.",
+   "vegetacion": "Toda esta formación caliza, se combina con abundantes pastos ganaderos. En zonas más bajas se encuentra el pino negro y conforme seguimos bajando de altitud, nos encontramos con bosques de hayas y abetos.",
+   "poblaciones": "En el lado aragonés se encuentra Ansó y Echo. En la parte Navarra Isaba y Roncal.",
+   "cultura": "En el pueblo de Roncal, se encuentra la tumba del famoso tenor Julián Gayarre y la Iglesia de San Esteban. Muy interesante es la visita a cualquiera de los siete pueblos del valle, todos llenos de rincones con encanto que conforman sus calles empedradas y sus hermosas casas de montaña. En Ansó el conjunto urbano es de gran interés y tiene la particularidad de los estrechos pasillos de sus calles, también es de interés la iglesia parroquial de San Pedro de estilo gótico del siglo XVI.",
+   "gastronomia": "En el valle del Roncal podemos encontrar su famoso queso, sus chuletones, su chistorra, la trucha a la navarra, la cuajada y el patxaran casero. En el valle de Ansó comparte con el de roncal su carne vacuna y destaca por las migas de pastor, los guisos de cordero y el requesón."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde el refugio de Linza (Ansó)",
+    "acceso": "Desde la localidad de Ansó (Huesca), hay que ir hacia el norte por la carretera que va hacia el camping Zuriza y al refugio de Linza. Desde el camping de Zuriza y a 4,5 kms se llega al refugio. El parking del refugio es amplio con capacidad para unos 80 coches. La carretera es estrecha pero tiene buen firme. También se puede acceder desde el valle del Roncal (Navarra) por una carretera que llega al camping de Zuriza.",
+    "descripcion": "Salimos del refugio de Linza en dirección noreste y, allí mismo, hay un cartel que nos marca la ruta. Inicialmente vamos siguiendo la GRT-13 y la senda va subiendo poco a poco por suaves praderas hasta que llega al collado de Linzola. Hasta aquí comparte la misma ruta que para subir al Petrechema, en este punto cogemos dirección noroeste para bajar hacia la zona de Foya de la Solana. Continuando, vemos una pequeña pared rocosa por donde discurre la senda y atravesamos un pequeño caos de roca caliza. Subimos a la parte superior de esta formación rocosa y una vez al otro lado ya vemos un amplio valle que va directo hacia nuestro objetivo. Atravesamos varias pedreras y llegamos a un pequeño collado justo en la base de la cima. Bordeamos un poco el pico y accedemos tras una pequeña trepada donde hay que tener cuidado con las piedras que puedan caer.\n\nEn la cima se disfruta de unas vistas espectaculares de las vertientes aragonesa, francesa y navarra. Es de reseñar el poder observar el contraste de la vegetación del pirineo español con el correspondiente del lado francés.\n\nEn la cima se encuentra una imagen de San Francisco Javier y una maqueta metálica del castillo de Javier.\n\nLa vuelta la hicimos por el mismo camino.",
+    "fecha": "27/08/2020",
+    "desnivel": 1300,
+    "tiempo": "7 horas",
+    "dificultad": "Media",
+    "exigencia": "Media-Alta",
+    "paginaFicha": 50,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1338,
+      "punto": "Refugio de Linza"
+     },
+     {
+      "km": 1,
+      "alt": 1480,
+      "punto": ""
+     },
+     {
+      "km": 3,
+      "alt": 1800,
+      "punto": ""
+     },
+     {
+      "km": 4,
+      "alt": 1920,
+      "punto": ""
+     },
+     {
+      "km": 5,
+      "alt": 1856,
+      "punto": ""
+     },
+     {
+      "km": 6,
+      "alt": 2000,
+      "punto": ""
+     },
+     {
+      "km": 7,
+      "alt": 2100,
+      "punto": ""
+     },
+     {
+      "km": 8,
+      "alt": 2300,
+      "punto": ""
+     },
+     {
+      "km": 8.5,
+      "alt": 2446,
+      "punto": "Mesa de los Tres Reyes"
+     }
+    ],
+    "fechaISO": "2020-08-27",
+    "tiempoHoras": 7
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   47,
+   50
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "pena-trevinca",
+  "nombre": "Peña Trevinca",
+  "altitud": 2127,
+  "comunidad": "Galicia",
+  "comunidades": [
+   "Galicia",
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Ourense",
+   "Zamora"
+  ],
+  "sistema": "Macizo Galaico-Leonés",
+  "techoDe": [
+   "Galicia",
+   "Ourense",
+   "Zamora"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 42.2424,
+  "lon": -6.7961,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26864595 (ele=2127) https://www.openstreetmap.org/node/26864595",
+    "Wikidata Q3328243 https://www.wikidata.org/wiki/Q3328243"
+   ],
+   "distanciaWikidataKm": 0.03,
+   "wikidataEle": "2127",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "Peña Trevinca de 2.127 m, se encuentra ubicada al este de la provincia de Orense, en la Comarca de Valdeorras, y al noroeste de la provincia de Zamora en la comarca de Sanabria en el borde del Parque Natural del Lago de Sanabria. Es el punto más alto del Macizo de Trevinca, de la Comunidad de Galicia, de la Provincia de Orense y de la Provincia de Zamora en Castilla-León. El Macizo de Trevinca pertenece al conjunto montañoso de los Montes de León que, a su vez, están incluidos en el macizo Galaico- Leonés.",
+   "geologia": "Peña Trevinca pertenece al Macizo Galaico-Leonés, parte del Macizo Ibérico formado en la orogenia hercínica hace unos 350-300 millones de años. Predominan las rocas graníticas y metamórficas (esquistos y gneises), originadas en las raíces de aquella cordillera. La orogenia alpina volvió a elevar y fracturar el conjunto, y las glaciaciones del Cuaternario modelaron circos, morrenas y lagunas como la de los Peces. Al pie del macizo está el lago de Sanabria, el mayor lago glaciar de España.",
+   "vegetacion": "Toda la zona alta y, a partir de la laguna de los peces, es zona de abundantes pastos. Según nos acercamos al lago encontramos bosques de robles y castaños. También podemos encontrar abedules, acebos y tejos.",
+   "poblaciones": "En su vertiente norte la población más cercana es El Barco de Valdeorras (Orense) en la cuenca del río Sil. En su vertiente sur están los pueblos circundantes al Lago y como población más importante Puebla de Sanabria.",
+   "cultura": "Muy cerca del Lago de Sanabria se encuentra el imponente monasterio de San Martín de Castañedo, situado en la localidad del mismo nombre. Se trata de uno de los monasterios en pie más antiguos de España. Puebla de Sanabria es uno de los conjuntos urbanos de visita obligada. De todo su conjunto destaca el Castillo de los Condes de Benavente, La iglesia de Santa María del Azogue y la Casa Consistorial. En el Barco de Valdeorras no hay que perderse sus calles, su plaza mayor y el malecón.",
+   "gastronomia": "En la zona de Sanabria, destacan los chuletones de la ternera que lleva el nombre de la comarca. Son también típicas las alubias con manitas de cerdo, el caldo sanabrés o caldo de brezas, las setas de sus pinares y, como dulce, las rosquillas a la sartén. En la zona orensana es típico el Botelo, muy similar al cercano Botillo berciano. También es típico la Zorza (carne picada y adobada) y el Raxo (lomo de cerdo). En cuanto al vino, encontramos los Mencia y Godello tan representativos del valle del río Sil."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde la Laguna de los Peces (Sanabria)",
+    "acceso": "Desde Puebla de Sanabria (Zamora) se toma la carretera ZA-104 que va al Lago de Sanabria. Antes de llegar al Lago se gira a la izquierda y se toma la ZA-103 en dirección a San Martín de Castañeda. Se pasa el pueblo de San Martín de Castañesa y a 10 kms y, un poco antes de llegar a la laguna de los peces, nos encontramos un parking en el lado izquierdo de la carretera que es el punto de inicio de nuestra ruta.",
+    "descripcion": "Desde el Aparcamiento de la Laguna de los Peces, se inicia un itinerario señalizado con mojones de color azul oscuro que indica continuamente el camino hacia Peña Trevinca. La señalización es francamente buena.\n\nSalimos del aparcamiento para bajar unos metros dejando a la derecha la Laguna de los Peces. Arranca la subida por un camino bastante empedrado que nos dirige a una loma cruce de caminos con la ruta que nos llevaría al refugio de la Laguna de las Yeguas. Desde ese punto ya empezamos a ver al fondo de un precioso valle (rio Tera) la montaña de Peña Trevinca que forma la divisoria entre Zamora y Orense. A continuación, descendemos un valle que nos lleva al nacimiento del rio Tera. Cruzamos un arroyo y pasamos por el refugio Riopedro para luego llegar a un puente que nos cruzará el río Tera. Nuestro camino surca el amplio valle hacia la mole de peña Trevinca, visible delante de nosotros. Después de llanear por el margen derecho del rio, se llega a la majada Trevinca justo a los pies de la propia montaña. A partir de este punto tenemos que salvar un fuerte desnivel de aproximadamente 500 metros. Terreno con vegetación en la parte baja, y que poco a poco se va convirtiendo en roca. Por la zona alta y al estar el terreno mojado fue necesario el extremar el cuidado y poner las manos en algún determinado punto. La vuelta la hicimos por el mismo camino.",
+    "fecha": "19/09/2020",
+    "desnivel": 1050,
+    "tiempo": "9:15 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 54,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1700,
+      "punto": "Parking Laguna de los Peces"
+     },
+     {
+      "km": 1,
+      "alt": 1776,
+      "punto": ""
+     },
+     {
+      "km": 2,
+      "alt": 1860,
+      "punto": ""
+     },
+     {
+      "km": 3,
+      "alt": 1900,
+      "punto": ""
+     },
+     {
+      "km": 4,
+      "alt": 1920,
+      "punto": ""
+     },
+     {
+      "km": 5,
+      "alt": 1840,
+      "punto": ""
+     },
+     {
+      "km": 6,
+      "alt": 1723,
+      "punto": ""
+     },
+     {
+      "km": 7,
+      "alt": 1730,
+      "punto": ""
+     },
+     {
+      "km": 8,
+      "alt": 1608,
+      "punto": ""
+     },
+     {
+      "km": 9,
+      "alt": 1610,
+      "punto": ""
+     },
+     {
+      "km": 10,
+      "alt": 1610,
+      "punto": ""
+     },
+     {
+      "km": 11,
+      "alt": 1811,
+      "punto": ""
+     },
+     {
+      "km": 12.3,
+      "alt": 2127,
+      "punto": "Peña Trevinca"
+     }
+    ],
+    "fechaISO": "2020-09-19",
+    "tiempoHoras": 9.25
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   51,
+   54
+  ],
+  "notasRevision": [
+   "También es techo de Zamora (Castilla y León). Una sola entrada."
+  ]
+ },
+ {
+  "id": "el-torreon-caceres",
+  "nombre": "El Torreón (Calvitero)",
+  "altitud": 2400,
+  "comunidad": "Extremadura",
+  "comunidades": [
+   "Extremadura"
+  ],
+  "provincias": [
+   "Cáceres"
+  ],
+  "sistema": "Sierra de Béjar",
+  "techoDe": [
+   "Extremadura",
+   "Cáceres"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 40.2921,
+  "lon": -5.7408,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948345328 (ele=2399) https://www.openstreetmap.org/node/948345328",
+    "Wikidata Q115500570 https://www.wikidata.org/wiki/Q115500570 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "2399.336",
+   "comentario": "El vértice geodésico IGN se llama 'Calvitero', como explica el propio texto.",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "El Torreón de 2.400 m se encuentra en el extremo del llamado cordal del Calvitero en la Sierra de Béjar que a su vez pertenece al Sistema Central. En alguna publicación la sitúan como el extremo occidental de la Sierra de Gredos. Es la cima más elevada de la Comunidad Autónoma de Extremadura y de la Provincia de Cáceres. El mencionado cordal se sitúa en el límite de las provincias de Salamanca y Ávila, prolongándose unos 300 m en la provincia de Cáceres hasta la propia cima. Existe determinada confusión pues el vértice geodésico que se encuentra en la torre de su coronación tiene la denominación del Calvitero, aunque este pertenece a una loma elevada en la mitad del cordal. En el extremo norte de este cordal se encuentra la estación de esquí de la Covatilla.",
+   "geologia": "El Torreón forma parte del Sistema Central, un relieve intraplaca surgido por la orogenia alpina hace unos 30-20 millones de años. Esta compresión fracturó el zócalo hercínico, formado hace unos 350-300 millones de años, y lo elevó en bloques (horsts y fosas). La roca dominante es el granito, con algunos materiales metamórficos. Durante las glaciaciones del Cuaternario los hielos modelaron circos, valles y lagunas, cuyos vestigios son muy evidentes en el cordal.",
+   "vegetacion": "En gran parte del cordal y la vertiente de Candelario, predominan los piornos. Por debajo de los 1.800 m hay pequeños bosques de pino de repoblación y en cotas más bajas hay especies atlánticas, como el castaño, hayas y robles.",
+   "poblaciones": "La población más cercana es Candelario (Salamanca). Muy cerca y como núcleo de población más importante se encuentra la ciudad de Béjar (Salamanca). En la vertiente sur el pueblo más cercano es Hervás (Cáceres).",
+   "cultura": "El conjunto del pueblo de Candelario está declarado Bien de Interés Cultural. Es un precioso pueblo de montaña con construcciones muy características, con muros anchos de piedra, grandes balcones de madera, las célebres batipuertas y regaderas, que discurren por sus calles llevando las cristalinas aguas de la sierra. Tanto Béjar como Hervás son también de obligada visita.",
+   "gastronomia": "Lo más conocido y famoso de Candelario es su chacinería de cerdo ibérico. Durante siglos ha sido el principal sustento económico de esta localidad. Un plato típico son las patatas meneás con tocino."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde la plataforma del Travieso (Candelario) por el cordal del Calvitero",
+    "acceso": "Desde el pueblo de Candelario, muy próximo a Bejar (Salamanca). Parte una carretera bien asfaltada que nos conduce a una primera plataforma en la que se encuentra un hotel refugio, de aquí sale una pista forestal igualmente asfaltada que nos conduce a la segunda plataforma, conocida como plataforma del Travieso, a 1.850 m. de altura.",
+    "descripcion": "Desde el Aparcamiento de la plataforma del Travieso, se inicia un sendero señalizado con mojones. Existen varios senderos que pueden llevar a confusión, simplemente debemos de fijarnos en aquellos que cogen la máxima pendiente hacia la cresta de la montaña.\n\nEl sendero, bien marcado por abundantes hitos hace abundantes zetas que propician el ir ganando rápidamente altura hasta llegar a una altiplanicie de preciosa zona de piornales. Ahora, continuamos cómodamente por toda la cuerda, conocida como del Calvitero, hasta divisar una gran elevación donde se encuentra el Canchal de La Ceja 2.425m. (Techo de la provincia de Salamanca). Seguimos la senda y realizamos un pequeño desvío de la ruta para subir al Techo de Salamanca. Siguiendo la marcha por la cuerda que limita las provincias de Ávila y Salamanca, encontramos unas preciosas y sorprendentes vistas de un circo glaciar en el lado de la provincia de Ávila. Pronto comenzamos a divisar el inconfundible hito geodésico de nuestro destino.\n\nAntes de llegar, solo nos queda el descender por el conocido como “Paso del Diablo”, una corta canal de roca sana, de gran vértigo para los no acostumbrados, por el que descenderemos con cuidado con la opción de una cadena como ayuda. Superado este paso llegamos a la cumbre del Calvitero/Torreón (2401 metros). El pico es límite provincial de Cáceres, Ávila y Salamanca.\n\nLa vuelta la realizamos por el mismo itinerario pero sin desviarnos al Canchal de la Ceja.",
+    "fecha": "26/05/2021",
+    "desnivel": 980,
+    "tiempo": "7:00 horas",
+    "dificultad": "Media +",
+    "exigencia": "Media +",
+    "paginaFicha": 58,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1850,
+      "punto": "Plataforma del Travieso"
+     },
+     {
+      "km": 1,
+      "alt": 2104,
+      "punto": ""
+     },
+     {
+      "km": 2,
+      "alt": 2264,
+      "punto": ""
+     },
+     {
+      "km": 3,
+      "alt": 2360,
+      "punto": ""
+     },
+     {
+      "km": null,
+      "alt": 2393,
+      "punto": "El Calvitero"
+     },
+     {
+      "km": 4,
+      "alt": 2350,
+      "punto": ""
+     },
+     {
+      "km": null,
+      "alt": 2428,
+      "punto": "Canchal de la Ceja"
+     },
+     {
+      "km": 6,
+      "alt": 2390,
+      "punto": ""
+     },
+     {
+      "km": null,
+      "alt": null,
+      "punto": "Paso del Diablo"
+     },
+     {
+      "km": 7.5,
+      "alt": 2400,
+      "punto": "El Torreón"
+     }
+    ],
+    "fechaISO": "2021-05-26",
+    "tiempoHoras": 7.0
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   55,
+   58
+  ],
+  "notasRevision": [
+   "El final de la ruta dice 'Calvitero/Torreón (2401 metros)'; el resto del documento dice 2.400 m."
+  ]
+ },
+ {
+  "id": "pico-del-obispo",
+  "nombre": "Pico del Obispo",
+  "altitud": 2014,
+  "comunidad": "Región de Murcia",
+  "comunidades": [
+   "Región de Murcia"
+  ],
+  "provincias": [
+   "Murcia"
+  ],
+  "sistema": "Macizo de Revolcadores",
+  "techoDe": [
+   "Región de Murcia",
+   "Murcia"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 38.0681,
+  "lon": -2.2626,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/4606017199 (ele=2013.8) https://www.openstreetmap.org/node/4606017199"
+   ],
+   "distanciaWikidataKm": null,
+   "comentario": "Sin elemento en Wikidata; el vértice cercano 'Revolcadores' (1.999 m) es otra cota, a ~0,5 km.",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "El Pico del Obispo con sus 2.014 m es el punto más alto de la Comunidad de Murcia. Se encuentra en el llamado Macizo de los Revolcadores perteneciente a la Cordillera Prebética, siendo esta la parte más septentrional de todo el conjunto del Sistema Bético. Este sistema se extiende desde Gibraltar hasta Alicante, prolongándose por debajo del mar hasta la Sierra de la Tramontana en Mallorca. El Macizo de Revolcadores, también denominado como Sierra Seca, se encuentra en el extremo oeste del municipio de Moratalla (Murcia) muy próximo a las provincias de Albacete y Granada.",
+   "geologia": "El Pico del Obispo está formado por rocas sedimentarias, sobre todo calizas y dolomías del Jurásico y el Cretácico, depositadas en el antiguo margen del mar de Tethys hace unos 200-70 millones de años. La orogenia alpina plegó y fracturó estos materiales desde hace unos 30 millones de años, aunque con poca intensidad por su cobertura sedimentaria, y las capas más rígidas se rompieron en fallas y cabalgamientos. Después la disolución del agua en la caliza ha creado un relieve kárstico peculiar, con numerosas simas y cavidades.",
+   "vegetacion": "Predominan las encinas y los pinos carrascos, también hay un abundante sotobosque en donde encontramos romero, enebro y tomillo.",
+   "poblaciones": "Nos encontramos en la zona más despoblada de la Región de Murcia. Aunque perteneciente al municipio de Moratalla, la población próxima de mayor población es Caravaca de la Cruz.",
+   "cultura": "Caravaca de la Cruz es un lugar de referencia para el culto de la Iglesia Católica. Es una de las ocho ciudades Santas de la confesión católica y dispone del privilegio de celebrar año jubilar en torno a la Santísima y Vera Cruz de Caravaca. Posee innumerables Iglesias y Conventos, pero sobre todos ellos, destaca La Basílica de la Vera Cruz del siglo XVII. También posee un bello casco antiguo de origen medieval.",
+   "gastronomia": "De características similares a toda esta zona de Murcia. Destacando las migas ruleras, el empedrado, los potajes, los andrajos, gurullos, asados de cordero, embutidos de la matanza y el arroz de pollo campero. De dulces son típicas las yemas de Caravaca y los alfajores, dulce de origen árabe, hecho de miel, almendras, avellanas y obleas."
+  },
+  "rutas": [
+   {
+    "nombre": "Circular desde Inazares",
+    "acceso": "Desde Caravaca de la Cruz (Murcia) tomamos hacia el oeste la carretera RM730 que se dirige a la provincia de Granada. A unos 28 km tomamos un desvío a la derecha en dirección a Iznazares que se encuentra a 14 km desde este cruce. En el pueblo hay habilitado una zona de aparcamiento, pues en su interior es complicado dejar el vehículo.",
+    "descripcion": "Ruta circular con inicio y final en el pueblo de Iznazares (Murcia) a 1.330 m. En la salida de la parte alta del pueblo y junto al restaurante que hay en la localidad, tomamos un camino que tras pasar por la última edificación se convierte rápidamente en senda. A tan solo 100 m. de su inicio, nos encontramos una primera bifurcación de la misma. Cogemos la de la izquierda y tras una subida constante alcanzamos la cota 1.770 a 3 km desde el pueblo. A continuación, la senda realiza un pequeño descenso por la vertiente norte (tenía una pequeña capa de nieve el día de la subida) y a unos 200 m retoma de nuevo la subida hasta alcanzar un collado a cota 1850 m desde donde subimos al Majal de la Sima a 1930 m. Desde este punto ya podemos divisar al fondo el vértice geodésico de nuestro objetivo. Continuando la senda, nos toca un pequeño descenso hasta la cota 1870 m. donde comienza la subida final al Pico del Obispo.\n\nLa vuelta la realizamos comenzando por la misma senda de la ida y a unos 200 m. y junto a unas rocas tomamos otra senda a la izquierda que de forma muy empinada y siguiendo el cordal de la ladera nos lleva en unos 2,2 km a una pista forestal. Seguimos esta pista durante 3 km y en una curva nos encontramos una senda perfectamente señalizada que nos conduce directamente al pueblo de Iznazares.",
+    "fecha": "6/11/2021",
+    "desnivel": 850,
+    "tiempo": "5:30 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Fácil-Media",
+    "paginaFicha": 63,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1330,
+      "punto": "Inazares"
+     },
+     {
+      "km": 1.3,
+      "alt": 1443,
+      "punto": ""
+     },
+     {
+      "km": 2,
+      "alt": 1540,
+      "punto": ""
+     },
+     {
+      "km": 3,
+      "alt": 1568,
+      "punto": ""
+     },
+     {
+      "km": 4,
+      "alt": 1800,
+      "punto": ""
+     },
+     {
+      "km": 5,
+      "alt": 1920,
+      "punto": ""
+     },
+     {
+      "km": 6,
+      "alt": 1918,
+      "punto": ""
+     },
+     {
+      "km": 6.6,
+      "alt": 2014,
+      "punto": "Pico del Obispo"
+     }
+    ],
+    "fechaISO": "2021-11-06",
+    "tiempoHoras": 5.5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   60,
+   63
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "aitxuri",
+  "nombre": "Aketegui-Aitxuri",
+  "altitud": 1551,
+  "comunidad": "País Vasco",
+  "comunidades": [
+   "País Vasco"
+  ],
+  "provincias": [
+   "Guipúzcoa"
+  ],
+  "sistema": "Sierra de Aizkorri",
+  "techoDe": [
+   "País Vasco",
+   "Guipúzcoa"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 42.9588,
+  "lon": -2.33,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/4635099755 (ele=1508) https://www.openstreetmap.org/node/4635099755",
+    "Wikidata Q411031 https://www.wikidata.org/wiki/Q411031"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "1508",
+   "comentario": "El vértice IGN 'Aketegi' está a ~0,6 km (42.9588,-2.3299). OSM y Wikidata dan 1.508 m para Aitxuri, valor erróneo; la altitud aceptada es 1.551 m.",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "Situado en la Sierra de Aitzgorri y esta, a su vez, perteneciente a los Montes Vascos. Es el punto más alto de la Comunidad del País Vasco y está situado en la provincia de Guipúzcoa. En la vertiente suroeste se abren las campas de Urbia, que se sitúan a 1000 m de altitud y se cierran por un lado con el macizo del Aitzgorri y por el otro con el Zabalandi. El valle se extiende de este a oeste, con un acceso desde el santuario de Arantzazu en Oñate y otro por San Adrián. Estas campas son lugar de pasto desde tiempos prehistóricos. La vertiente noroeste es bastante vertiginosa.",
+   "geologia": "El Aketegui-Aitxuri está formado sobre todo por calizas del Cretácico, depositadas en un mar somero hace unos 100-70 millones de años, que forman una gran masa que se extiende de este a oeste. La orogenia alpina plegó y elevó estos materiales hace unos 30-20 millones de años, y la erosión posterior los modeló. La disolución del agua en la caliza ha creado un relieve kárstico con simas, dolinas y lapiaces, muy visible en las campas de Urbia.",
+   "vegetacion": "Abunda la vegetación correspondiente al clima húmedo atlántico, con bosques de hoja caduca, como robles, hayas y abedules. Por encima de los 1.000 m hay abundantes pastos ganaderos.",
+   "poblaciones": "La población cercana más importante es Oñate y no muy distante de esta se encuentra Mondragón.",
+   "cultura": "En el lugar de inicio de una de las rutas de ascenso más frecuentadas, se encuentra el Santuario de Arantzazu. Es de la Orden de los Franciscanos. Su basílica, construida en la década de 1950, es una obra arquitectónica, escultórica y artística de gran relevancia, en la que han trabajado eminentes artistas de renombre internacional (Saenz de Oiza, Oteiza, Chillida….). En Oñate no hay que perderse el edificio de la Universidad del siglo XVI y la Iglesia Parroquial de San Miguel Arcángel.",
+   "gastronomia": "Nos encontramos en el corazón de Guipúzcoa. Por lo tanto, la cocina de esta zona forma parte de la cultura y tradición gastronomica vasca, todo un arte de cuidar la materia prima tanto en verduras y legumbres, así como, carnes y pescados."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde el Santuario de Arantzazu por las campas de Urbia",
+    "acceso": "En la AP1 entre Vitoria y Eibar, tomamos la salida a la altura de Mondragón (Guipuzcoa). Desde allí cogemos la GI-267 y a 2 kms nos encontramos con el cruce que nos lleva a Oñate por la GI-2630. Circunvalamos Oñate y seguimos las señales que indican al Santuario de Arantzazu que se encuentra a unos 10 kms. Ya en el santuario tratamos de sobrepasarlo y aparcar en la parte más alta, justo donde ya no se puede continuar en vehículo y empieza nuestra ruta.",
+    "descripcion": "Comenzamos atravesando una cancela verde en la que hay un cartel que marca el itinerario a las praderas de Uría. Tomamos una agradable pista que se introduce en un precioso y sombrío hayedo. El primer kilómetro y medio de esta pista se asemeja en su firme al de los restos de algunas calzadas romanas, añadiendo un encanto especial al recorrido. La pista se va estrechando poco a poco hasta convertirse en una cómoda senda que va ganando en pendiente y, pasado algo más de una hora desde nuestra partida (3,7 kms y 400 m de desnivel positivo), llegamos al collado Elorrola donde empezamos un ligero descenso hasta la Ermita de Urbía. A partir de aquí, comenzamos a cruzar los preciosos prados de las campas del mismo nombre. A continuación, tomamos una pista ancha y muy evidente que nos dirige hasta un conjunto de caseríos y/o bordas (5,7 kms desde el inicio y cota de 1.227 m.). Superadas estas bordas, comienza la subida más fuerte de toda la excursión, salvando en un poco más de 1 km un desnivel de 300 mts. Esta ultima parte del recorrido es todo por roca caliza pero perfectamente señalizado. Finalmente llegamos a la cresta y nos dirigimos al vértice geodésico. Dicho vértice fue denominado por el IGN como Aizcorri (tomando el nombre de esta zona) y ahora se le denomina Aketegui y se encuentra junto a otra peña cercana 1 metro más elevada que es el Aitxuri.\n\nLa vuelta la realizamos por el mismo camino de la subida.",
+    "fecha": "27/05/2022",
+    "desnivel": 920,
+    "tiempo": "5:30 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 67,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 744,
+      "punto": "Monasterio de Arantzazu"
+     },
+     {
+      "km": 1,
+      "alt": 823,
+      "punto": "Hayedo"
+     },
+     {
+      "km": 2,
+      "alt": 906,
+      "punto": ""
+     },
+     {
+      "km": 3,
+      "alt": 1011,
+      "punto": ""
+     },
+     {
+      "km": 4,
+      "alt": 1118,
+      "punto": "Ermita de Urbia"
+     },
+     {
+      "km": 5,
+      "alt": 1112,
+      "punto": "Campas de Urbia"
+     },
+     {
+      "km": 6,
+      "alt": 1227,
+      "punto": "Caseríos / bordas"
+     },
+     {
+      "km": 7.2,
+      "alt": 1551,
+      "punto": "Aketegui-Aitxuri"
+     }
+    ],
+    "fechaISO": "2022-05-27",
+    "tiempoHoras": 5.5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   64,
+   67
+  ],
+  "notasRevision": [
+   "El listado lo llama 'Aitxuri-Aketegui' y la ficha 'Aketegui-Aitxuri'. El texto explica que el vértice es Aketegui y Aitxuri está 1 m más alto."
+  ]
+ },
+ {
+  "id": "san-lorenzo",
+  "nombre": "San Lorenzo",
+  "altitud": 2271,
+  "comunidad": "La Rioja",
+  "comunidades": [
+   "La Rioja"
+  ],
+  "provincias": [
+   "La Rioja"
+  ],
+  "sistema": "Sierra de la Demanda",
+  "techoDe": [
+   "La Rioja",
+   "Sierra de la Demanda"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 42.2426,
+  "lon": -2.9726,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948486220 (ele=2271.4) https://www.openstreetmap.org/node/948486220",
+    "Wikidata Q115509385 https://www.wikidata.org/wiki/Q115509385 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2271.111",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "El Monte de San Lorenzo con sus 2.271 m es el punto más alto de la Comunidad de La Rioja y de la Sierra de la Demanda. Tras el Moncayo es el segundo más alto del Sistema Ibérico. La sierra de la Demanda se extiende por las provincias de La Rioja, Soria y Burgos y debe su nombre a un antiguo y dilatado litigio sobre utilización de terrenos y pastos que data del siglo XVI. En su ladera norte se encuentra la estación de esquí de Valdezcaray.",
+   "geologia": "Su núcleo es un macizo paleozoico, formado hace más de 300 millones de años, con areniscas, cuarcitas y pizarras que fueron plegadas por la orogenia hercínica. Sobre él se depositaron después sedimentos mesozoicos, sobre todo calizas, dolomías y areniscas, que son las rocas visibles en buena parte de la montaña. La orogenia alpina volvió a elevar y fracturar el conjunto hace unos 30-20 millones de años. Las glaciaciones del Cuaternario dejaron huellas de escasa dimensión, limitadas a la parte alta del San Lorenzo.",
+   "vegetacion": "En todo el entorno del valle predominan los Hayedos y Robledales. Ya en la zona alta, el recorrido está exento de vegetación arbórea y las especies predominantes son la del matorral, caracterizado por enebros rastreros y diminutas retamas.",
+   "poblaciones": "La población más cercana es el pueblo turístico de Ezcaray que se encuentra a unos 15 km. y, próximo a este, está la localidad de Santo Domingo de la Calzada.",
+   "cultura": "Ezcaray es uno de los conjuntos de arquitectura popular más interesantes de toda la Rioja. Merece la pena pasear y perderse por sus calles y plazas. Destaca la iglesia de Santa María la Mayor del siglo XVI, siendo el único ejemplo de estilo gótico aragonés en la Rioja. Santo Domingo de la Calzada es uno de los referentes culturales de la Rioja. Su historia y desarrollo está estrechamente ligada al Camino de Santiago. Como monumento principal destacamos su Catedral que comenzó su construcción en el siglo XII.",
+   "gastronomia": "No todo es vino en la Rioja, aunque de aquí venga dada su merecida fama internacional. Su buena huerta hace que el pimiento y su derivado el pimentón estén casi siempre presentes. Como platos más representativos de la región destacaríamos la caldera de caparrones, las patatas a la riojana, las chuletas al sarmiento y el bacalao a la riojana. Ezcaray se ha situado como en un referente gastronómico de toda la región Dispone de varios restaurantes que lo han convertido en parada obligada para degustar y disfrutar de su cocina."
+  },
+  "rutas": [
+   {
+    "nombre": "Circular desde la estación de esquí de Valdezcaray",
+    "acceso": "Desde Ezcaray tomamos la carretera LR-415 en dirección a la estación de esquí de Valdezcaray. A 2,5 kilómetros del pueblo nos encontramos un cruce con fuerte giro a la izquierda, donde tomamos la LR-416 que a 14 kilómetros de este punto termina en el parking de la estación de esquí.",
+    "descripcion": "Ruta circular con inicio y final en el parking de la estación de esquí a 1.550 m. Junto a la salida del telesilla de la base de la estación, tomamos el evidente trazado de una pista verde, denominada la cascada, que salvando un desnivel de unos 100 mts nos conduce al núcleo base de la estación. Desde el núcleo y, mirando hacia el pico San Lorenzo (sur), seguimos la traza de la pista roja que discurre más a la derecha (Oeste) tratando desde este momento de ir cogiendo la máxima pendiente por las pistas que bordean la estación hasta encontrarnos en la pista llamada Dos Torrentes, de fuerte pendiente y que transcurre al norte del depósito de agua para el sistema de innivación artificial de la estación. Finalmente llegamos al final del telesilla denominado Colocobia a 1.968 m. Desde este punto y, enfilando hacia el San Lorenzo (sureste), cogemos una senda empinada y muy evidente, en la que durante 1 km no bajaremos nunca de una pendiente del 30% y que nos conduce directamente a la cima, donde tras 1 hora 25 min. 3 kms y 720 m. de desnivel llegamos al vértice geodésico situado en su punto más alto.\n\nLa bajada la realizamos por el borde opuesto de la estación. Primero por una fuerte pendiente que nos lleva a la caseta de llegada del telesilla Campos Blancos. Desde aquí, seguimos el trazado de una pista azul y, donde esta hace un fuerte giro, la abandonamos y seguimos hasta un collado a 1.888 m. Aquí encontramos una senda que nos baja hasta el núcleo de la estación, donde tomamos la pista de inicio que nos devuelve directamente al parking.",
+    "fecha": "15/10/2022",
+    "desnivel": 720,
+    "tiempo": "3:12 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 72,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1550,
+      "punto": "Parking estación"
+     },
+     {
+      "km": null,
+      "alt": 1640,
+      "punto": ""
+     },
+     {
+      "km": null,
+      "alt": 1968,
+      "punto": "Final telesilla Colocobia"
+     },
+     {
+      "km": 3,
+      "alt": 2271,
+      "punto": "San Lorenzo"
+     },
+     {
+      "km": null,
+      "alt": 2132,
+      "punto": ""
+     },
+     {
+      "km": null,
+      "alt": 1888,
+      "punto": "Collado"
+     }
+    ],
+    "fechaISO": "2022-10-15",
+    "tiempoHoras": 3.2
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   69,
+   72
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "alto-de-las-barracas",
+  "nombre": "Alto de las Barracas (Cerro Calderón)",
+  "altitud": 1838,
+  "comunidad": "Comunidad Valenciana",
+  "comunidades": [
+   "Comunidad Valenciana",
+   "Aragón"
+  ],
+  "provincias": [
+   "Valencia"
+  ],
+  "sistema": "Sierra de Javalambre",
+  "techoDe": [
+   "Comunidad Valenciana",
+   "Valencia"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 40.0773,
+  "lon": -1.0907,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/3056896514 (ele=1838) https://www.openstreetmap.org/node/3056896514",
+    "Wikidata Q8344234 https://www.wikidata.org/wiki/Q8344234"
+   ],
+   "distanciaWikidataKm": 0.16,
+   "wikidataEle": "1837",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "El Alto de las Barracas, también conocido como el Cerro Calderón, con sus 1.838 m es el punto más elevado de la provincia de Valencia y de la Comunidad Valenciana. Está dentro del Parque Natural de la Puebla de San Miguel y pertenece a la sierra de Javalambre y, esta a su vez, al Sistema Ibérico. Se encuentra en el Rincón de Ademuz, enclave de la provincia de Valencia situado dentro de la provincia de Cuenca y que limita al norte con la provincia de Teruel.",
+   "geologia": "El Sistema Ibérico, es una cadena alpina «intraplaca» de dirección NW-SE que va de Burgos a la costa valenciana. Está formado por calizas, dolomías y margas del Mesozoico, depositadas en un mar somero hace unos 200-70 millones de años. La orogenia alpina las plegó y elevó hace unos 30-20 millones de años, y la disolución del agua ha creado un relieve kárstico, muy visible en el norte de Cuenca y el sur de Teruel.",
+   "vegetacion": "Las formaciones vegetales más emblemáticas son las formadas por la sabina albar, el tejo y, principalmente, el pino albar o silvestre del que se pueden observar algunos ejemplares de considerable tamaño y edad. Como especies rastreras encontramos sabinas chaparras, tomillos y romeros.",
+   "poblaciones": "En sus proximidades no existen poblaciones importantes y de cierto interés. El pueblo de Ademuz es capital de la comarca y la población más cercana de importancia es Teruel a 1 hora de trayecto por carretera.",
+   "cultura": "Al estar enclavado entre las provincias de Cuenca y Teruel, merece la pena la visita a las ciudades de Cuenca, Teruel y el pueblo de Albarracín. La ciudad amurallada de Cuenca está declarada como Patrimonio de la Humanidad y posee lugares incontables de interés que justifican su visita. La ciudad de Teruel es famosa por su arquitectura Mudejar. Albarracín es una joya tanto por su enclave natural y patrimonio cultural. Figura en todas la listas y guías de los pueblos más bonitos y con encanto de España.",
+   "gastronomia": "La zona de Teruel es conocida por su trufa negra y su jamón con denominación propia. Como comidas más típicas encontramos el gazpacho del pastor, la caldereta de cordero, las madejas (tripas de cordero). Al igual que en el resto de Aragón, el ternasco es el plato que no falta en ninguna celebración. Las borrajas y el cardo son las verduras más características de la zona. En cuanto a postres destacan las trenzas y los suspiros de amante. Como comidas más típicas de toda la zona de Cuenca, destacamos el Zarajo (preparación conquense de las tripas), el Morteruelo (especie de paté de caza y cerdo), el Ajo Arriero y como postre el Alaju (pasta de miel y almendras cubierta de obleas)"
+  },
+  "rutas": [
+   {
+    "nombre": "Desde la pista de la Puebla de San Miguel (Rincón de Ademuz)",
+    "acceso": "Desde el pueblo de Ademuz nos dirigimos a la Puebla de San Miguel por una carretera comarcal muy virada y estrecha pero con magnífico asfalto. A unos 700 mts de la Puebla de San Vicente y a la izquierda, nos encontramos con una pequeña ermita (Ermita de San Roque). Junto a la ermita, cogemos una pista sin asfaltar que progresivamente va cogiendo cota. A 4 km del inicio de esta pista, la abandonamos en un brusco giro a la derecha tomando una nueva pista de fuerte pendiente y tramos hormigonados. A los 2,5 km en un pequeño cruce y donde la pista da un brusco giro a la izquierda, dejamos los vehículos y comenzamos la marcha a pie.",
+    "descripcion": "Desde el cruce donde dejamos los vehículos y a una cota de unos 1.630 m comenzamos por una pista empedrada de ligera pendiente ascendente. A 700 m del inicio y, tras atravesar una pequeña vaguada, nos encontramos un cruce en el que marca una señal la dirección al pino Vicente Tortajada. Tomamos la dirección al pino y el camino aumenta la pendiente hasta llegar a las proximidades del mencionado pino (1,5 km desde el inicio). Se trata de un pino albar de unos 250 años, debe su nombre a la persona que lo salvó de la tala hace unos 60 años. Siguiendo la pista llegamos a un cruce en el que una señal nos indica la dirección hacia el alto, donde en poco más de una hora desde la partida habremos llegado.\n\nLa vuelta la realizamos dirigiéndonos al sureste por una empinada ladera, donde hitos montañeros nos van dirigiendo correctamente. Justo antes de llegar al collado del Buey y, donde en unos prados se suaviza la pendiente, giramos por una pista a la derecha que nos llevará al barranco de la hoz y al punto donde a la ida encontramos el cartel que nos indicaba la dirección al pino Vicente. Desde este lugar cogeremos el corto tramo común con la ida que nos devuelve al punto de partida.",
+    "fecha": "29/10/2022",
+    "desnivel": 250,
+    "tiempo": "2:30 horas",
+    "dificultad": "Muy Fácil",
+    "exigencia": "Fácil",
+    "paginaFicha": 76,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1600,
+      "punto": "Punto de inicio"
+     },
+     {
+      "km": null,
+      "alt": 1838,
+      "punto": "Alto de las Barracas / Cerro Calderón"
+     }
+    ],
+    "fechaISO": "2022-10-29",
+    "tiempoHoras": 2.5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   73,
+   76
+  ],
+  "notasRevision": [
+   "El mapa general lo llama 'Cerro Calderón'; el texto aclara que son el mismo pico."
+  ]
+ },
+ {
+  "id": "pena-vieja",
+  "nombre": "Peña Vieja",
+  "altitud": 2614,
+  "comunidad": "Cantabria",
+  "comunidades": [
+   "Cantabria"
+  ],
+  "provincias": [
+   "Cantabria"
+  ],
+  "sistema": "Picos de Europa",
+  "techoDe": [
+   "Cantabria"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 43.174,
+  "lon": -4.8101,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/129961981 (ele=2614) https://www.openstreetmap.org/node/129961981",
+    "Wikidata Q8538492 https://www.wikidata.org/wiki/Q8538492"
+   ],
+   "distanciaWikidataKm": 0.16,
+   "wikidataEle": "2617",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "Peña Vieja, con sus 2.614 m es el punto más elevado de la Comunidad de Cantabria. Compite históricamente en ser la cota más alta con Torre Blanca, pero los últimos datos del IGN de 2017 le otorgan una cota ligeramente mayor. Está dentro del Parque Nacional de los Picos de Europa y, dentro de este, en su macizo central. Se sitúa en el extremo occidental de la comarca de Liébana y muy cercano a las provincias de Palencia, León y Asturias.",
+   "geologia": "Peña Vieja, es una gran masa de caliza de montaña del Carbonífero, formada hace unos 320-300 millones de años en un mar poco profundo. Esas calizas fueron plegadas y apiladas en mantos de cabalgamiento durante la orogenia hercínica, y la orogenia alpina volvió a elevar el conjunto hace unos 30-20 millones de años. Después, las glaciaciones del Cuaternario modelaron circos, valles y morrenas, y la disolución del agua en la caliza creó un paisaje kárstico con simas, lapiaces y depresiones profundas llamadas «jous».",
+   "vegetacion": "La cercanía al mar cantábrico hace que se desarrollen especies tanto atlánticas como mediterráneas. Por debajo de la cota 1.500 nos encontramos grandes zonas dominadas por encinas, robles y hayas. A partir de esa cota la vegetación es escasa y se limita a alguna pradera alpina. En la parte final de la ascensión nos encontramos con la grata visión de varias “edelweiss”.",
+   "poblaciones": "En sus proximidades y como acceso casi obligado está el turístico valle de Liébana con su capital Potes a pocos kilómetros.",
+   "cultura": "La Villa de Potes, tiene categoría de conjunto histórico. Como principal monumento se encuentra la Torre del Infantado, sede del Ayuntamiento. Lo más destacado a visitar en el valle es el monasterio de Santo Toribio de Liébana. Junto a Jerusalen, Roma, Santiago de Compostela y Caravaca de la Cruz, es uno de los lugares santos del cristianismo. Fue declarado monumento nacional en 1953. Durante el año jubilar, con su indulgencia plenaria, es un lugar habitual de peregrinaje.",
+   "gastronomia": "La gastronomía local se basa principalmente en platos de cuchara, contundentes, con bastantes calorías e ingredientes, necesarios para combatir los duros inviernos de esta comunidad. Destaca su afamado cocido lebaniego.\n\nEl valle es rico en abundantes pastos, con lo que la carne de su ganado es de muy buena calidad y también se dan muy bien las verduras y hortalizas. Encontramos por su cercanía a la costa cántabra, buenos pescados, así como, truchas y salmones procedentes del río Deva"
+  },
+  "rutas": [
+   {
+    "nombre": "Desde el teleférico de Fuente Dé por La Canalona",
+    "acceso": "Desde Potes tomamos la CA-185 y sobre el km 23 llegamos a Fuente Dé, donde en las proximidades del Parador de Turismo se encuentra el edificio de salida del Teleférico. Tomamos el Teleférico y tras seis minutos de viaje llegamos a su zona de llegada a una altitud de 1.840 m. conocida como “El Cable”. Al ser limitado el número de plazas, es conveniente sacar los tickets y reservar la hora on-line.",
+    "descripcion": "En el Cable comenzamos nuestra ruta en dirección norte por la pista de montaña que tiene su inicio en este punto. A poco más de 1 km y a la cota 1.900 nos encontramos una bifurcación de caminos. Tomamos el de la izquierda con dirección a los Horcados Rojos, pues a la derecha nos llevaría al refugio de Aliva. El camino continúa con una muy ligera pendiente y siempre en dirección NE. A los 2,5 km desde el inicio, nos encontramos otra bifurcación donde tomaremos la de la derecha. Por el otro lado iríamos a la zona de las antiguas minas. A partir de este punto, la pendiente empieza a tomar más fuerza. A los prácticamente 4 km desde el inicio, después de algo más de 1 hora de marcha y a la cota 2.230, nos desviamos al Este por la senda que lleva a “La Canalona”. A partir de este punto nos adentramos por una ladera más posterior canal en donde la senda, perfectamente marcada, no baja del 30% de pendiente. Al ser la base de la senda de material muy suelto y, dada la pendiente, el avance se hace “entretenido”. En menos de 30´ superamos la Canaleta y llegamos al collado del mismo nombre a 2.450 m. Desde este punto ya podemos disfrutar de la imponente figura de nuestro destino final. Seguimos una fácil senda que nos deja a unos 100 m de desnivel de la cima. Desde este punto ya no existe senda alguna y a intuición comenzamos a trepar ayudándonos de las manos en ciertos momentos y con precaución, pues había bastantes piedras inestables, llegamos a la cima de Peña Vieja. Para el regreso tomamos la misma ruta que en la subida.",
+    "fecha": "Varias",
+    "desnivel": 880,
+    "tiempo": "4:50 horas",
+    "dificultad": "Media +",
+    "exigencia": "Media +",
+    "paginaFicha": 80,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 1840,
+      "punto": "El Cable (teleférico)"
+     },
+     {
+      "km": null,
+      "alt": 1913,
+      "punto": "Desvío al refugio de Áliva"
+     },
+     {
+      "km": 4,
+      "alt": 2230,
+      "punto": "Desvío a La Canalona"
+     },
+     {
+      "km": null,
+      "alt": 2452,
+      "punto": "Collado de la Canalona"
+     },
+     {
+      "km": null,
+      "alt": 2614,
+      "punto": "Peña Vieja"
+     }
+    ],
+    "fechaISO": null,
+    "tiempoHoras": 4.83
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   77,
+   80
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "torrecerredo",
+  "nombre": "Torrecerredo",
+  "altitud": 2650,
+  "comunidad": "Asturias",
+  "comunidades": [
+   "Asturias",
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Asturias",
+   "León"
+  ],
+  "sistema": "Picos de Europa",
+  "techoDe": [
+   "Asturias",
+   "Castilla y León",
+   "León",
+   "Picos de Europa",
+   "Cordillera Cantábrica"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 43.1978,
+  "lon": -4.8529,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948414574 (ele=2649.23) https://www.openstreetmap.org/node/948414574",
+    "Wikidata Q115510635 https://www.wikidata.org/wiki/Q115510635 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "2649.227",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "Torrecerredo, con sus 2.650 m está situado en la divisoria de las comunidades de Asturias y Castilla-León. Es el punto más elevado del Parque Nacional de los Picos de Europa y de las Comunidades Autónomas de Asturias y Castilla-León. Se encuentra en el Macizo Central de los Picos de Europa que, a su vez, forman parte de la Cordillera Cantábrica. En la vertiente asturiana pertenece al Concejo de Cabrales y en la vertiente Leonesa al municipio de Posada de Valdeón.",
+   "geologia": "Torrecerredo, es una gran masa de caliza de montaña del Carbonífero, formada hace unos 320-300 millones de años en un mar poco profundo. La orogenia hercínica plegó esas calizas y las apiló en mantos de cabalgamiento, y la orogenia alpina volvió a elevar el conjunto hace unos 30-20 millones de años. Después, las glaciaciones del Cuaternario modelaron circos, valles y morrenas, y la disolución del agua en la caliza creó un paisaje kárstico con simas, lapiaces y depresiones profundas llamadas «jous».",
+   "vegetacion": "La cercanía al mar cantábrico hace que se desarrollen especies tanto atlánticas como mediterráneas. Por debajo de la cota 1.500 nos encontramos grandes zonas dominadas por encinas, robles y hayas, al igual que abundantes zonas de verdes pastos. A partir de esa cota la vegetación es escasa y se limita a alguna pradera alpina. Por encima de los 1800 m. La vegetación es inexistente y dadas las características kársticas del terreno es muy difícil el encontrar agua.",
+   "poblaciones": "En sus proximidades se encuentran todos los pueblos turísticos del Concejo de Cabrales donde por su cercanía y acceso inmediato destacamos Sotres, Tielve y Arenas de Cabrales. La población cercana más importante es Cangas de Onís. También las ciudades costeras de Llanes y Ribadesella se encuentran a una distancia muy razonable. En la vertiente leonesa, los núcleos de población más próximos son Caín y Posada de Valdeón, inicio o final de la famosa ruta del río Cares, no existiendo poblaciones de cierta relevancia en una cercanía razonable.",
+   "cultura": "En el Concejo de Cabrales destacaríamos: La Iglesia de Santa María de Llas en las Arenas. La Iglesia de Santa Cruz en Iguanzo. En cuanto a edificios civiles: los palacios de Cernuda y Navariego ambos del siglo XVII. Destacar que, en el vecino concejo de Cangas de Onís, podremos visitar el Santuario de Nuestra Señora de Covadonga.",
+   "gastronomia": "El nombre del Consejo al que pertenece nos evoca a su maravilloso y mundialmente conocido queso. Además de las típicas creaciones culinarias asturianas (Fabada, Pote, Cabrito, Embutidos, etc) y los pescados y mariscos del vecino Cantábrico, ofrece multitud de platos condimentados con su joya gastronómica, el queso."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde Sotres-Pandébano por el refugio de Urriellu",
+    "acceso": "En la localidad de Arenas de Cabrales cogemos la desviación al pueblo de Sotres. A unos 300m antes de llegar a Sotres encontraremos una curva muy cerrada hacia la izquierda donde sale una pista hacia la derecha que es la que tenemos que coger. Para no despistarnos, hay un cartel que pone a Aliva-Urriellu. A unos 400m de tomar la pista llegaremos a una bifurcación del camino donde giraremos a la derecha bajando a una pequeña aldea. Desde la aldea la pista sube en zig-zag en zona de asfalto hormigonado. Siguiendo la pista vamos encontrando pequeñas zonas de aparcamiento. De ser posible, intentamos llegar a la parte más alta de esta pista sobre los 1.100 m. de altitud. Dejando el vehículo en este lugar, cogemos una pista que en breves minutos nos lleva al collado de Pándebano.\n\nDesde el Collado de Pandébano, continuamos por una suabe pradera dejando a nuestra derecha el refugio de la Terenosa. Desde el refugio, el camino continúa subiendo por una media ladera hasta llegar al collado Vallejo. Pasado este collado, se entra en un pequeño descenso a partir del cual se afronta el tramo de mayor pendiente que nos conduce directamente al refugio a los pies del famoso e imponente Picu Urriellu o Naranjo de Bulnes.",
+    "descripcion": "A la salida del refugio de Urriellu (1950 m) tomamos una senda en dirección Noroeste dejando a nuestra espalda la imponente figura del Naranjo de Bulnes. Esta senda nos dirige directamente a la Brecha de los Cazadores. Dicha Brecha es un paso estrecho de poca dificultad (II) pero con una caída de varias decenas de metros, con lo que hay que prestar cuidado y atención. Recientemente se han instalado unos apoyos de ferralla que facilitan notablemente el paso. Solventada esta brecha llegamos a la Corona del Raso. Desde aquí (2180 m) hay que seguir el sendero bastante marcado (dirección Noroeste) que nos lleva a un collado evidente (2273 m) llamado la Horcada de Arenera. Desde este collado, comenzamos a bajar por el sendero siguiendo la dirección Suroeste hacia un pequeño jou. Tendremos que fijarnos en llegar a un collado y no bajar al Jou pues tendríamos que remontar. Llegado al collado, ya se puede divisar perfectamente el Pico de los Cabrones y la arista que une esta cima con Torre Cerredo. Una vez en este collado, hay varios senderos más o menos marcados que nos llevan a distintos lugares. Hay que tomar uno descendente que a los 150m se bifurca en dos. Tomamos el de la izquierda el cual se introduce en terreno rocoso en el cual debemos de guiarnos por Hitos y en el que hay alguna pequeña trepada (II). En este punto dejamos los bastones y nos ponemos el casco pues en la parte final puede haber caída de piedras. A partir de este punto, comienza la trepada final, consistente al principio en un terreno rocoso en el que hay que prestar atención a los Hitos y en el que hay que utilizar con frecuencia las manos. Finalmente llegamos al último tramo (II y III). Esta última trepada son unos 150m de recorrido muy aéreo que se hacen en diagonal por la pared Este que nos deja directamente en el Hito Geodésico (2650 m).\n\nEn la bajada del primer tramo, tendremos que extremar el cuidado pues no es apto para aquellos que tengan el más mínimo vértigo.",
+    "fecha": "13-14/09/2023",
+    "desnivel": 1800,
+    "tiempo": "12:30 horas",
+    "dificultad": "Media-Alta",
+    "exigencia": "Alta",
+    "paginaFicha": 85,
+    "perfil": [
+     {
+      "km": null,
+      "alt": 1950,
+      "punto": "Refugio de Urriellu"
+     },
+     {
+      "km": null,
+      "alt": null,
+      "punto": "Brecha de los Cazadores"
+     },
+     {
+      "km": null,
+      "alt": 2273,
+      "punto": "Horcada Arenera"
+     },
+     {
+      "km": null,
+      "alt": 2650,
+      "punto": "Torrecerredo"
+     }
+    ],
+    "fechaISO": "2023-09-13",
+    "tiempoHoras": 12.5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   81,
+   86
+  ],
+  "notasRevision": [
+   "También es techo de Castilla y León y de León; el listado lo escribe 'Torrecerredo' y el mapa general 'Torre Cerredo'. Una sola entrada."
+  ]
+ },
+ {
+  "id": "teide",
+  "nombre": "Teide",
+  "altitud": 3715,
+  "comunidad": "Canarias",
+  "comunidades": [
+   "Canarias"
+  ],
+  "provincias": [
+   "Santa Cruz de Tenerife"
+  ],
+  "isla": "Tenerife",
+  "sistema": "Volcán del Teide",
+  "techoDe": [
+   "Canarias",
+   "Santa Cruz de Tenerife",
+   "España"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 28.2727,
+  "lon": -16.6423,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/6447099369 (ele=3715) https://www.openstreetmap.org/node/6447099369",
+    "Wikidata Q38954 https://www.wikidata.org/wiki/Q38954"
+   ],
+   "distanciaWikidataKm": 0.13,
+   "wikidataEle": "3715",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "El Teide, con 3.715 m de altitud, es la cumbre más alta de España. Se encuentra en el centro de Tenerife, en la provincia de Santa Cruz de Tenerife, dentro del municipio de La Orotava. Forma parte del Parque Nacional del Teide y se alza sobre la gran depresión de Las Cañadas. Junto con Pico Viejo, constituye el conjunto volcánico que domina el paisaje de las cumbres de la isla.",
+   "geologia": "El Teide es un estratovolcán formado por sucesivas acumulaciones de lava y materiales piroclásticos. Entre sus rocas destacan los basaltos y las fonolitas. El complejo Teide–Pico Viejo creció dentro de la depresión de Las Cañadas, vinculada a la evolución de un antiguo edificio volcánico. Las coladas oscuras, los depósitos de piedra pómez y las formas erosionadas componen un paisaje de gran diversidad geológica.",
+   "vegetacion": "La vegetación de Las Cañadas corresponde al matorral de alta montaña, adaptado a la sequedad, la intensa insolación y los fuertes contrastes térmicos. Destacan la retama del Teide y el tajinaste rojo, cuya floración primaveral colorea el paisaje. En las cotas más elevadas la cubierta vegetal se hace muy escasa, aunque sobreviven plantas especializadas como la violeta del Teide. Muchos de estos vegetales son endemismos canarios.",
+   "poblaciones": "Entre las localidades que sirven de acceso al parque destacan La Orotava, en la vertiente norte, Vilaflor de Chasna, al sur, y Santiago del Teide, al oeste. Puerto de la Cruz ofrece alojamiento y servicios en la costa norte. Estas poblaciones permiten combinar la visita a las cumbres con los paisajes rurales de las medianías y los núcleos históricos de Tenerife.",
+   "cultura": "La Orotava conserva un notable casco histórico, con casas señoriales y balcones tradicionales de madera. Vilaflor y Santiago del Teide completan las visitas a los pueblos del entorno. En las cumbres, el aprovechamiento tradicional de la nieve, el agua y los recursos vegetales forma parte de la historia del paisaje. El Parque Nacional del Teide, creado en 1954, figura en la Lista del Patrimonio Mundial de la UNESCO desde 2007.",
+   "gastronomia": "La cocina del entorno ofrece papas arrugadas con mojo, conejo en salmorejo, gofio y guisos tradicionales canarios. En La Orotava, los guachinches permiten conocer una cocina casera ligada a los productos de la isla. Los vinos de la denominación de origen Valle de La Orotava acompañan estos platos y reflejan la tradición vitivinícola de sus medianías."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde Montaña Blanca por el refugio de Altavista",
+    "acceso": "El punto de inicio es el aparcamiento de Montaña Blanca, junto al km 40,6 de la carretera TF-21, en el Parque Nacional del Teide, a unos 2.350 m de altitud. Accedemos por esta carretera desde La Orotava, al norte, o desde Vilaflor, al sur. Antes de acudir debemos tramitar en Tenerife ON las reservas del sendero PNT 07 y del PNT 10, necesarias para completar la ascensión, y consultar el estado de los caminos y el equipamiento obligatorio.",
+    "descripcion": "Desde el aparcamiento tomamos el sendero PNT 07 por la pista de Montaña Blanca. El primer tramo asciende de forma progresiva entre depósitos claros de piedra pómez y pasa junto a los grandes bloques volcánicos conocidos como los Huevos del Teide. Al alcanzar la base de la ladera abandonamos la pista y seguimos el antiguo camino de subida al pico por Lomo Tieso. Aquí comienza el sector más exigente: una senda estrecha y pedregosa gana altura mediante continuas revueltas (30% pendiente media) hasta llegar al refugio de Altavista donde pasaremos la noche. La fuerte pendiente y la altitud aconsejan mantener un ritmo pausado. Desde Altavista continuamos por el PNT 07 sobre coladas de lava negra, con una pendiente menos acusada, hasta La Rambleta y el Mirador de La Fortaleza. Enlazamos con el sendero PNT 11 hacia la estación superior del teleférico y el inicio del PNT 10 Telesforo Bravo. Tras el control de acceso, el camino remonta el cono final por terreno volcánico acondicionado hasta el pico del Teide, a 3.715 m. Este último tramo mide unos 690 m (pendiente media del 30%) y requiere su propia reserva. La ascensión es de dificultad alta y salva aproximadamente 1.365 m de desnivel neto desde el aparcamiento.. Es necesario llevar agua pues no hay en toda la ruta, alimento, abrigo y el material exigido, y adaptar la actividad a las exigencias metereológicas propias de la altura.",
+    "fecha": "5-6/10/2026",
+    "desnivel": 1400,
+    "tiempo": "10 horas",
+    "dificultad": "Media",
+    "exigencia": "Alta",
+    "paginaFicha": 96,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 2350,
+      "punto": "Parking Montaña Blanca"
+     },
+     {
+      "km": null,
+      "alt": 3260,
+      "punto": "Refugio de Altavista"
+     },
+     {
+      "km": null,
+      "alt": 3715,
+      "punto": "Teide"
+     }
+    ],
+    "fechaISO": "2026-10-05",
+    "tiempoHoras": 10
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   93,
+   96
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "puig-major",
+  "nombre": "Puig Major",
+  "altitud": 1436,
+  "comunidad": "Islas Baleares",
+  "comunidades": [
+   "Islas Baleares"
+  ],
+  "provincias": [
+   "Islas Baleares"
+  ],
+  "isla": "Mallorca",
+  "sistema": "Sierra de Tramuntana",
+  "techoDe": [
+   "Islas Baleares",
+   "Mallorca"
+  ],
+  "tipo": "autonomico",
+  "estado": "hecho",
+  "lat": 39.8072,
+  "lon": 2.7941,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/788275291 (ele=1436) https://www.openstreetmap.org/node/788275291",
+    "Wikidata Q587189 https://www.wikidata.org/wiki/Q587189"
+   ],
+   "distanciaWikidataKm": 0.07,
+   "wikidataEle": "1436",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": {
+   "emplazamiento": "El Puig Major, con 1.436 m de altitud, es la cumbre más alta de Mallorca y de las Islas Baleares. Se levanta en la Sierra de Tramuntana, en el municipio de Escorca, al noroeste de la isla. Su cima está ocupada por una instalación militar del Ejército del Aire, con acceso restringido desde 1959, por lo que el acceso requiere de autorización especial.",
+   "geologia": "La Serra de Tramuntana está formada sobre todo por calizas y dolomías, plegadas y cabalgadas durante la orogenia alpina. Geológicamente, Mallorca es la prolongación mediterránea de las Cordilleras Béticas: el Sistema Penibético y el resto del conjunto bético continúan bajo el mar hasta el promontorio balear, del que emergen las islas. De ahí la afinidad estructural y litológica entre la Tramuntana y las sierras béticas andaluzas. El Puig Major muestra además un intenso modelado kárstico, con lapiaces, dolinas, simas y grandes paredes calizas.",
+   "vegetacion": "Por debajo de la cumbre dominan las carrascas y los acebuches, que dan paso a matorrales de montaña con almohadillas espinosas y a roquedos con numerosos endemismos baleares. Destaca el túrbit del Puig Major (Ligusticum huteri), planta endémica exclusiva de esta montaña, que crece en grietas y repisas rocosas de la vertiente norte. Es una umbelífera perenne de hojas muy divididas, que florece entre junio y septiembre y muere tras florecer. Se encuentra en peligro crítico de extinción, sobre todo por el ramoneo de las cabras asilvestradas. Comparte el roquedo con otros endemismos, como la hierba Alpagrostis barceloi, también propia de este macizo.",
+   "poblaciones": "Entre las localidades de acceso destacan Sóller, en la vertiente occidental, Fornalutx y Escorca, junto al santuario de Lluc. La carretera Ma-10 bordea el macizo y pasa por el túnel de Sa Calobra y el embalse de Cúber, y el de Gorg Blau, entre el Puig Major y el Massanella.",
+   "cultura": "La Serra de Tramuntana fue declarada Paisaje Cultural por la UNESCO en 2011, por su sistema tradicional de terrazas de piedra seca, caminos de herradura y gestión del agua. Cerca se encuentran el Monasterio de Lluc, principal santuario mariano de Mallorca, y las casas de nieve (cases de neu), donde se almacenaba la nieve para su uso en la isla.",
+   "gastronomia": "La cocina de Sóller y la sierra incluye la sopa mallorquina, el tumbet, el cordero y el cabrito asados, y los caracoles. En Sóller destacan las naranjas y los helados, y en Lluc, los embutidos como la sobrasada. En los dulces, la ensaimada y el gató de almendra; se acompañan con vinos de la isla y hierbas de Mallorca."
+  },
+  "rutas": [
+   {
+    "nombre": "Desde la carretera Ma-10 por las casas de nieve y la pista militar",
+    "acceso": "En la carretera MA10, conocida como carretera de la sierra, y que va desde la localidad Andrach hasta la de Pollenca. En el KM 37,700 y en dirección a Sóller hay un pequeño aparcamiento que será el inicio de nuestra ruta.",
+    "descripcion": "Partimos desde el pequeño aparcamiento, abandonando el asfalto por la ladera que sube hacia la sierra, entre encinas y roca caliza vamos buscando la poco definida senda procurando el acercarnos hacia la evidente vaguada del torrente que baja por la empinada canal.\n\nUna vez bien localizado el sendero ascendemos con pendiente muy progresiva, tratando de seguir la parte de la senda que discurre por el margen izquierdo del barranco. A partir de este punto avanzamos por una ladera de pendiente entre el 40-60% con zig-zags que levemente la suavizan. Por este sendero observamos como se conservan los restos de las antiguas casas de nieve (pozos de piedra donde se almacenaba la nieve para la obtención de hielo).\n\nAl final de esta empinada ladera (cota 1200 m), accedemos a un collado donde traspasamos una valla que indica el límite del recinto militar. En este punto nos incorporamos a la pista militar que sube al centro de observación del Ejercito del Aire. Tras recorrer unos 2 km por esta pista llegamos al puesto de vigilancia aérea situado en la cumbre de la montaña.",
+    "fecha": "12/11/2026",
+    "desnivel": 600,
+    "tiempo": "3 horas",
+    "dificultad": "Media - Baja",
+    "exigencia": "Media",
+    "paginaFicha": 102,
+    "perfil": [
+     {
+      "km": 0,
+      "alt": 818,
+      "punto": "Aparcamiento Ma-10"
+     },
+     {
+      "km": null,
+      "alt": 1200,
+      "punto": "Collado / valla militar"
+     },
+     {
+      "km": null,
+      "alt": 1436,
+      "punto": "Puig Major"
+     }
+    ],
+    "nota": "El texto sitúa el aparcamiento en el km 37,700 de la Ma-10; el croquis (pág. 101) pone PK 87,700.",
+    "fechaISO": "2026-11-12",
+    "tiempoHoras": 3
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   99,
+   102
+  ],
+  "notasRevision": [
+   "Ver nota de la ruta sobre el km de la Ma-10."
+  ]
+ },
+ {
+  "id": "el-chullo",
+  "nombre": "El Chullo",
+  "altitud": 2612,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Almería",
+   "Granada"
+  ],
+  "sistema": "Sierra Nevada",
+  "techoDe": [
+   "Almería"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 37.095,
+  "lon": -3.0001,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26862682 (ele=2612) https://www.openstreetmap.org/node/26862682",
+    "Wikidata Q115501840 https://www.wikidata.org/wiki/Q115501840 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2611.855",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la Provincia de Almería, pertenece a la cordillera Penibética y enclavado en el Parque Nacional de Sierra Nevada y en el límite de las provincias de Almería y Granada. Se accede desde el puerto de la Ragua que une la provincia de Granada con la Alpujarra almeriense. Goza de unas vistas espectaculares, desde la visión del mediterráneo al Sur y Este, a los picos del Mulhacen y la Alcazaba al Oeste.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "18/05/2026",
+    "desnivel": 600,
+    "tiempo": "4 horas",
+    "dificultad": "Fácil +",
+    "exigencia": "Media +",
+    "paginaFicha": 34,
+    "perfil": [],
+    "fechaISO": "2026-05-18",
+    "tiempoHoras": 4
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   34
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "el-torreon-cadiz",
+  "nombre": "El Torreón",
+  "altitud": 1654,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Cádiz"
+  ],
+  "sistema": "Sierra de Grazalema",
+  "techoDe": [
+   "Cádiz"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 36.7657,
+  "lon": -5.4225,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/692915049 (ele=1648) https://www.openstreetmap.org/node/692915049",
+    "Wikidata Q18984030 https://www.wikidata.org/wiki/Q18984030"
+   ],
+   "distanciaWikidataKm": 2.09,
+   "wikidataEle": null,
+   "comentario": "Wikidata sitúa este pico ~2 km al este (36.7645,-5.3991); se toma la posición de OpenStreetMap, coherente con el acceso por la A-372 entre Benamahoma y el puerto del Boyar.",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "Es el Techo de la Provincia de Cádiz, enclavado en el Parque Natural de la Sierra de Grazalema, siendo su punto más elevado. Pertenece al Sistema Bético y se encuentra situado entre el sector oriental de la provincia de Cádiz y la parte más occidental de la Serranía de Ronda. En la vertiente Norte del Pico destaca el famoso Pinsapar de Grazalema. La ascensión parte de un pequeño parking habilitado en la carretera A-372 entre Benamahoma y el puerto del Boyar. Para poder acceder a la ruta es necesario disponer de permiso que se solicita a la Junta de Andalucía.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "15/11/2024",
+    "desnivel": 800,
+    "tiempo": "4 horas",
+    "dificultad": "Fácil +",
+    "exigencia": "Media +",
+    "paginaFicha": 33,
+    "perfil": [],
+    "fechaISO": "2024-11-15",
+    "tiempoHoras": 4
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   33
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "cumbre-de-los-bonales",
+  "nombre": "Cumbre de los Bonales",
+  "altitud": 1053,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Huelva"
+  ],
+  "sistema": "Sierra Morena",
+  "techoDe": [
+   "Huelva"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 38.0456,
+  "lon": -6.3667,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/2228761699 (ele=1053) https://www.openstreetmap.org/node/2228761699"
+   ],
+   "distanciaWikidataKm": null,
+   "comentario": "OSM distingue Bonales Occidental (1.053 m, la cota del listado) y Bonales Oriental (1.059 m, a ~0,4 km). Se toma la occidental.",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "Está situado en el P.N. de la Sierra de Aracena y es el Techo de la provincia de Huelva. El acceso más habitual es por un sendero que parte del pueblo de Arroyomolinos. También hay la posibilidad de llegar desde el vecino monasterio de Tentudía, Techo de la provincia de Badajoz.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "10/07/2022",
+    "desnivel": 500,
+    "tiempo": "4 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Fácil",
+    "paginaFicha": 31,
+    "perfil": [],
+    "fechaISO": "2022-07-10",
+    "tiempoHoras": 4
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   31
+  ],
+  "notasRevision": [
+   "Altitud: el listado dice 1.053 m y la ficha 1.055 m. Se usa 1.053."
+  ]
+ },
+ {
+  "id": "moncayo",
+  "nombre": "Moncayo",
+  "altitud": 2314,
+  "comunidad": "Aragón",
+  "comunidades": [
+   "Aragón",
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Zaragoza",
+   "Soria"
+  ],
+  "sistema": "Sistema Ibérico",
+  "techoDe": [
+   "Zaragoza",
+   "Soria",
+   "Sistema Ibérico"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 41.7872,
+  "lon": -1.8397,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26864637 (ele=2314.3) https://www.openstreetmap.org/node/26864637",
+    "Wikidata Q115506344 https://www.wikidata.org/wiki/Q115506344 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2314.927",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "También conocido como Pico de San Miguel, se encuentra en el P.N. del Moncayo y es el Techo compartido de las provincias de Zaragoza y Soria. Igualmente, es el punto más alto de todo el Sistema Ibérico, el cual se extiende a lo largo de 500 km y en paralelo por el lado sur de la depresión del valle del Ebro, comenzando en la sierra de la Demanda (Burgos-La Rioja) y terminando en la de Javalambre (Teruel- Castellón). La ascensión más habitual se realiza por su lado Noreste partiendo del Santuario de la Virgen del Moncayo (Zaragoza). Por la vertiente soriana la ruta se realiza desde Cueva de Agreda (Soria).",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "26/10/2022",
+    "desnivel": 750,
+    "tiempo": "5 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 26,
+    "perfil": [],
+    "fechaISO": "2022-10-26",
+    "tiempoHoras": 5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   26
+  ],
+  "notasRevision": [
+   "Altitud: en el listado (fila de Soria) aparece 2.164 m, errata; la ficha y la fila de Zaragoza dicen 2.314 m."
+  ]
+ },
+ {
+  "id": "pico-de-las-nieves",
+  "nombre": "Pico de las Nieves",
+  "altitud": 1949,
+  "comunidad": "Canarias",
+  "comunidades": [
+   "Canarias"
+  ],
+  "provincias": [
+   "Las Palmas"
+  ],
+  "isla": "Gran Canaria",
+  "sistema": "Centro de la isla",
+  "techoDe": [
+   "Las Palmas",
+   "Gran Canaria"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 27.9619,
+  "lon": -15.5718,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948743580 (ele=1949.96) https://www.openstreetmap.org/node/948743580",
+    "Wikidata Q115508004 https://www.wikidata.org/wiki/Q115508004 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "1949.984",
+   "comentario": "El Morro de la Agujereada (1.957 m según Wikidata Q59932617) está a ~0,1 km.",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "El Pico de las Nieves, de 1.949 m, se alza en las cumbres de Gran Canaria. Junto al cercano Morro de la Agujereada, se considera el techo insular y provincial. Desde su cumbre se contemplan la caldera de Tejeda y el Roque Nublo, con el Teide en el horizonte en días despejados.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Desde Llanos de la Pez",
+    "acceso": "",
+    "descripcion": "La ruta elegida tiene el origen en LLANOS DE LA PEZ: Partimos del área recreativa y ascendemos entre pinos por la senda de subida al Pico de las Nieves, con tramos de fuerte pendiente y terreno resbaladizo por la abundante pinaza, hasta alcanzar el mirador.",
+    "fecha": "6/10/2026",
+    "desnivel": 300,
+    "tiempo": "2 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Fácil",
+    "paginaFicha": 97,
+    "perfil": [],
+    "fechaISO": "2026-10-06",
+    "tiempoHoras": 2
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   97
+  ],
+  "notasRevision": [
+   "El listado pone como techo de Las Palmas el 'Morrón de la Agujereada 1.960 m'; la ficha describe el Pico de las Nieves (1.949 m) y dice que, junto al Morro, se considera el techo insular."
+  ]
+ },
+ {
+  "id": "las-cabras",
+  "nombre": "Las Cabras",
+  "altitud": 2083,
+  "comunidad": "Castilla-La Mancha",
+  "comunidades": [
+   "Castilla-La Mancha"
+  ],
+  "provincias": [
+   "Albacete"
+  ],
+  "sistema": "Sierra de las Cabras",
+  "techoDe": [
+   "Albacete"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 38.0659,
+  "lon": -2.3913,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/3986900659 (ele=2080) https://www.openstreetmap.org/node/3986900659",
+    "Wikidata Q115504971 https://www.wikidata.org/wiki/Q115504971 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2080.453",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la provincia de Albacete. La Sierra de las Cabras es un macizo perteneciente al Sistema Bético. Se encuentra en la zona más septentrional de la provincia de Albacete y muy próxima a la Sierra de los Revolcadores donde se encuentra el Techo de la Comunidad de Murcia. La ascensión se inicia desde los Cortijos de la Carrasca a los que se llega desde Caravaca de la Cruz (Murcia).",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "26/12/2021",
+    "desnivel": 600,
+    "tiempo": "4 horas",
+    "dificultad": "Fácil +",
+    "exigencia": "Media",
+    "paginaFicha": 39,
+    "perfil": [],
+    "fechaISO": "2021-12-26",
+    "tiempoHoras": 4
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   39
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "pico-del-amor",
+  "nombre": "Pico del Amor",
+  "altitud": 1379,
+  "comunidad": "Castilla-La Mancha",
+  "comunidades": [
+   "Castilla-La Mancha"
+  ],
+  "provincias": [
+   "Ciudad Real",
+   "Toledo"
+  ],
+  "sistema": "Montes de Toledo",
+  "techoDe": [
+   "Ciudad Real"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 39.5739,
+  "lon": -4.1479,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/946766443 (ele=1380) https://www.openstreetmap.org/node/946766443"
+   ],
+   "distanciaWikidataKm": null,
+   "comentario": "",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "Es el Techo de la Provincia de Ciudad Real. Pertenece a la Cordillera de los Montes de Toledo. La ascensión se realiza desde Las Ventas con Peña Aguilera (Toledo), a través de la finca de la Peralosa.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "27/11/2022",
+    "desnivel": 500,
+    "tiempo": "5 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 41,
+    "perfil": [],
+    "fechaISO": "2022-11-27",
+    "tiempoHoras": 5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   41
+  ],
+  "notasRevision": [
+   "El listado lo llama 'Pico del Amor Oeste' con 1.375 m; la ficha dice 1.379 m. Se usa 1.379."
+  ]
+ },
+ {
+  "id": "cerro-mogorrita",
+  "nombre": "Cerro Mogorrita",
+  "altitud": 1864,
+  "comunidad": "Castilla-La Mancha",
+  "comunidades": [
+   "Castilla-La Mancha"
+  ],
+  "provincias": [
+   "Cuenca"
+  ],
+  "sistema": "Serranía de Cuenca",
+  "techoDe": [
+   "Cuenca"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 40.3447,
+  "lon": -1.7714,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948772165 (ele=1864.2) https://www.openstreetmap.org/node/948772165",
+    "Wikidata Q115506225 https://www.wikidata.org/wiki/Q115506225 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "1864.485",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la Provincia de Cuenca. Se encuentra en la Serranía de Cuenca. En su vertiente norte se encuentra el nacimiento del rio Tajo y en la sur el nacimiento del rio Jucar. La ruta parte desde el puerto del Cubillo en la carretera de Albarracín a Cuenca.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "31/10/2022",
+    "desnivel": 300,
+    "tiempo": "2 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Fácil",
+    "paginaFicha": 41,
+    "perfil": [],
+    "fechaISO": "2022-10-31",
+    "tiempoHoras": 2
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   41
+  ],
+  "notasRevision": [
+   "El título de la ficha lo escribe 'CERRO MOGORITA'."
+  ]
+ },
+ {
+  "id": "rocigalgo",
+  "nombre": "Rocigalgo",
+  "altitud": 1449,
+  "comunidad": "Castilla-La Mancha",
+  "comunidades": [
+   "Castilla-La Mancha"
+  ],
+  "provincias": [
+   "Toledo",
+   "Ciudad Real"
+  ],
+  "sistema": "Montes de Toledo",
+  "techoDe": [
+   "Toledo"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 39.5275,
+  "lon": -4.6157,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/563869458 (ele=1449) https://www.openstreetmap.org/node/563869458"
+   ],
+   "distanciaWikidataKm": null,
+   "comentario": "",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "Es el Techo de la provincia de Toledo Pertenece a la Cordillera de los Montes de Toledo y se encuentra dentro del Parque Nacional de Cabañeros. La ruta parte desde el aparcamiento donde se encuentra la caseta de información del Parque Nacional cerca de la zona conocida como Las Becerras.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "18/09/2021",
+    "desnivel": 850,
+    "tiempo": "7 horas",
+    "dificultad": "Fácil +",
+    "exigencia": "Media +",
+    "paginaFicha": 40,
+    "perfil": [],
+    "fechaISO": "2021-09-18",
+    "tiempoHoras": 7
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   40
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "almanzor",
+  "nombre": "Almanzor",
+  "altitud": 2591,
+  "comunidad": "Castilla y León",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Ávila"
+  ],
+  "sistema": "Sierra de Gredos",
+  "techoDe": [
+   "Ávila",
+   "Sierra de Gredos",
+   "Sistema Central"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 40.246,
+  "lon": -5.2975,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/1249815120 (ele=2592) https://www.openstreetmap.org/node/1249815120",
+    "Wikidata Q115499027 https://www.wikidata.org/wiki/Q115499027 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "2591.047",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la Provincia de Ávila, de la Sierra de Gredos y de todo el Sistema Central. La ruta normal de ascensión comienza en el parking de la Plataforma de Gredos tomando dirección a la Laguna Grande de Gredos, donde se encuentra el Refugio Elola y donde es conveniente pernoctar. La subida se realiza por una pedregosa y empinada canal hasta alcanzar el portillo del crampón que nos conduce a la base de la cima.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "15/09/2024",
+    "desnivel": 1400,
+    "tiempo": "14 horas",
+    "dificultad": "Media-Alta",
+    "exigencia": "Alta",
+    "paginaFicha": 91,
+    "perfil": [],
+    "fechaISO": "2024-09-15",
+    "tiempoHoras": 14
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   91
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "san-millan",
+  "nombre": "San Millán",
+  "altitud": 2131,
+  "comunidad": "Castilla y León",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Burgos"
+  ],
+  "sistema": "Sierra de la Demanda",
+  "techoDe": [
+   "Burgos"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 42.2319,
+  "lon": -3.2063,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948592536 (ele=2129) https://www.openstreetmap.org/node/948592536",
+    "Wikidata Q115509423 https://www.wikidata.org/wiki/Q115509423 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2131.022",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la Provincia de Burgos, pertenece a la Sierra de la Demanda y es el inicio desde el Noroeste del Sistema Ibérico. Otro nombre por el que es conocido es “El Torruco”. La ruta utilizada es la que parte desde el Área Recreativa de Zarcia en Santa Cruz del Valle Urbión. Desde dicha Área Recreativa elegimos para la ascensión la ruta de las cascadas. Ruta de gran belleza que transcurre por un torrente en la vertiente norte de la montaña y en el que se remontan un total de 3 cascadas con tramos de gran pendiente. Finalizada esta variante, se enlaza con una senda, ya sin vegetación, que nos conduce a una larga divisoria cimera desde la que accedemos fácilmente al pico.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Desde el Área Recreativa de Zarcia por la ruta de las cascadas",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "2/07/2026",
+    "desnivel": 1300,
+    "tiempo": "8 horas",
+    "dificultad": "Media",
+    "exigencia": "Media - Alta",
+    "paginaFicha": 92,
+    "perfil": [],
+    "fechaISO": "2026-07-02",
+    "tiempoHoras": 8
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   92
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "pena-prieta-sur",
+  "nombre": "Peña Prieta Sur",
+  "altitud": 2537,
+  "comunidad": "Castilla y León",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Palencia"
+  ],
+  "sistema": "Macizo de Fuentes Carrionas",
+  "techoDe": [
+   "Palencia"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 43.0219,
+  "lon": -4.7312,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/8265385417 (ele=2537) https://www.openstreetmap.org/node/8265385417",
+    "Wikidata Q5657857 https://www.wikidata.org/wiki/Q5657857"
+   ],
+   "distanciaWikidataKm": 0.03,
+   "wikidataEle": null,
+   "comentario": "En OSM figura como 'Peña del Infierno' (el texto dice 'también conocido por Pico del Infierno'). Peña Prieta principal está a ~0,2 km.",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la Provincia de Palencia. También conocido por Pico del Infierno. La denominación Sur viene de que es la cumbre secundaria de otra principal de cota similar pero que se encuentra íntegramente en Cantabria. Está dentro del Parque Natural de Fuentes Carrionas en la conocida como Montaña Palentina y pertenece al municipio de Cervera de Pisuerga. La ruta más habitual parte de Cardaño de Arriba, pasando por la laguna de Las Lomas. En su recorrido se puede coronar el Pico de las Tres Provincias, punto común a León, Cantabria y Palencia. Otra alternativa de ruta es partiendo desde el puerto de San Glorio.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "24/07/2024",
+    "desnivel": 1300,
+    "tiempo": "7 horas",
+    "dificultad": "Media",
+    "exigencia": "Media-Alta",
+    "paginaFicha": 90,
+    "perfil": [],
+    "fechaISO": "2024-07-24",
+    "tiempoHoras": 7
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   90
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "canchal-de-la-ceja",
+  "nombre": "Canchal de la Ceja",
+  "altitud": 2428,
+  "comunidad": "Castilla y León",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Salamanca"
+  ],
+  "sistema": "Sierra de Béjar",
+  "techoDe": [
+   "Salamanca"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 40.3045,
+  "lon": -5.7289,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/1241470032 (ele=2427) https://www.openstreetmap.org/node/1241470032",
+    "Wikidata Q5747046 https://www.wikidata.org/wiki/Q5747046"
+   ],
+   "distanciaWikidataKm": 0.66,
+   "wikidataEle": "2427",
+   "comentario": "",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "Es el Techo de la Provincia de Salamanca. Se encuentra en la Sierra de Bejar y forma parte del Cordal del Calvitero que se extiende desde la estación de esquí de la Covatilla hasta el Pico del Torreón (Techo de Extremadura). La ruta más directa parte desde la plataforma del Travieso.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "26/05/2021",
+    "desnivel": 600,
+    "tiempo": "5 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 87,
+    "perfil": [],
+    "fechaISO": "2021-05-26",
+    "tiempoHoras": 5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   87
+  ],
+  "notasRevision": [
+   "La ficha dice 2.428 m; en la ruta del Torreón el texto dice 2.425 m (IGN: 2.427)."
+  ]
+ },
+ {
+  "id": "cuchillejo",
+  "nombre": "El Cuchillejo",
+  "altitud": 933,
+  "comunidad": "Castilla y León",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "provincias": [
+   "Valladolid"
+  ],
+  "sistema": "Meseta Norte",
+  "techoDe": [
+   "Valladolid"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 41.5488,
+  "lon": -3.996,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/5278090581 (ele=934) https://www.openstreetmap.org/node/5278090581",
+    "Wikidata Q115502515 https://www.wikidata.org/wiki/Q115502515 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "932.22",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la Provincia de Valladolid. Se encuentra en plena meseta castellana entre Valladolid y Peñafiel.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "25/11/2021",
+    "desnivel": 200,
+    "tiempo": "2 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Fácil",
+    "paginaFicha": 89,
+    "perfil": [],
+    "fechaISO": "2021-11-25",
+    "tiempoHoras": 2
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   89
+  ],
+  "notasRevision": [
+   "Título con errata en el PDF: 'EL CUCHILLEJO (933) m)'."
+  ]
+ },
+ {
+  "id": "tentudia",
+  "nombre": "Cerro de Tentudía",
+  "altitud": 1112,
+  "comunidad": "Extremadura",
+  "comunidades": [
+   "Extremadura"
+  ],
+  "provincias": [
+   "Badajoz"
+  ],
+  "sistema": "Sierra Morena",
+  "techoDe": [
+   "Badajoz"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 38.0542,
+  "lon": -6.3384,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/7340347606 (ele=1112) https://www.openstreetmap.org/node/7340347606",
+    "Wikidata Q115510384 https://www.wikidata.org/wiki/Q115510384 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "1112.446",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo de la Provincia de Badajoz. Se encuentra junto al Monasterio de Tentudía considerado una de las joyas del mudéjar español. Aunque existen varias rutas marcadas para senderistas, se puede acceder directamente en coche.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "10/07/2022",
+    "desnivel": 30,
+    "tiempo": "0 horas",
+    "dificultad": "Ninguna",
+    "exigencia": "Ninguna",
+    "paginaFicha": 59,
+    "perfil": [],
+    "fechaISO": "2022-07-10",
+    "tiempoHoras": 0
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   59
+  ],
+  "notasRevision": [
+   "Altitud: el listado dice 1.112 m (coincide con IGN) y la ficha 1.181 m. Se usa 1.112."
+  ]
+ },
+ {
+  "id": "gorbea",
+  "nombre": "Gorbea",
+  "altitud": 1482,
+  "comunidad": "País Vasco",
+  "comunidades": [
+   "País Vasco"
+  ],
+  "provincias": [
+   "Álava",
+   "Vizcaya"
+  ],
+  "sistema": "Macizo de Gorbea",
+  "techoDe": [
+   "Álava",
+   "Vizcaya"
+  ],
+  "tipo": "provincial",
+  "estado": "hecho",
+  "lat": 43.0339,
+  "lon": -2.7814,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/511135960 (ele=1482) https://www.openstreetmap.org/node/511135960",
+    "Wikidata Q115503847 https://www.wikidata.org/wiki/Q115503847 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "1481.368",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Techo compartido de las provincias de Alava y Vizcaya. Es el punto de referencia del montañismo vasco y corazón del parque natural del Gorvea. Su cruz, junto con su imagen de la virgen de Begoña, se han convertido en un símbolo para todo el país vasco. La montaña es accesible de manera sencilla desde todas sus vertientes.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "12/05/2023",
+    "desnivel": 800,
+    "tiempo": "6 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 68,
+    "perfil": [],
+    "fechaISO": "2023-05-12",
+    "tiempoHoras": 6
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   68
+  ],
+  "notasRevision": [
+   "Altitud: el listado dice 1.482 m y la ficha 1.481 m. Se usa 1.482."
+  ]
+ },
+ {
+  "id": "la-tinosa",
+  "nombre": "La Tiñosa",
+  "altitud": 1568,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Córdoba"
+  ],
+  "sistema": "Sistema Subbético",
+  "techoDe": [
+   "Córdoba"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 37.3848,
+  "lon": -4.2411,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/949518058 (ele=1567.6) https://www.openstreetmap.org/node/949518058",
+    "Wikidata Q115504821 https://www.wikidata.org/wiki/Q115504821 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "1567.832",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   7
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "magina",
+  "nombre": "Mágina",
+  "altitud": 2164,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Jaén"
+  ],
+  "sistema": "Sistema Subbético",
+  "techoDe": [
+   "Jaén"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 37.726,
+  "lon": -3.4641,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26864642 (ele=2165.14) https://www.openstreetmap.org/node/26864642"
+   ],
+   "distanciaWikidataKm": null,
+   "comentario": "",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   7
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "la-maroma",
+  "nombre": "La Maroma",
+  "altitud": 2069,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Málaga"
+  ],
+  "sistema": "Sierra de Tejeda",
+  "techoDe": [
+   "Málaga"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 36.9028,
+  "lon": -4.0455,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/10313278387 (ele=2069) https://www.openstreetmap.org/node/10313278387",
+    "Wikidata Q1540798 https://www.wikidata.org/wiki/Q1540798"
+   ],
+   "distanciaWikidataKm": 0.17,
+   "wikidataEle": "2066",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   7
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "terril",
+  "nombre": "Terril",
+  "altitud": 1128,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Sevilla"
+  ],
+  "sistema": "Sierra del Tablón",
+  "techoDe": [
+   "Sevilla"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 36.9988,
+  "lon": -5.1732,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/949513913 (ele=1128.4) https://www.openstreetmap.org/node/949513913",
+    "Wikidata Q115510405 https://www.wikidata.org/wiki/Q115510405 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "1128.574",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   7
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "penarroya",
+  "nombre": "Peñarroya / Javalambre",
+  "altitud": 2028,
+  "comunidad": "Aragón",
+  "comunidades": [
+   "Aragón"
+  ],
+  "provincias": [
+   "Teruel"
+  ],
+  "sistema": "Sierra de Javalambre",
+  "techoDe": [
+   "Teruel"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 40.3901,
+  "lon": -0.6651,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/11174874938 (ele=2021) https://www.openstreetmap.org/node/11174874938",
+    "Wikidata Q115507794 https://www.wikidata.org/wiki/Q115507794 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2028.228",
+   "comentario": "OJO: el vértice Peñarroya (2.028 m) está en la Sierra de Gúdar (Alcalá de la Selva), no en Javalambre. El pico Javalambre (2.019 m, Q115504360) está en 40.0970,-1.0248. Se ubica en Peñarroya porque coincide con la altitud del listado.",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   7
+  ],
+  "notasRevision": [
+   "El listado dice 'Peñarroya/Javalambre', Sierra de Javalambre, 2.028 m. Peñarroya (2.028 m) está en la Sierra de Gúdar; Javalambre (2.019 m) es otra cumbre. Hay que confirmar con el autor cuál es."
+  ]
+ },
+ {
+  "id": "costa-cabirolera",
+  "nombre": "Pic de Costa Cabriolera",
+  "altitud": 2604,
+  "comunidad": "Cataluña",
+  "comunidades": [
+   "Cataluña"
+  ],
+  "provincias": [
+   "Barcelona"
+  ],
+  "sistema": "Sierra del Cadí",
+  "techoDe": [
+   "Barcelona"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 42.2815,
+  "lon": 1.6704,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/1959466805 (ele=2604.4) https://www.openstreetmap.org/node/1959466805",
+    "Wikidata Q4892698 https://www.wikidata.org/wiki/Q4892698"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2604",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": [
+   "El PDF escribe 'Costa Cabriolera'; el nombre habitual es 'Costa Cabirolera'."
+  ]
+ },
+ {
+  "id": "puigmal",
+  "nombre": "Puigmal",
+  "altitud": 2910,
+  "comunidad": "Cataluña",
+  "comunidades": [
+   "Cataluña"
+  ],
+  "provincias": [
+   "Girona"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [
+   "Girona"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 42.3833,
+  "lon": 2.1168,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/11646994234 (ele=2909.94) https://www.openstreetmap.org/node/11646994234",
+    "Wikidata Q17477 https://www.wikidata.org/wiki/Q17477"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2910",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "caro",
+  "nombre": "Caro",
+  "altitud": 1442,
+  "comunidad": "Cataluña",
+  "comunidades": [
+   "Cataluña"
+  ],
+  "provincias": [
+   "Tarragona"
+  ],
+  "sistema": "Sierra Els Ports (Maestrazgo)",
+  "techoDe": [
+   "Tarragona"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 40.8031,
+  "lon": 0.3431,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/2032330864 (ele=1441) https://www.openstreetmap.org/node/2032330864",
+    "Wikidata Q599722 https://www.wikidata.org/wiki/Q599722"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "1442",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "pilar",
+  "nombre": "Pilar",
+  "altitud": 803,
+  "comunidad": "Galicia",
+  "comunidades": [
+   "Galicia"
+  ],
+  "provincias": [
+   "A Coruña"
+  ],
+  "sistema": "Montes de Bocelo",
+  "techoDe": [
+   "A Coruña"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 42.9738,
+  "lon": -8.0171,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/7041180501 (ele=802) https://www.openstreetmap.org/node/7041180501"
+   ],
+   "distanciaWikidataKm": null,
+   "comentario": "En OpenStreetMap figura como 'O Coto da Andoriña' (Montes do Bocelo, 802 m). Coincide en zona y altitud; conviene confirmarlo con el autor.",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": [
+   "Listado: 'Pilar', 803 m, Montes de Bocelo. Ver nota de coordenadas."
+  ]
+ },
+ {
+  "id": "mustallar",
+  "nombre": "El Mustallar",
+  "altitud": 1934,
+  "comunidad": "Galicia",
+  "comunidades": [
+   "Galicia"
+  ],
+  "provincias": [
+   "Lugo"
+  ],
+  "sistema": "Sierra de los Ancares",
+  "techoDe": [
+   "Lugo"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 42.8225,
+  "lon": -6.8424,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/1250031193 (ele=1935) https://www.openstreetmap.org/node/1250031193",
+    "Wikidata Q9047202 https://www.wikidata.org/wiki/Q9047202"
+   ],
+   "distanciaWikidataKm": 0.1,
+   "wikidataEle": "1935",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "faro",
+  "nombre": "Faro",
+  "altitud": 1181,
+  "comunidad": "Galicia",
+  "comunidades": [
+   "Galicia"
+  ],
+  "provincias": [
+   "Pontevedra"
+  ],
+  "sistema": "Sierra de Faro",
+  "techoDe": [
+   "Pontevedra"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 42.6214,
+  "lon": -7.8978,
+  "coordenadas": {
+   "fuente": [
+    "Wikidata Q12393493 https://www.wikidata.org/wiki/Q12393493"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "1181",
+   "comentario": "Posición de Wikidata (Monte Faro, 1.181 m); en OpenStreetMap no aparece como pico con ese nombre.",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "aitana",
+  "nombre": "Aitana",
+  "altitud": 1557,
+  "comunidad": "Comunidad Valenciana",
+  "comunidades": [
+   "Comunidad Valenciana"
+  ],
+  "provincias": [
+   "Alicante"
+  ],
+  "sistema": "Sierra de Aitana",
+  "techoDe": [
+   "Alicante"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 38.6496,
+  "lon": -0.2661,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948643721 (ele=1559.4) https://www.openstreetmap.org/node/948643721",
+    "Wikidata Q115498879 https://www.wikidata.org/wiki/Q115498879 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "1557.102",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "penagolosa",
+  "nombre": "Peñagolosa",
+  "altitud": 1815,
+  "comunidad": "Comunidad Valenciana",
+  "comunidades": [
+   "Comunidad Valenciana"
+  ],
+  "provincias": [
+   "Castellón"
+  ],
+  "sistema": "Macizo de Peñagolosa",
+  "techoDe": [
+   "Castellón"
+  ],
+  "tipo": "provincial",
+  "estado": "pendiente",
+  "lat": 40.2228,
+  "lon": -0.3497,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/276913145 (ele=1815) https://www.openstreetmap.org/node/276913145",
+    "Wikidata Q115507773 https://www.wikidata.org/wiki/Q115507773 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "1815.263",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [],
+  "compartidoCon": null,
+  "paginasPDF": [
+   8
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "la-maliciosa",
+  "nombre": "La Maliciosa",
+  "altitud": 2227,
+  "comunidad": "Madrid",
+  "comunidades": [
+   "Madrid"
+  ],
+  "provincias": [
+   "Madrid"
+  ],
+  "sistema": "Sierra de Guadarrama",
+  "techoDe": [],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 40.7671,
+  "lon": -3.9686,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/364096699 (ele=2227) https://www.openstreetmap.org/node/364096699",
+    "Wikidata Q1412468 https://www.wikidata.org/wiki/Q1412468"
+   ],
+   "distanciaWikidataKm": 0.07,
+   "wikidataEle": "2227",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Representativa montaña de la Sierra de Guadarrama que la convierte en destino obligado de todos los excursionistas montañeros de la zona. Posiblemente, su característica silueta, hace que esta montaña sea la que se identifique mejor desde gran parte de la comunidad de Madrid. La ruta más normal y montañera parte de la zona de la Barranca en el municipio de Navacerrada. Otra alternativa de mucho más desnivel es realizar la excursión por la Sierra de los Porrones, Tanto desde el Boalo como desde la Pedriza.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "Varias",
+    "desnivel": 800,
+    "tiempo": "5-6 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 16,
+    "perfil": [],
+    "fechaISO": null,
+    "tiempoHoras": 5.5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   16
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "cabezas-de-hierro",
+  "nombre": "Cabezas de Hierro",
+  "altitud": 2381,
+  "comunidad": "Madrid",
+  "comunidades": [
+   "Madrid"
+  ],
+  "provincias": [
+   "Madrid"
+  ],
+  "sistema": "Sierra de Guadarrama",
+  "techoDe": [
+   "Cuerda Larga"
+  ],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 40.7995,
+  "lon": -3.9329,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26863148 (ele=2383) https://www.openstreetmap.org/node/26863148",
+    "Wikidata Q6399852 https://www.wikidata.org/wiki/Q6399852"
+   ],
+   "distanciaWikidataKm": 0.16,
+   "wikidataEle": "2381",
+   "comentario": "Punto de Cabeza de Hierro Mayor.",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el punto más alto de la famosa “Cuerda Larga”. Cordal que se extiende desde el puerto de la Morcuera al de Navacerrada.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "Varias",
+    "desnivel": 600,
+    "tiempo": "6 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 17,
+    "perfil": [],
+    "fechaISO": null,
+    "tiempoHoras": 6
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   17
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "valdemartin",
+  "nombre": "Valdemartín",
+  "altitud": 2280,
+  "comunidad": "Madrid",
+  "comunidades": [
+   "Madrid"
+  ],
+  "provincias": [
+   "Madrid"
+  ],
+  "sistema": "Sierra de Guadarrama",
+  "techoDe": [],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 40.7929,
+  "lon": -3.9624,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/363594639 (ele=2282) https://www.openstreetmap.org/node/363594639"
+   ],
+   "distanciaWikidataKm": null,
+   "comentario": "",
+   "estado": "una sola fuente o discrepancia: revisar"
+  },
+  "resumen": "También forma parte de la “Cuerda Larga” y es un punto de referencia de la estación de esquí de Valdesquí. Es igualmente muy frecuentado en el esquí de montaña.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "Varias",
+    "desnivel": 600,
+    "tiempo": "6 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Media",
+    "paginaFicha": 17,
+    "perfil": [],
+    "fechaISO": null,
+    "tiempoHoras": 6
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   17
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "posets",
+  "nombre": "Posets",
+  "altitud": 3369,
+  "comunidad": "Aragón",
+  "comunidades": [
+   "Aragón"
+  ],
+  "provincias": [
+   "Huesca"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 42.6546,
+  "lon": 0.4352,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26864263 (ele=3368.6) https://www.openstreetmap.org/node/26864263",
+    "Wikidata Q115508325 https://www.wikidata.org/wiki/Q115508325 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "3368.308",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es la segunda Montaña más alta de todo el pirineo y gran reclamo montañero. Se encuentra en el P.N. Posets-Maladeta. La ascensión más habitual se realiza desde el valle de Benasque pernoctando en el refugio de Ángel Orús. También se puede realizar por su vertiente Noroeste desde el valle de Chistau, partiendo desde el refugio de Biadós.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "Varias",
+    "desnivel": 1800,
+    "tiempo": "14 horas",
+    "dificultad": "Media",
+    "exigencia": "Alta",
+    "paginaFicha": 24,
+    "perfil": [],
+    "fechaISO": null,
+    "tiempoHoras": 14
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   24
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "monte-perdido",
+  "nombre": "Monte Perdido",
+  "altitud": 3348,
+  "comunidad": "Aragón",
+  "comunidades": [
+   "Aragón"
+  ],
+  "provincias": [
+   "Huesca"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 42.6755,
+  "lon": 0.0344,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/948790896 (ele=3349) https://www.openstreetmap.org/node/948790896",
+    "Wikidata Q115506468 https://www.wikidata.org/wiki/Q115506468 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "3347.529",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es una de las grandes montañas del pirineo. Se encuentra en el P.N. Valle de Ordesa- Monte Perdido. Su ascensión más habitual se realiza partiendo desde la pradera del valle de Ordesa y pernoctando en el refugio de Goriz. También es viable desde el valle de Pineta y desde el pueblo de Nerín.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "Varias",
+    "desnivel": 2000,
+    "tiempo": "15 horas",
+    "dificultad": "Media-Alta",
+    "exigencia": "Alta",
+    "paginaFicha": 24,
+    "perfil": [],
+    "fechaISO": null,
+    "tiempoHoras": 15
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   24
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "vignemale",
+  "nombre": "Vignemale",
+  "altitud": 3299,
+  "comunidad": "Aragón",
+  "comunidades": [
+   "Aragón"
+  ],
+  "provincias": [
+   "Huesca (frontera con Francia)"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [
+   "Pirineo francés"
+  ],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 42.7739,
+  "lon": -0.1473,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/626639517 (ele=3298) https://www.openstreetmap.org/node/626639517",
+    "Wikidata Q115511429 https://www.wikidata.org/wiki/Q115511429 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "3299.1",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Se encuentra en la divisoria fronteriza entre España (Huesca) y Francia y es la cima más alta de todo el pirineo francés. Dado que los precursores del montañismo pirenaico fueron los franceses, inicialmente la consideraron como la más alta de la cordillera hasta el descubrimiento del Monte Perdido y posteriormente del Aneto. La ruta más habitual parte desde Gavarnie hasta un parking situado en el Lac D’Ossue donde se inicia la marcha hasta el refugio de Bayssellance en el que se pernocta. Desde el refugio, se realiza un pequeño descenso para volver a ascender por el glaciar del Vignemal (el segundo mayor del pirineo) hasta la base de la cima. Desde España la ruta alternativa tiene el punto de inicio en Bujaruelo (Huesca).",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "12/08/2013",
+    "desnivel": 1800,
+    "tiempo": "14 horas",
+    "dificultad": "Media-Alta",
+    "exigencia": "Alta",
+    "paginaFicha": 25,
+    "perfil": [],
+    "fechaISO": "2013-08-12",
+    "tiempoHoras": 14
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   25
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "veleta",
+  "nombre": "Veleta",
+  "altitud": 3394,
+  "comunidad": "Andalucía",
+  "comunidades": [
+   "Andalucía"
+  ],
+  "provincias": [
+   "Granada"
+  ],
+  "sistema": "Sierra Nevada",
+  "techoDe": [],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 37.056,
+  "lon": -3.3657,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/132963272 (ele=3396) https://www.openstreetmap.org/node/132963272",
+    "Wikidata Q1420262 https://www.wikidata.org/wiki/Q1420262"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "3396",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es la segunda montaña más alta de Sierra Nevada. Su característica silueta es visible desde gran parte de la Provincia de Granada. La principal ruta se realiza desde la base de la estación de esquí (Pradollano), ascendiendo por la Hoya de la Mora. Por su vertiente Sur es un pico altamente exigente.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "30/04/2022 (Esquí de Montaña)",
+    "desnivel": 1100,
+    "tiempo": "5 horas",
+    "dificultad": "Media -",
+    "exigencia": "Alta",
+    "paginaFicha": 32,
+    "perfil": [],
+    "fechaISO": "2022-04-30",
+    "tiempoHoras": 5
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   32
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "el-ocejon",
+  "nombre": "El Ocejón",
+  "altitud": 2046,
+  "comunidad": "Castilla-La Mancha",
+  "comunidades": [
+   "Castilla-La Mancha"
+  ],
+  "provincias": [
+   "Guadalajara"
+  ],
+  "sistema": "Sistema Central",
+  "techoDe": [],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 41.1045,
+  "lon": -3.2554,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26864110 (ele=2049) https://www.openstreetmap.org/node/26864110",
+    "Wikidata Q115507101 https://www.wikidata.org/wiki/Q115507101 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.0,
+   "wikidataEle": "2048.593",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Emblemática montaña conocida por su visibilidad en gran parte de la Provincia de Guadalajara, su sinuosa forma y por los afamados pueblos negros que se encuentran en sus faldas. Pertenece al Sistema Central y se encuentra al sur de la Sierra de Ayllón. La ruta más frecuentada parte desde Valverde de los Arroyos.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "Varias",
+    "desnivel": 800,
+    "tiempo": "6 horas",
+    "dificultad": "Fácil +",
+    "exigencia": "Media +",
+    "paginaFicha": 40,
+    "perfil": [],
+    "fechaISO": null,
+    "tiempoHoras": 6
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   40
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "montarto",
+  "nombre": "Montarto",
+  "altitud": 2833,
+  "comunidad": "Cataluña",
+  "comunidades": [
+   "Cataluña"
+  ],
+  "provincias": [
+   "Lleida"
+  ],
+  "sistema": "Pirineos",
+  "techoDe": [
+   "Valle de Arán"
+  ],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 42.6333,
+  "lon": 0.8753,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/255545199 (ele=2833.2) https://www.openstreetmap.org/node/255545199",
+    "Wikidata Q3176503 https://www.wikidata.org/wiki/Q3176503"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "2833",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el Pico más alto del Valle de Arán. Por su vistosidad y situación, es la montaña referente de la comarca del Valle de Arán en los Pirineos Centrales. Las rutas más habituales se realizan desde el refugio de la Restanca (Artiés, v. de Arán) o desde el refugio Joan Ventosa i Calvell en el valle de Boí.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "15/06/2013",
+    "desnivel": 1500,
+    "tiempo": "10 horas",
+    "dificultad": "Media",
+    "exigencia": "Alta",
+    "paginaFicha": 46,
+    "perfil": [],
+    "fechaISO": "2013-06-15",
+    "tiempoHoras": 10
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   46
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "el-teleno",
+  "nombre": "El Teleno",
+  "altitud": 2188,
+  "comunidad": "Castilla y León",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "provincias": [
+   "León"
+  ],
+  "sistema": "Montes de León",
+  "techoDe": [
+   "Montes de León"
+  ],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 42.3459,
+  "lon": -6.3937,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/26862828 (ele=2183) https://www.openstreetmap.org/node/26862828",
+    "Wikidata Q115510367 https://www.wikidata.org/wiki/Q115510367 (vértice geodésico IGN)"
+   ],
+   "distanciaWikidataKm": 0.01,
+   "wikidataEle": "2182.463",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Emblemática y sagrada montaña leonesa entre las comarcas de la Maragatería y la Cabrera. Es el Techo de los Montes de León. Desde la Maragatería la ruta comienza en el pueblo de Filiel.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Ascensión",
+    "acceso": "",
+    "descripcion": "",
+    "fecha": "26/10/2018",
+    "desnivel": 1100,
+    "tiempo": "6 horas",
+    "dificultad": "Fácil +",
+    "exigencia": "Media-Alta",
+    "paginaFicha": 89,
+    "perfil": [],
+    "fechaISO": "2018-10-26",
+    "tiempoHoras": 6
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   89
+  ],
+  "notasRevision": []
+ },
+ {
+  "id": "roque-de-los-muchachos",
+  "nombre": "Roque de los Muchachos",
+  "altitud": 2428,
+  "comunidad": "Canarias",
+  "comunidades": [
+   "Canarias"
+  ],
+  "provincias": [
+   "Santa Cruz de Tenerife"
+  ],
+  "isla": "La Palma",
+  "sistema": "Caldera de Taburiente",
+  "techoDe": [
+   "La Palma"
+  ],
+  "tipo": "emblematico",
+  "estado": "hecho",
+  "lat": 28.7542,
+  "lon": -17.8849,
+  "coordenadas": {
+   "fuente": [
+    "OpenStreetMap node/29011809 (ele=2426) https://www.openstreetmap.org/node/29011809",
+    "Wikidata Q956785 https://www.wikidata.org/wiki/Q956785"
+   ],
+   "distanciaWikidataKm": 0.02,
+   "wikidataEle": "2426",
+   "comentario": "",
+   "estado": "verificada (OSM y Wikidata coinciden)"
+  },
+  "resumen": "Es el punto más alto de la isla de La Palma. Su nombre alude a unos roques que recuerdan a un grupo de muchachos. Se sitúa en el borde norte del Parque Nacional de la Caldera de Taburiente, entre Garafía y El Paso. Desde la cumbre se contemplan la caldera y, en días despejados, Tenerife, La Gomera y El Hierro. En sus inmediaciones se encuentra el Observatorio del Roque de los Muchachos.",
+  "comentarioAutor": "",
+  "entorno": null,
+  "rutas": [
+   {
+    "nombre": "Desde el Morro de la Cebolla por el GR131",
+    "acceso": "",
+    "descripcion": "La Ruta elegida fue partiendo de la carretera LP 4 a la altura del Km 31 en la zona conocida como el Morro de la Cebolla. Allí mismo nos incorporamos al sendero GR131 (circular a toda la isla). Dicho sendero, va bordeando la caldera con unas impresionantes vistas y tramos algo aéreos pero en senda segura que conduce hasta la cumbre.",
+    "fecha": "5/12/2023",
+    "desnivel": 300,
+    "tiempo": "2 horas",
+    "dificultad": "Fácil",
+    "exigencia": "Fácil",
+    "paginaFicha": 98,
+    "perfil": [],
+    "fechaISO": "2023-12-05",
+    "tiempoHoras": 2
+   }
+  ],
+  "compartidoCon": null,
+  "paginasPDF": [
+   98
+  ],
+  "notasRevision": [
+   "La ficha dice 2.428 m; OpenStreetMap y Wikidata dan 2.426 m."
+  ]
+ }
+]

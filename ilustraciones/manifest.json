@@ -1,0 +1,893 @@
+{
+ "version": 1,
+ "generado": "2026-12-18",
+ "formato": "SVG 600x300, solo trazo (stroke=currentColor, fill=none), base en y=300. Grupos: g.curvas (curvas de nivel en perspectiva), g.crestas (aristas interiores), g.silueta (perfil principal).",
+ "metodo": "Dibujo generado a partir del relieve real: modelo digital del terreno Terrarium (AWS Open Data / Mapzen; fuentes SRTM, NED, ETOPO1 y otras). Se calcula la vista en perspectiva desde un punto de observación, se trazan las siluetas visibles y las curvas de nivel visibles. Exageración vertical ligera (x1 a x2) para dar carácter.",
+ "fuenteRelieve": "https://registry.opendata.aws/terrain-tiles/",
+ "picos": {
+  "penalara": {
+   "azimut": 98,
+   "distanciaM": 8400.0,
+   "vistaDesde": "O",
+   "nota": "desde Segovia (ajustado 128->98)",
+   "observador": [
+    40.86092,
+    -4.05518,
+    1501
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2416,
+   "svg": "ilustraciones/penalara.svg",
+   "descripcion": "Vista desde el O a 8.4 km (desde Segovia)"
+  },
+  "aneto": {
+   "azimut": 175,
+   "distanciaM": 3500.0,
+   "vistaDesde": "N",
+   "nota": "desde La Renclusa (norte) (ajustado 160->175)",
+   "observador": [
+    42.66242,
+    0.65288,
+    2957
+   ],
+   "exageracionVertical": 1.59,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 3386,
+   "svg": "ilustraciones/aneto.svg",
+   "descripcion": "Vista desde el N a 3.5 km (desde La Renclusa)"
+  },
+  "mulhacen": {
+   "azimut": 165,
+   "distanciaM": 4200.0,
+   "vistaDesde": "N",
+   "nota": "cara norte (ajustado 180->165)",
+   "observador": [
+    37.08976,
+    -3.3237,
+    2936
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 3452,
+   "svg": "ilustraciones/mulhacen.svg",
+   "descripcion": "Vista desde el N a 4.2 km (cara norte)"
+  },
+  "pico-del-lobo": {
+   "azimut": 300,
+   "distanciaM": 1200,
+   "vistaDesde": "SE",
+   "nota": "",
+   "observador": [
+    41.17811,
+    -3.45404,
+    2093
+   ],
+   "exageracionVertical": 1.99,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 2240,
+   "svg": "ilustraciones/pico-del-lobo.svg",
+   "descripcion": "Vista desde el SE a 1.2 km"
+  },
+  "pica-destats": {
+   "azimut": 150,
+   "distanciaM": 1200,
+   "vistaDesde": "NO",
+   "nota": "",
+   "observador": [
+    42.67732,
+    1.38981,
+    2945
+   ],
+   "exageracionVertical": 1.17,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 3092,
+   "svg": "ilustraciones/pica-destats.svg",
+   "descripcion": "Vista desde el NO a 1.2 km"
+  },
+  "mesa-de-los-tres-reyes": {
+   "azimut": 285,
+   "distanciaM": 1200,
+   "vistaDesde": "E",
+   "nota": "",
+   "observador": [
+    42.91636,
+    -0.71297,
+    2249
+   ],
+   "exageracionVertical": 1.21,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2396,
+   "svg": "ilustraciones/mesa-de-los-tres-reyes.svg",
+   "descripcion": "Vista desde el E a 1.2 km"
+  },
+  "pena-trevinca": {
+   "azimut": 285,
+   "distanciaM": 1200,
+   "vistaDesde": "E",
+   "nota": "",
+   "observador": [
+    42.2397,
+    -6.78234,
+    1945
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2092,
+   "svg": "ilustraciones/pena-trevinca.svg",
+   "descripcion": "Vista desde el E a 1.2 km"
+  },
+  "el-torreon-caceres": {
+   "azimut": 285,
+   "distanciaM": 10000,
+   "vistaDesde": "E",
+   "nota": "",
+   "observador": [
+    40.26993,
+    -5.6241,
+    1439
+   ],
+   "exageracionVertical": 1.88,
+   "equidistanciaCurvasM": 100,
+   "cimaDEM": 2375,
+   "svg": "ilustraciones/el-torreon-caceres.svg",
+   "descripcion": "Vista desde el E a 10.0 km"
+  },
+  "pico-del-obispo": {
+   "azimut": 195,
+   "distanciaM": 6500,
+   "vistaDesde": "N",
+   "nota": "",
+   "observador": [
+    38.12445,
+    -2.2434,
+    1377
+   ],
+   "exageracionVertical": 1.98,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 1995,
+   "svg": "ilustraciones/pico-del-obispo.svg",
+   "descripcion": "Vista desde el N a 6.5 km"
+  },
+  "aitxuri": {
+   "azimut": 300,
+   "distanciaM": 4000,
+   "vistaDesde": "SE",
+   "nota": "",
+   "observador": [
+    42.94093,
+    -2.28779,
+    1010
+   ],
+   "exageracionVertical": 1.2,
+   "equidistanciaCurvasM": 100,
+   "cimaDEM": 1501,
+   "svg": "ilustraciones/aitxuri.svg",
+   "descripcion": "Vista desde el SE a 4.0 km"
+  },
+  "san-lorenzo": {
+   "azimut": 240,
+   "distanciaM": 1200,
+   "vistaDesde": "NE",
+   "nota": "",
+   "observador": [
+    42.2478,
+    -2.95984,
+    2105
+   ],
+   "exageracionVertical": 1.7,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2253,
+   "svg": "ilustraciones/san-lorenzo.svg",
+   "descripcion": "Vista desde el NE a 1.2 km"
+  },
+  "alto-de-las-barracas": {
+   "azimut": 15,
+   "distanciaM": 1200,
+   "vistaDesde": "S",
+   "nota": "",
+   "observador": [
+    40.06693,
+    -1.09435,
+    1740
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 1829,
+   "svg": "ilustraciones/alto-de-las-barracas.svg",
+   "descripcion": "Vista desde el S a 1.2 km"
+  },
+  "pena-vieja": {
+   "azimut": 15,
+   "distanciaM": 4000,
+   "vistaDesde": "S",
+   "nota": "",
+   "observador": [
+    43.13916,
+    -4.8227,
+    2095
+   ],
+   "exageracionVertical": 1.51,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2586,
+   "svg": "ilustraciones/pena-vieja.svg",
+   "descripcion": "Vista desde el S a 4.0 km"
+  },
+  "torrecerredo": {
+   "azimut": 345,
+   "distanciaM": 1200,
+   "vistaDesde": "S",
+   "nota": "",
+   "observador": [
+    43.18686,
+    -4.8483,
+    2428
+   ],
+   "exageracionVertical": 1.0,
+   "equidistanciaCurvasM": 25,
+   "cimaDEM": 2575,
+   "svg": "ilustraciones/torrecerredo.svg",
+   "descripcion": "Vista desde el S a 1.2 km"
+  },
+  "teide": {
+   "azimut": 45,
+   "distanciaM": 7000,
+   "vistaDesde": "SO",
+   "nota": "desde Las Cañadas (ajustado 15->45)",
+   "observador": [
+    28.22781,
+    -16.69291,
+    2821
+   ],
+   "exageracionVertical": 1.43,
+   "equidistanciaCurvasM": 100,
+   "cimaDEM": 3681,
+   "svg": "ilustraciones/teide.svg",
+   "descripcion": "Vista desde el SO a 7.0 km (desde Las Cañadas)"
+  },
+  "puig-major": {
+   "azimut": 240,
+   "distanciaM": 6500,
+   "vistaDesde": "NE",
+   "nota": "",
+   "observador": [
+    39.83694,
+    2.86007,
+    632
+   ],
+   "exageracionVertical": 1.97,
+   "equidistanciaCurvasM": 100,
+   "cimaDEM": 1431,
+   "svg": "ilustraciones/puig-major.svg",
+   "descripcion": "Vista desde el NE a 6.5 km"
+  },
+  "el-chullo": {
+   "azimut": 15,
+   "distanciaM": 4000,
+   "vistaDesde": "S",
+   "nota": "",
+   "observador": [
+    37.05959,
+    -3.01176,
+    2104
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2595,
+   "svg": "ilustraciones/el-chullo.svg",
+   "descripcion": "Vista desde el S a 4.0 km"
+  },
+  "el-torreon-cadiz": {
+   "azimut": 240,
+   "distanciaM": 4000,
+   "vistaDesde": "NE",
+   "nota": "",
+   "observador": [
+    36.78368,
+    -5.3845,
+    1329
+   ],
+   "exageracionVertical": 1.45,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 1608,
+   "svg": "ilustraciones/el-torreon-cadiz.svg",
+   "descripcion": "Vista desde el NE a 4.0 km"
+  },
+  "cumbre-de-los-bonales": {
+   "azimut": 90,
+   "distanciaM": 2000,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    38.04549,
+    -6.38966,
+    966
+   ],
+   "exageracionVertical": 1.99,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 1046,
+   "svg": "ilustraciones/cumbre-de-los-bonales.svg",
+   "descripcion": "Vista desde el O a 2.0 km"
+  },
+  "moncayo": {
+   "azimut": 255,
+   "distanciaM": 15000,
+   "vistaDesde": "E",
+   "nota": "desde el Somontano / Tarazona (ajustado 225->255)",
+   "observador": [
+    41.82209,
+    -1.66529,
+    642
+   ],
+   "exageracionVertical": 1.94,
+   "equidistanciaCurvasM": 100,
+   "cimaDEM": 2306,
+   "svg": "ilustraciones/moncayo.svg",
+   "descripcion": "Vista desde el E a 15.0 km (desde el Somontano / Tarazona)"
+  },
+  "pico-de-las-nieves": {
+   "azimut": 90,
+   "distanciaM": 1200,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    27.96292,
+    -15.58337,
+    1791
+   ],
+   "exageracionVertical": 1.95,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 1938,
+   "svg": "ilustraciones/pico-de-las-nieves.svg",
+   "descripcion": "Vista desde el O a 1.2 km"
+  },
+  "las-cabras": {
+   "azimut": 240,
+   "distanciaM": 1200,
+   "vistaDesde": "NE",
+   "nota": "",
+   "observador": [
+    38.07133,
+    -2.37873,
+    1921
+   ],
+   "exageracionVertical": 1.88,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2069,
+   "svg": "ilustraciones/las-cabras.svg",
+   "descripcion": "Vista desde el NE a 1.2 km"
+  },
+  "pico-del-amor": {
+   "azimut": 90,
+   "distanciaM": 4000,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    39.57311,
+    -4.1951,
+    1238
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 25,
+   "cimaDEM": 1372,
+   "svg": "ilustraciones/pico-del-amor.svg",
+   "descripcion": "Vista desde el O a 4.0 km"
+  },
+  "cerro-mogorrita": {
+   "azimut": 345,
+   "distanciaM": 1200,
+   "vistaDesde": "S",
+   "nota": "",
+   "observador": [
+    40.33421,
+    -1.76818,
+    1702
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 1849,
+   "svg": "ilustraciones/cerro-mogorrita.svg",
+   "descripcion": "Vista desde el S a 1.2 km"
+  },
+  "rocigalgo": {
+   "azimut": 225,
+   "distanciaM": 1200,
+   "vistaDesde": "NE",
+   "nota": "",
+   "observador": [
+    39.53518,
+    -4.60611,
+    1372
+   ],
+   "exageracionVertical": 1.85,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 1439,
+   "svg": "ilustraciones/rocigalgo.svg",
+   "descripcion": "Vista desde el NE a 1.2 km"
+  },
+  "almanzor": {
+   "azimut": 150,
+   "distanciaM": 3500.0,
+   "vistaDesde": "NO",
+   "nota": "cara norte, desde la Laguna Grande (ajustado 180->150)",
+   "observador": [
+    40.27319,
+    -5.31854,
+    2346
+   ],
+   "exageracionVertical": 1.69,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2522,
+   "svg": "ilustraciones/almanzor.svg",
+   "descripcion": "Vista desde el NO a 3.5 km (cara norte, desde la Laguna Grande)"
+  },
+  "san-millan": {
+   "azimut": 15,
+   "distanciaM": 2000,
+   "vistaDesde": "S",
+   "nota": "",
+   "observador": [
+    42.21386,
+    -3.21304,
+    1876
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2108,
+   "svg": "ilustraciones/san-millan.svg",
+   "descripcion": "Vista desde el S a 2.0 km"
+  },
+  "pena-prieta-sur": {
+   "azimut": 300,
+   "distanciaM": 2000,
+   "vistaDesde": "SE",
+   "nota": "",
+   "observador": [
+    43.01285,
+    -4.71023,
+    2246
+   ],
+   "exageracionVertical": 1.9,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2491,
+   "svg": "ilustraciones/pena-prieta-sur.svg",
+   "descripcion": "Vista desde el SE a 2.0 km"
+  },
+  "canchal-de-la-ceja": {
+   "azimut": 30,
+   "distanciaM": 1200,
+   "vistaDesde": "SO",
+   "nota": "",
+   "observador": [
+    40.29431,
+    -5.73611,
+    2373
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 2424,
+   "svg": "ilustraciones/canchal-de-la-ceja.svg",
+   "descripcion": "Vista desde el SO a 1.2 km"
+  },
+  "cuchillejo": {
+   "svg": null,
+   "nota": "Cumbre de páramo casi plana: el relieve no da una silueta reconocible; la web usa su dibujo de reserva."
+  },
+  "tentudia": {
+   "azimut": 75,
+   "distanciaM": 2000,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    38.04952,
+    -6.36058,
+    906
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 1099,
+   "svg": "ilustraciones/tentudia.svg",
+   "descripcion": "Vista desde el O a 2.0 km"
+  },
+  "gorbea": {
+   "azimut": 120,
+   "distanciaM": 4000,
+   "vistaDesde": "NO",
+   "nota": "",
+   "observador": [
+    43.05211,
+    -2.82474,
+    1063
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 1477,
+   "svg": "ilustraciones/gorbea.svg",
+   "descripcion": "Vista desde el NO a 4.0 km"
+  },
+  "la-tinosa": {
+   "azimut": 60,
+   "distanciaM": 1200,
+   "vistaDesde": "SO",
+   "nota": "",
+   "observador": [
+    37.37926,
+    -4.25271,
+    1389
+   ],
+   "exageracionVertical": 1.99,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 1536,
+   "svg": "ilustraciones/la-tinosa.svg",
+   "descripcion": "Vista desde el SO a 1.2 km"
+  },
+  "magina": {
+   "azimut": 105,
+   "distanciaM": 6000,
+   "vistaDesde": "O",
+   "nota": "desde el este (Bedmar) (ajustado 90->105)",
+   "observador": [
+    37.73914,
+    -3.52893,
+    1864
+   ],
+   "exageracionVertical": 1.95,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2150,
+   "svg": "ilustraciones/magina.svg",
+   "descripcion": "Vista desde el O a 6.0 km (desde el este)"
+  },
+  "la-maroma": {
+   "azimut": 75,
+   "distanciaM": 4000,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    36.89377,
+    -4.08918,
+    1574
+   ],
+   "exageracionVertical": 1.51,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2065,
+   "svg": "ilustraciones/la-maroma.svg",
+   "descripcion": "Vista desde el O a 4.0 km"
+  },
+  "terril": {
+   "azimut": 255,
+   "distanciaM": 3000,
+   "vistaDesde": "E",
+   "nota": "",
+   "observador": [
+    37.00582,
+    -5.14032,
+    730
+   ],
+   "exageracionVertical": 1.6,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 1099,
+   "svg": "ilustraciones/terril.svg",
+   "descripcion": "Vista desde el E a 3.0 km"
+  },
+  "penarroya": {
+   "azimut": 270,
+   "distanciaM": 1200,
+   "vistaDesde": "E",
+   "nota": "",
+   "observador": [
+    40.39067,
+    -0.65065,
+    1953
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 2026,
+   "svg": "ilustraciones/penarroya.svg",
+   "descripcion": "Vista desde el E a 1.2 km"
+  },
+  "costa-cabirolera": {
+   "azimut": 255,
+   "distanciaM": 3000,
+   "vistaDesde": "E",
+   "nota": "",
+   "observador": [
+    42.28773,
+    1.70619,
+    2250
+   ],
+   "exageracionVertical": 1.99,
+   "equidistanciaCurvasM": 25,
+   "cimaDEM": 2567,
+   "svg": "ilustraciones/costa-cabirolera.svg",
+   "descripcion": "Vista desde el E a 3.0 km"
+  },
+  "puigmal": {
+   "azimut": 195,
+   "distanciaM": 2000,
+   "vistaDesde": "N",
+   "nota": "",
+   "observador": [
+    42.40066,
+    2.1234,
+    2801
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2892,
+   "svg": "ilustraciones/puigmal.svg",
+   "descripcion": "Vista desde el N a 2.0 km"
+  },
+  "caro": {
+   "azimut": 60,
+   "distanciaM": 1200,
+   "vistaDesde": "SO",
+   "nota": "",
+   "observador": [
+    40.79779,
+    0.33136,
+    1314
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 1420,
+   "svg": "ilustraciones/caro.svg",
+   "descripcion": "Vista desde el SO a 1.2 km"
+  },
+  "pilar": {
+   "azimut": 180,
+   "distanciaM": 1200,
+   "vistaDesde": "N",
+   "nota": "",
+   "observador": [
+    42.98466,
+    -8.01664,
+    762
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 793,
+   "svg": "ilustraciones/pilar.svg",
+   "descripcion": "Vista desde el N a 1.2 km"
+  },
+  "mustallar": {
+   "azimut": 225,
+   "distanciaM": 1200,
+   "vistaDesde": "NE",
+   "nota": "",
+   "observador": [
+    42.8304,
+    -6.83262,
+    1766
+   ],
+   "exageracionVertical": 1.34,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 1914,
+   "svg": "ilustraciones/mustallar.svg",
+   "descripcion": "Vista desde el NE a 1.2 km"
+  },
+  "faro": {
+   "azimut": 30,
+   "distanciaM": 1200,
+   "vistaDesde": "SO",
+   "nota": "",
+   "observador": [
+    42.61121,
+    -7.90543,
+    1118
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 1181,
+   "svg": "ilustraciones/faro.svg",
+   "descripcion": "Vista desde el SO a 1.2 km"
+  },
+  "aitana": {
+   "azimut": 105,
+   "distanciaM": 2000,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    38.65428,
+    -0.28918,
+    1445
+   ],
+   "exageracionVertical": 1.96,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 1547,
+   "svg": "ilustraciones/aitana.svg",
+   "descripcion": "Vista desde el O a 2.0 km"
+  },
+  "penagolosa": {
+   "azimut": 75,
+   "distanciaM": 1200,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    40.22022,
+    -0.36437,
+    1627
+   ],
+   "exageracionVertical": 1.0,
+   "equidistanciaCurvasM": 25,
+   "cimaDEM": 1775,
+   "svg": "ilustraciones/penagolosa.svg",
+   "descripcion": "Vista desde el O a 1.2 km"
+  },
+  "la-maliciosa": {
+   "azimut": 90,
+   "distanciaM": 4000,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    40.76789,
+    -4.01575,
+    1717
+   ],
+   "exageracionVertical": 1.72,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2209,
+   "svg": "ilustraciones/la-maliciosa.svg",
+   "descripcion": "Vista desde el O a 4.0 km"
+  },
+  "cabezas-de-hierro": {
+   "azimut": 240,
+   "distanciaM": 2000,
+   "vistaDesde": "NE",
+   "nota": "",
+   "observador": [
+    40.80922,
+    -3.91086,
+    2127
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2373,
+   "svg": "ilustraciones/cabezas-de-hierro.svg",
+   "descripcion": "Vista desde el NE a 2.0 km"
+  },
+  "valdemartin": {
+   "azimut": 75,
+   "distanciaM": 1200,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    40.78998,
+    -3.97615,
+    2202
+   ],
+   "exageracionVertical": 1.99,
+   "equidistanciaCurvasM": 10,
+   "cimaDEM": 2273,
+   "svg": "ilustraciones/valdemartin.svg",
+   "descripcion": "Vista desde el O a 1.2 km"
+  },
+  "posets": {
+   "azimut": 195,
+   "distanciaM": 4000,
+   "vistaDesde": "N",
+   "nota": "",
+   "observador": [
+    42.69034,
+    0.44785,
+    2803
+   ],
+   "exageracionVertical": 1.63,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 3294,
+   "svg": "ilustraciones/posets.svg",
+   "descripcion": "Vista desde el N a 4.0 km"
+  },
+  "monte-perdido": {
+   "azimut": 30,
+   "distanciaM": 4900.0,
+   "vistaDesde": "SO",
+   "nota": "desde Ordesa (ajustado 45->30)",
+   "observador": [
+    42.63824,
+    0.00355,
+    2636
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 25,
+   "cimaDEM": 3237,
+   "svg": "ilustraciones/monte-perdido.svg",
+   "descripcion": "Vista desde el SO a 4.9 km (desde Ordesa)"
+  },
+  "vignemale": {
+   "azimut": 150,
+   "distanciaM": 3500.0,
+   "vistaDesde": "NO",
+   "nota": "cara norte, desde Gaube (ajustado 180->150)",
+   "observador": [
+    42.80053,
+    -0.1704,
+    2817
+   ],
+   "exageracionVertical": 1.06,
+   "equidistanciaCurvasM": 100,
+   "cimaDEM": 3247,
+   "svg": "ilustraciones/vignemale.svg",
+   "descripcion": "Vista desde el NO a 3.5 km (cara norte, desde Gaube)"
+  },
+  "veleta": {
+   "azimut": 107,
+   "distanciaM": 7000.0,
+   "vistaDesde": "O",
+   "nota": "desde la Vega de Granada (ajustado 122->107)",
+   "observador": [
+    37.07474,
+    -3.44119,
+    2514
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 3374,
+   "svg": "ilustraciones/veleta.svg",
+   "descripcion": "Vista desde el O a 7.0 km (desde la Vega de Granada)"
+  },
+  "el-ocejon": {
+   "azimut": 195,
+   "distanciaM": 4000,
+   "vistaDesde": "N",
+   "nota": "",
+   "observador": [
+    41.13911,
+    -3.24306,
+    1607
+   ],
+   "exageracionVertical": 1.63,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2032,
+   "svg": "ilustraciones/el-ocejon.svg",
+   "descripcion": "Vista desde el N a 4.0 km"
+  },
+  "montarto": {
+   "azimut": 105,
+   "distanciaM": 4000,
+   "vistaDesde": "O",
+   "nota": "",
+   "observador": [
+    42.64244,
+    0.82843,
+    2271
+   ],
+   "exageracionVertical": 1.58,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2762,
+   "svg": "ilustraciones/montarto.svg",
+   "descripcion": "Vista desde el O a 4.0 km"
+  },
+  "el-teleno": {
+   "azimut": 120,
+   "distanciaM": 6500,
+   "vistaDesde": "NO",
+   "nota": "",
+   "observador": [
+    42.37519,
+    -6.46166,
+    1902
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 50,
+   "cimaDEM": 2168,
+   "svg": "ilustraciones/el-teleno.svg",
+   "descripcion": "Vista desde el NO a 6.5 km"
+  },
+  "roque-de-los-muchachos": {
+   "azimut": 330,
+   "distanciaM": 1200,
+   "vistaDesde": "SE",
+   "nota": "",
+   "observador": [
+    28.7448,
+    -17.87875,
+    2253
+   ],
+   "exageracionVertical": 2.0,
+   "equidistanciaCurvasM": 20,
+   "cimaDEM": 2400,
+   "svg": "ilustraciones/roque-de-los-muchachos.svg",
+   "descripcion": "Vista desde el SE a 1.2 km"
+  }
+ }
+}

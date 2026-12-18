@@ -1,0 +1,1014 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-18",
+ "nota": "textoAutor es el texto de gastronomía del PDF de Agustín del Prado, copiado tal cual. Los restaurantes son ejemplos bien valorados buscados en diciembre de 2026 (no son recomendaciones del autor); cada uno lleva su fuente y un enlace a Google Maps. alojamientos y recomendacionesAutor están vacíos a la espera de lo que diga el autor.",
+ "plantillas": {
+  "restaurante": {
+   "nombre": "",
+   "localidad": "",
+   "destaca": "",
+   "valoracion": {
+    "fuente": "",
+    "nota": null,
+    "opiniones": null
+   },
+   "web": null,
+   "mapa": "",
+   "fuente": ""
+  },
+  "alojamiento": {
+   "nombre": "",
+   "tipo": "hotel | casa rural | refugio | camping",
+   "localidad": "",
+   "web": null,
+   "mapa": "",
+   "comentarioAutor": ""
+  }
+ },
+ "picos": {
+  "penalara": {
+   "nombre": "Peñalara",
+   "comunidades": [
+    "Madrid",
+    "Castilla y León"
+   ],
+   "provincias": [
+    "Madrid",
+    "Segovia"
+   ],
+   "textoAutor": "La oferta gastronómica en todas las poblaciones de sus alrededores, es amplísima, muy conocida y afamada. Destacando los asados segovianos de cordero y cochinillo y los no menos conocidos judiones de la Granja.",
+   "zona": "La Granja de San Ildefonso (vertiente segoviana)",
+   "restaurantes": [
+    {
+     "nombre": "Casa Zaca",
+     "localidad": "Real Sitio de San Ildefonso",
+     "destaca": "Judiones de La Granja, cordero y rabo",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.6,
+      "opiniones": 3645
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Zaca%2C%20Real%20Sitio%20de%20San%20Ildefonso%20Segovia",
+     "fuente": "https://gastroranking.es/restaurantes/segovia/real-sitio-de-san-ildefonso"
+    },
+    {
+     "nombre": "Restaurante Reina XIV",
+     "localidad": "Real Sitio de San Ildefonso",
+     "destaca": "Cochinillo y cordero asados; recomendado en la Guía Michelin",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 9.1,
+      "opiniones": 1165
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Reina%20XIV%2C%20Real%20Sitio%20de%20San%20Ildefonso%20Segovia",
+     "fuente": "https://guide.michelin.com/mx/es/castilla-y-leon/san-ildefonso-o-la-granja/restaurante/reina-xiv"
+    },
+    {
+     "nombre": "La Fundición",
+     "localidad": "Real Sitio de San Ildefonso",
+     "destaca": "Cochinillo y croquetas; recomendado en la Guía Michelin",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.9,
+      "opiniones": 1365
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Fundici%C3%B3n%2C%20Real%20Sitio%20de%20San%20Ildefonso%20Segovia",
+     "fuente": "https://guide.michelin.com/ar/es/castilla-y-leon/san-ildefonso-o-la-granja/restaurante/la-fundicion"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "aneto": {
+   "nombre": "Aneto",
+   "comunidades": [
+    "Aragón"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "textoAutor": "Debido a que es una zona turística tanto invernal como estival, la oferta gastronómica es amplia y de gran calidad. Como productos más autóctonos de la zona, destacaríamos la carne de vacuno del valle, el ternasco de Chía, las longanizas de Graus, La carne de caza mayor, las trufas, las judietas del valle, los tomates rosas…etc.",
+   "zona": "Valle de Benasque",
+   "restaurantes": [
+    {
+     "nombre": "El Fogón del Valle",
+     "localidad": "Benasque",
+     "destaca": "Carnes a la brasa y cocina del valle",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.7,
+      "opiniones": null
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Fog%C3%B3n%20del%20Valle%2C%20Benasque%20Huesca",
+     "fuente": "https://gastroranking.es/restaurantes/huesca/benasque/"
+    },
+    {
+     "nombre": "La Borda del Mastín",
+     "localidad": "Benasque",
+     "destaca": "Chuletón y carnes de la zona",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.6,
+      "opiniones": null
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Borda%20del%20Mast%C3%ADn%2C%20Benasque%20Huesca",
+     "fuente": "https://gastroranking.es/restaurantes/huesca/benasque/"
+    },
+    {
+     "nombre": "El Veedor de Viandas",
+     "localidad": "Benasque",
+     "destaca": "Tapas, embutidos y jamón",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.5,
+      "opiniones": null
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Veedor%20de%20Viandas%2C%20Benasque%20Huesca",
+     "fuente": "https://gastroranking.es/restaurantes/huesca/benasque/"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "mulhacen": {
+   "nombre": "Mulhacén",
+   "comunidades": [
+    "Andalucía"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "textoAutor": "Por la importancia de la ciudad de Granada su oferta es muy variada y extensa. Es de reseñar que nos encontramos en uno de los paraísos de las “tapas”, ¡todo un espectáculo!. En la zona de las Alpujarras sobresale el “Plato Alpujarreño”, de gran contundencia y reponedor después de una fuerte jornada montañera.",
+   "zona": "La Alpujarra (Capileira y Trevélez)",
+   "restaurantes": [
+    {
+     "nombre": "El Corral del Castaño",
+     "localidad": "Capileira",
+     "destaca": "Cocina alpujarreña en la plaza del pueblo",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 3725
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Corral%20del%20Casta%C3%B1o%2C%20Capileira%20Granada",
+     "fuente": "https://gastroranking.es/restaurantes/granada/capileira"
+    },
+    {
+     "nombre": "Bar El Tinao",
+     "localidad": "Capileira",
+     "destaca": "Tapas y platos de la Alpujarra",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.6,
+      "opiniones": 1008
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Bar%20El%20Tinao%2C%20Capileira%20Granada",
+     "fuente": "https://gastroranking.es/restaurantes/granada/capileira"
+    },
+    {
+     "nombre": "Mesón Joaquín",
+     "localidad": "Trevélez",
+     "destaca": "Jamón de Trevélez y plato alpujarreño",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.9,
+      "opiniones": 3008
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20Joaqu%C3%ADn%2C%20Trev%C3%A9lez%20Granada",
+     "fuente": "https://gastroranking.es/restaurantes/granada/trevelez"
+    },
+    {
+     "nombre": "Mesón Haraicel",
+     "localidad": "Trevélez",
+     "destaca": "Cocina casera alpujarreña",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.9,
+      "opiniones": 1877
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20Haraicel%2C%20Trev%C3%A9lez%20Granada",
+     "fuente": "https://gastroranking.es/restaurantes/granada/trevelez"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "pico-del-lobo": {
+   "nombre": "Pico del Lobo",
+   "comunidades": [
+    "Castilla-La Mancha"
+   ],
+   "provincias": [
+    "Guadalajara"
+   ],
+   "textoAutor": "No hay que dudarlo, estamos en la “costa” del cordero. Los asados de cordero lechal en horno de leña son un referente en cualquiera de los pueblos próximos de la vertiente segoviana. En Riaza también es afamada la torta de chicharrones. En la vertiente de Guadalajara y más concretamente en los pueblos negros, el plato más reconocido es el asado de cabrito.",
+   "zona": "Riaza y los pueblos negros",
+   "restaurantes": [
+    {
+     "nombre": "DeCasa",
+     "localidad": "Riaza",
+     "destaca": "Lechazo asado en horno de leña",
+     "valoracion": {
+      "fuente": "El Cronista (reportaje)"
+     },
+     "web": "https://restaurantedecasa.com",
+     "mapa": "https://www.google.com/maps/search/?api=1&query=DeCasa%2C%20Riaza%20Segovia",
+     "fuente": "https://www.cronista.com/espana/viajes-recetas/donde-comer-en-riaza-el-restaurante-parrilla-que-ofrece-uno-de-los-mejores-lechazos-asados-de-castilla-y-leon"
+    },
+    {
+     "nombre": "La Fragua",
+     "localidad": "Campillo de Ranas",
+     "destaca": "Cabrito y cordero asados, sopa castellana",
+     "valoracion": {
+      "fuente": "Casa Coche Curro (guía)"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Fragua%2C%20Campillo%20de%20Ranas%20Guadalajara",
+     "fuente": "https://www.casacochecurro.com/los-mejores-sitios-donde-comer-en-los-pueblos-negros-de-guadalajara.html"
+    },
+    {
+     "nombre": "Mesón Jabalí",
+     "localidad": "Majaelrayo",
+     "destaca": "Cabrito asado y cocina casera",
+     "valoracion": {
+      "fuente": "Casa Coche Curro (guía)"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20Jabal%C3%AD%2C%20Majaelrayo%20Guadalajara",
+     "fuente": "https://www.casacochecurro.com/los-mejores-sitios-donde-comer-en-los-pueblos-negros-de-guadalajara.html"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "pica-destats": {
+   "nombre": "Pica d'Estats",
+   "comunidades": [
+    "Cataluña"
+   ],
+   "provincias": [
+    "Lleida"
+   ],
+   "textoAutor": "Destacan sus contundentes guisos de montaña a base de carnes, verduras y legumbres. Como en todo el Pirineo la carne de vacuno es de gran calidad y como en todo Lérida se pueden degustar los caracoles a la jauna y los diferentes tipos de butifarra.",
+   "zona": "Vall Ferrera y Pallars Sobirà",
+   "restaurantes": [
+    {
+     "nombre": "Refugi Gall Fer",
+     "localidad": "Alins",
+     "destaca": "Arroz de montaña y estofado de ternera; muy frecuentado por montañeros",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.5,
+      "opiniones": 278
+     },
+     "web": "https://virosvallferrera.cat/es",
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Refugi%20Gall%20Fer%2C%20Alins%20Lleida",
+     "fuente": "https://gastroranking.es/r/refugi-gall-fer_5224/"
+    },
+    {
+     "nombre": "Hostal Restaurant Noguera",
+     "localidad": "Llavorsí",
+     "destaca": "Cocina catalana de montaña, arroces y carnes",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.4,
+      "opiniones": 482
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Hostal%20Restaurant%20Noguera%2C%20Llavors%C3%AD%20Lleida",
+     "fuente": "https://gastroranking.es/restaurantes/lleida/llavorsi"
+    },
+    {
+     "nombre": "Riberies",
+     "localidad": "Llavorsí",
+     "destaca": "Butifarra y cocina de montaña",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 7.5,
+      "opiniones": 1207
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Riberies%2C%20Llavors%C3%AD%20Lleida",
+     "fuente": "https://gastroranking.es/restaurantes/lleida/llavorsi"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "mesa-de-los-tres-reyes": {
+   "nombre": "Mesa de los Tres Reyes",
+   "comunidades": [
+    "Navarra",
+    "Aragón"
+   ],
+   "provincias": [
+    "Navarra",
+    "Huesca"
+   ],
+   "textoAutor": "En el valle del Roncal podemos encontrar su famoso queso, sus chuletones, su chistorra, la trucha a la navarra, la cuajada y el patxaran casero. En el valle de Ansó comparte con el de roncal su carne vacuna y destaca por las migas de pastor, los guisos de cordero y el requesón.",
+   "zona": "Valles de Roncal y Ansó",
+   "restaurantes": [
+    {
+     "nombre": "Venta de Juan Pinto",
+     "localidad": "Isaba",
+     "destaca": "Migas, cordero y trucha",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.3,
+      "opiniones": 2026
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Venta%20de%20Juan%20Pinto%2C%20Isaba%20Navarra",
+     "fuente": "https://gastroranking.es/restaurantes/navarra/izaba"
+    },
+    {
+     "nombre": "Tapia",
+     "localidad": "Isaba",
+     "destaca": "Cocina casera roncalesa: migas, carne de vacuno",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 1186
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Tapia%2C%20Isaba%20Navarra",
+     "fuente": "https://gastroranking.es/restaurantes/navarra/izaba"
+    },
+    {
+     "nombre": "Borda Chiquin",
+     "localidad": "Ansó",
+     "destaca": "Migas de pastor y chuletas de cordero",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 7.9,
+      "opiniones": 1506
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Borda%20Chiquin%2C%20Ans%C3%B3%20Huesca",
+     "fuente": "https://gastroranking.es/restaurantes/huesca/anso"
+    },
+    {
+     "nombre": "Berari",
+     "localidad": "Ansó",
+     "destaca": "Cocina de autor con producto del valle",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 1457
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Berari%2C%20Ans%C3%B3%20Huesca",
+     "fuente": "https://gastroranking.es/restaurantes/huesca/anso"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "pena-trevinca": {
+   "nombre": "Peña Trevinca",
+   "comunidades": [
+    "Galicia",
+    "Castilla y León"
+   ],
+   "provincias": [
+    "Ourense",
+    "Zamora"
+   ],
+   "textoAutor": "En la zona de Sanabria, destacan los chuletones de la ternera que lleva el nombre de la comarca. Son también típicas las alubias con manitas de cerdo, el caldo sanabrés o caldo de brezas, las setas de sus pinares y, como dulce, las rosquillas a la sartén. En la zona orensana es típico el Botelo, muy similar al cercano Botillo berciano. También es típico la Zorza (carne picada y adobada) y el Raxo (lomo de cerdo). En cuanto al vino, encontramos los Mencia y Godello tan representativos del valle del río Sil.",
+   "zona": "Sanabria",
+   "restaurantes": [
+    {
+     "nombre": "Asador Casa Paca",
+     "localidad": "Puebla de Sanabria",
+     "destaca": "Chuletón de ternera de Sanabria a la brasa",
+     "valoracion": {
+      "fuente": "Sensación Rural (guía)"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Asador%20Casa%20Paca%2C%20Puebla%20de%20Sanabria%20Zamora",
+     "fuente": "https://www.sensacionrural.es/blog/restaurantes-puebla-sanabria/"
+    },
+    {
+     "nombre": "La Posada de las Misas",
+     "localidad": "Puebla de Sanabria",
+     "destaca": "Cocina de producto local; en la Guía Repsol",
+     "valoracion": {
+      "fuente": "Guía Repsol / Turismo Castilla y León"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=La%20Posada%20de%20las%20Misas%2C%20Puebla%20de%20Sanabria%20Zamora",
+     "fuente": "https://www.turismocastillayleon.com/en/services/eat/restaurants/misas"
+    },
+    {
+     "nombre": "Posada de la Puebla de Sanabria",
+     "localidad": "Puebla de Sanabria",
+     "destaca": "Cocina sanabresa tradicional: habones, trucha",
+     "valoracion": {
+      "fuente": "Guía Repsol"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Posada%20de%20la%20Puebla%20de%20Sanabria%2C%20Puebla%20de%20Sanabria%20Zamora",
+     "fuente": "https://www.guiarepsol.com/es/fichas/restaurante/la-posada-de-la-puebla-de-sanabria-326818/"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "el-torreon-caceres": {
+   "nombre": "El Torreón (Calvitero)",
+   "comunidades": [
+    "Extremadura"
+   ],
+   "provincias": [
+    "Cáceres"
+   ],
+   "textoAutor": "Lo más conocido y famoso de Candelario es su chacinería de cerdo ibérico. Durante siglos ha sido el principal sustento económico de esta localidad. Un plato típico son las patatas meneás con tocino.",
+   "zona": "Candelario y Béjar",
+   "restaurantes": [
+    {
+     "nombre": "Restaurante Artesa",
+     "localidad": "Candelario",
+     "destaca": "Cocina tradicional con toque moderno; carne morucha",
+     "valoracion": {
+      "fuente": "Sensación Rural (guía)"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Artesa%2C%20Candelario%20Salamanca",
+     "fuente": "https://www.sensacionrural.es/blog/restaurantes-donde-comer-candelario/"
+    },
+    {
+     "nombre": "Restaurante El Ruedo",
+     "localidad": "Candelario",
+     "destaca": "Patatas revolconas (meneás), chuletón, rabo",
+     "valoracion": {
+      "fuente": "GastroRanking / Sensación Rural"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20El%20Ruedo%2C%20Candelario%20Salamanca",
+     "fuente": "https://gastroranking.es/r/restaurante-el-ruedo_21806/"
+    },
+    {
+     "nombre": "Mesón La Candela",
+     "localidad": "Candelario",
+     "destaca": "Cocina charra y carnes a la brasa",
+     "valoracion": {
+      "fuente": "GastroRanking / Sensación Rural"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20La%20Candela%2C%20Candelario%20Salamanca",
+     "fuente": "https://gastroranking.es/r/meson-la-candela_254729/"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "pico-del-obispo": {
+   "nombre": "Pico del Obispo",
+   "comunidades": [
+    "Región de Murcia"
+   ],
+   "provincias": [
+    "Murcia"
+   ],
+   "textoAutor": "De características similares a toda esta zona de Murcia. Destacando las migas ruleras, el empedrado, los potajes, los andrajos, gurullos, asados de cordero, embutidos de la matanza y el arroz de pollo campero. De dulces son típicas las yemas de Caravaca y los alfajores, dulce de origen árabe, hecho de miel, almendras, avellanas y obleas.",
+   "zona": "Moratalla y Caravaca de la Cruz",
+   "restaurantes": [
+    {
+     "nombre": "Restaurante Sierra de Mazuza",
+     "localidad": "Moratalla",
+     "destaca": "Migas y cocina del Noroeste murciano",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 7.8,
+      "opiniones": 458
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Sierra%20de%20Mazuza%2C%20Moratalla%20Murcia",
+     "fuente": "https://gastroranking.es/r/restaurante-sierra-de-mazuza_5030"
+    },
+    {
+     "nombre": "El Casón de los Reyes",
+     "localidad": "Caravaca de la Cruz",
+     "destaca": "Cocina murciana tradicional",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 3139
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Cas%C3%B3n%20de%20los%20Reyes%2C%20Caravaca%20de%20la%20Cruz%20Murcia",
+     "fuente": "https://gastroranking.es/restaurantes/murcia/caravaca-de-la-cruz/"
+    },
+    {
+     "nombre": "Bar-Restaurante El Progreso",
+     "localidad": "Caravaca de la Cruz",
+     "destaca": "Cocina casera, alcachofas y carnes",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.7,
+      "opiniones": 718
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Bar-Restaurante%20El%20Progreso%2C%20Caravaca%20de%20la%20Cruz%20Murcia",
+     "fuente": "https://gastroranking.es/restaurantes/murcia/caravaca-de-la-cruz/"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "aitxuri": {
+   "nombre": "Aketegui-Aitxuri",
+   "comunidades": [
+    "País Vasco"
+   ],
+   "provincias": [
+    "Guipúzcoa"
+   ],
+   "textoAutor": "Nos encontramos en el corazón de Guipúzcoa. Por lo tanto, la cocina de esta zona forma parte de la cultura y tradición gastronomica vasca, todo un arte de cuidar la materia prima tanto en verduras y legumbres, así como, carnes y pescados.",
+   "zona": "Oñati",
+   "restaurantes": [
+    {
+     "nombre": "Txopekua Jatetxea",
+     "localidad": "Oñati",
+     "destaca": "Cocina vasca: merluza, carnes, revueltos",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 446
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Txopekua%20Jatetxea%2C%20O%C3%B1ati%20Gipuzkoa",
+     "fuente": "https://gastroranking.es/restaurantes/gipuzkoa/onati"
+    },
+    {
+     "nombre": "Zelai Zabal",
+     "localidad": "Oñati",
+     "destaca": "Cocina vasca clásica; recomendado en la Guía Michelin",
+     "valoracion": {
+      "fuente": "Guía Michelin"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Zelai%20Zabal%2C%20O%C3%B1ati%20Gipuzkoa",
+     "fuente": "https://guide.michelin.com/ar/es/pais-vasco/onate/restaurante/zelai-zabal"
+    },
+    {
+     "nombre": "Mauxka Jatetxea",
+     "localidad": "Oñati",
+     "destaca": "Bacalao, bonito y arroces",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.4,
+      "opiniones": 571
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Mauxka%20Jatetxea%2C%20O%C3%B1ati%20Gipuzkoa",
+     "fuente": "https://gastroranking.es/restaurantes/gipuzkoa/onati"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "san-lorenzo": {
+   "nombre": "San Lorenzo",
+   "comunidades": [
+    "La Rioja"
+   ],
+   "provincias": [
+    "La Rioja"
+   ],
+   "textoAutor": "No todo es vino en la Rioja, aunque de aquí venga dada su merecida fama internacional. Su buena huerta hace que el pimiento y su derivado el pimentón estén casi siempre presentes. Como platos más representativos de la región destacaríamos la caldera de caparrones, las patatas a la riojana, las chuletas al sarmiento y el bacalao a la riojana. Ezcaray se ha situado como en un referente gastronómico de toda la región Dispone de varios restaurantes que lo han convertido en parada obligada para degustar y disfrutar de su cocina.",
+   "zona": "Ezcaray",
+   "restaurantes": [
+    {
+     "nombre": "El Portal de Echaurren",
+     "localidad": "Ezcaray",
+     "destaca": "Alta cocina riojana; estrellas Michelin",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 3232
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Portal%20de%20Echaurren%2C%20Ezcaray%20La%20Rioja",
+     "fuente": "https://guide.michelin.com/es/es/la-rioja/ezcaray/restaurante/el-portal"
+    },
+    {
+     "nombre": "Echaurren Tradición",
+     "localidad": "Ezcaray",
+     "destaca": "Cocina riojana tradicional: croquetas, merluza",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 3954
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Echaurren%20Tradici%C3%B3n%2C%20Ezcaray%20La%20Rioja",
+     "fuente": "https://gastroranking.es/restaurantes/la-rioja/ezcaray"
+    },
+    {
+     "nombre": "Casa Masip",
+     "localidad": "Ezcaray",
+     "destaca": "Cocina riojana y pinchos",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 7.9,
+      "opiniones": 2791
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Masip%2C%20Ezcaray%20La%20Rioja",
+     "fuente": "https://gastroranking.es/restaurantes/la-rioja/ezcaray"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "alto-de-las-barracas": {
+   "nombre": "Alto de las Barracas (Cerro Calderón)",
+   "comunidades": [
+    "Comunidad Valenciana",
+    "Aragón"
+   ],
+   "provincias": [
+    "Valencia"
+   ],
+   "textoAutor": "La zona de Teruel es conocida por su trufa negra y su jamón con denominación propia. Como comidas más típicas encontramos el gazpacho del pastor, la caldereta de cordero, las madejas (tripas de cordero). Al igual que en el resto de Aragón, el ternasco es el plato que no falta en ninguna celebración. Las borrajas y el cardo son las verduras más características de la zona. En cuanto a postres destacan las trenzas y los suspiros de amante. Como comidas más típicas de toda la zona de Cuenca, destacamos el Zarajo (preparación conquense de las tripas), el Morteruelo (especie de paté de caza y cerdo), el Ajo Arriero y como postre el Alaju (pasta de miel y almendras cubierta de obleas)",
+   "zona": "Rincón de Ademuz",
+   "restaurantes": [
+    {
+     "nombre": "Bar Pitoches",
+     "localidad": "Ademuz",
+     "destaca": "Menú casero, rabo de toro, foie",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.0,
+      "opiniones": 693
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Bar%20Pitoches%2C%20Ademuz%20Valencia",
+     "fuente": "https://gastroranking.es/r/bar-pitoches_132463/"
+    },
+    {
+     "nombre": "Los Centenares",
+     "localidad": "Castielfabib",
+     "destaca": "Hotel-restaurante con más de 30 años de cocina de la comarca",
+     "valoracion": {
+      "fuente": "Valencia Bonita (Comer Territorio)"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Los%20Centenares%2C%20Castielfabib%20Valencia",
+     "fuente": "https://www.valenciabonita.es/2025/12/16/comer-territorio/"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "pena-vieja": {
+   "nombre": "Peña Vieja",
+   "comunidades": [
+    "Cantabria"
+   ],
+   "provincias": [
+    "Cantabria"
+   ],
+   "textoAutor": "La gastronomía local se basa principalmente en platos de cuchara, contundentes, con bastantes calorías e ingredientes, necesarios para combatir los duros inviernos de esta comunidad. Destaca su afamado cocido lebaniego.\n\nEl valle es rico en abundantes pastos, con lo que la carne de su ganado es de muy buena calidad y también se dan muy bien las verduras y hortalizas. Encontramos por su cercanía a la costa cántabra, buenos pescados, así como, truchas y salmones procedentes del río Deva",
+   "zona": "Liébana (Potes y Fuente Dé)",
+   "restaurantes": [
+    {
+     "nombre": "Asador Llorente",
+     "localidad": "Potes",
+     "destaca": "Cocido lebaniego, quesos y carnes a la brasa",
+     "valoracion": {
+      "fuente": "Guía Repsol"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Asador%20Llorente%2C%20Potes%20Cantabria",
+     "fuente": "https://www.guiarepsol.com/es/fichas/restaurante/asador-llorente-334964/"
+    },
+    {
+     "nombre": "El Cenador del Capitán",
+     "localidad": "Potes",
+     "destaca": "Cocido lebaniego y carne tudanca",
+     "valoracion": {
+      "fuente": "Sensación Rural (guía)"
+     },
+     "web": "https://elcenadordelcapitan.com",
+     "mapa": "https://www.google.com/maps/search/?api=1&query=El%20Cenador%20del%20Capit%C3%A1n%2C%20Potes%20Cantabria",
+     "fuente": "https://www.sensacionrural.es/blog/restaurantes-potes/"
+    },
+    {
+     "nombre": "Casa Cayo",
+     "localidad": "Potes",
+     "destaca": "Cocido, callos y cordero asado; bodega propia",
+     "valoracion": {
+      "fuente": "Sensación Rural (guía)"
+     },
+     "web": "https://casacayo.com",
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Cayo%2C%20Potes%20Cantabria",
+     "fuente": "https://www.sensacionrural.es/blog/restaurantes-potes/"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "torrecerredo": {
+   "nombre": "Torrecerredo",
+   "comunidades": [
+    "Asturias",
+    "Castilla y León"
+   ],
+   "provincias": [
+    "Asturias",
+    "León"
+   ],
+   "textoAutor": "El nombre del Consejo al que pertenece nos evoca a su maravilloso y mundialmente conocido queso. Además de las típicas creaciones culinarias asturianas (Fabada, Pote, Cabrito, Embutidos, etc) y los pescados y mariscos del vecino Cantábrico, ofrece multitud de platos condimentados con su joya gastronómica, el queso.",
+   "zona": "Concejo de Cabrales",
+   "restaurantes": [
+    {
+     "nombre": "Sidrería Casa Niembro",
+     "localidad": "Cabrales",
+     "destaca": "Queso de Cabrales, fabada, cordero",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.9,
+      "opiniones": 2710
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Sidrer%C3%ADa%20Casa%20Niembro%2C%20Cabrales%20Asturias",
+     "fuente": "https://gastroranking.es/restaurantes/asturias/cabrales"
+    },
+    {
+     "nombre": "Bar Restaurante Los Montañeros",
+     "localidad": "Cabrales",
+     "destaca": "Fabada, cachopo y queso de Cabrales",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.4,
+      "opiniones": 1836
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Bar%20Restaurante%20Los%20Monta%C3%B1eros%2C%20Cabrales%20Asturias",
+     "fuente": "https://gastroranking.es/restaurantes/asturias/cabrales"
+    },
+    {
+     "nombre": "Hotel Restaurante Sotres",
+     "localidad": "Sotres",
+     "destaca": "Cocina de montaña en el inicio de la ruta",
+     "valoracion": {
+      "fuente": "Turismo Asturias"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Hotel%20Restaurante%20Sotres%2C%20Sotres%20Asturias",
+     "fuente": "https://www.turismoasturias.es/en/organiza-tu-viaje/donde-comer/hotel-restaurante-sotres"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "teide": {
+   "nombre": "Teide",
+   "comunidades": [
+    "Canarias"
+   ],
+   "provincias": [
+    "Santa Cruz de Tenerife"
+   ],
+   "textoAutor": "La cocina del entorno ofrece papas arrugadas con mojo, conejo en salmorejo, gofio y guisos tradicionales canarios. En La Orotava, los guachinches permiten conocer una cocina casera ligada a los productos de la isla. Los vinos de la denominación de origen Valle de La Orotava acompañan estos platos y reflejan la tradición vitivinícola de sus medianías.",
+   "zona": "La Orotava y Vilaflor",
+   "restaurantes": [
+    {
+     "nombre": "Guachinche El Cubano",
+     "localidad": "La Orotava",
+     "destaca": "Guachinche con vistas al valle, cocina casera y vino del país",
+     "valoracion": {
+      "fuente": "Guachinche Tenerife (guía)"
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Guachinche%20El%20Cubano%2C%20La%20Orotava%20Tenerife",
+     "fuente": "https://guachinchetenerife.com/en/guachinches-en-la-orotava/"
+    },
+    {
+     "nombre": "Casa Pana",
+     "localidad": "Vilaflor de Chasna",
+     "destaca": "Cabra, conejo y papas",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.7,
+      "opiniones": 2261
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Casa%20Pana%2C%20Vilaflor%20de%20Chasna%20Tenerife",
+     "fuente": "https://gastroranking.es/restaurantes/santa-cruz-de-tenerife/vilaflor-de-chasna"
+    },
+    {
+     "nombre": "Tasca Andrés",
+     "localidad": "Vilaflor de Chasna",
+     "destaca": "Carne de cabra, quesos y papas",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 1390
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Tasca%20Andr%C3%A9s%2C%20Vilaflor%20de%20Chasna%20Tenerife",
+     "fuente": "https://gastroranking.es/restaurantes/santa-cruz-de-tenerife/vilaflor-de-chasna"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  },
+  "puig-major": {
+   "nombre": "Puig Major",
+   "comunidades": [
+    "Islas Baleares"
+   ],
+   "provincias": [
+    "Islas Baleares"
+   ],
+   "textoAutor": "La cocina de Sóller y la sierra incluye la sopa mallorquina, el tumbet, el cordero y el cabrito asados, y los caracoles. En Sóller destacan las naranjas y los helados, y en Lluc, los embutidos como la sobrasada. En los dulces, la ensaimada y el gató de almendra; se acompañan con vinos de la isla y hierbas de Mallorca.",
+   "zona": "Sóller y Fornalutx",
+   "restaurantes": [
+    {
+     "nombre": "Restaurant Es Turó",
+     "localidad": "Fornalutx",
+     "destaca": "Frito mallorquín, arroces y tapas",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.7,
+      "opiniones": 1820
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Es%20Tur%C3%B3%2C%20Fornalutx%20Mallorca",
+     "fuente": "https://gastroranking.es/restaurantes/illes-balears/fornalutx"
+    },
+    {
+     "nombre": "Ca N'Antuna",
+     "localidad": "Fornalutx",
+     "destaca": "Cocina mallorquina clásica: cordero, frito",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 7.4,
+      "opiniones": 2682
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Ca%20N%27Antuna%2C%20Fornalutx%20Mallorca",
+     "fuente": "https://gastroranking.es/restaurantes/illes-balears/fornalutx"
+    },
+    {
+     "nombre": "Monumento",
+     "localidad": "Sóller",
+     "destaca": "Porcella, cordero y arroces",
+     "valoracion": {
+      "fuente": "GastroRanking",
+      "nota": 8.8,
+      "opiniones": 1247
+     },
+     "web": null,
+     "mapa": "https://www.google.com/maps/search/?api=1&query=Monumento%2C%20S%C3%B3ller%20Mallorca",
+     "fuente": "https://gastroranking.es/restaurantes/illes-balears/soller"
+    }
+   ],
+   "recomendacionesAutor": [],
+   "alojamientos": []
+  }
+ },
+ "zonaCompartida": {
+  "veleta": "mulhacen",
+  "posets": "aneto",
+  "el-ocejon": "pico-del-lobo"
+ },
+ "comunidades": {
+  "Andalucía": {
+   "picos": [
+    "mulhacen"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Aragón": {
+   "picos": [
+    "aneto",
+    "mesa-de-los-tres-reyes",
+    "alto-de-las-barracas"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Asturias": {
+   "picos": [
+    "torrecerredo"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Canarias": {
+   "picos": [
+    "teide"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Cantabria": {
+   "picos": [
+    "pena-vieja"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Castilla y León": {
+   "picos": [
+    "penalara",
+    "pena-trevinca",
+    "torrecerredo"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Castilla-La Mancha": {
+   "picos": [
+    "pico-del-lobo"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Cataluña": {
+   "picos": [
+    "pica-destats"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Comunidad Valenciana": {
+   "picos": [
+    "alto-de-las-barracas"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Extremadura": {
+   "picos": [
+    "el-torreon-caceres"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Galicia": {
+   "picos": [
+    "pena-trevinca"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Islas Baleares": {
+   "picos": [
+    "puig-major"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "La Rioja": {
+   "picos": [
+    "san-lorenzo"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Madrid": {
+   "picos": [
+    "penalara"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Navarra": {
+   "picos": [
+    "mesa-de-los-tres-reyes"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "País Vasco": {
+   "picos": [
+    "aitxuri"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  },
+  "Región de Murcia": {
+   "picos": [
+    "pico-del-obispo"
+   ],
+   "alojamientos": [],
+   "recomendacionesAutor": []
+  }
+ }
+}

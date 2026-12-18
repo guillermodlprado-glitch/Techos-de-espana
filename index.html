@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Los techos de España</title>
+<meta name="claude:search" content="Web del cuaderno de montaña de un montañero: mapa interactivo de España con los techos de cada comunidad y provincia, fichas ilustradas de cada cumbre, diario de excursiones con su recorrido y perfil, comparativa de alturas y la historia del reto. Estética minimalista de dibujo a línea sobre papel con curvas de nivel, como una camiseta de montaña o una lámina de grabado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<script>try{const t=localStorage.getItem("techos-tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#mapa"><svg viewBox="0 0 40 22" aria-hidden="true"><path d="M1 21 10 8l4 5 8-12 7 10 3-3 7 13"/></svg><span>Techos de España</span></a>
+  <nav id="tabs" aria-label="Secciones">
+   <a href="#mapa" data-v="mapa">Mapa</a>
+   <a href="#cumbres" data-v="cumbres">Cumbres</a>
+   <a href="#excursiones" data-v="excursiones">Excursiones</a>
+   <a href="#alturas" data-v="alturas">Alturas</a>
+   <a href="#reto" data-v="reto">El reto</a>
+  </nav>
+  <button id="theme" class="theme" type="button" aria-label="Cambiar a modo oscuro" title="Modo claro / oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="sun" cx="12" cy="12" r="4.2"/><path class="sun" d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/><path class="moon" d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1Z"/></svg></button>
+ </div>
+</header>
+
+<main>
+<!-- MAPA -->
+<section class="view" id="v-mapa" data-view="mapa" aria-label="Mapa">
+ <div id="explora">
+  <aside id="side">
+   <div class="top">
+    <div class="eyebrow">Un viaje por las cumbres de España</div>
+    <h1>Los techos de España</h1>
+    <p class="lead">El pico más alto de cada comunidad autónoma, los techos provinciales y otras cumbres emblemáticas del cuaderno de Agustín del Prado.</p>
+    <div class="stats">
+     <div><b>17 / 17</b><span>Techos autonómicos</span></div>
+     <div><b id="stHechos">—</b><span>Cumbres coronadas</span></div>
+     <div><b>+41.800 m</b><span>Desnivel</span></div>
+     <div><b>≈ 500 km</b><span>A pie</span></div>
+    </div>
+   </div>
+   <div class="filters" id="mf" role="group" aria-label="Filtrar cumbres del mapa">
+    <button class="chip" data-f="todos" aria-pressed="true">Todas</button>
+    <button class="chip" data-f="autonomico" aria-pressed="false">Autonómicos</button>
+    <button class="chip" data-f="provincial" aria-pressed="false">Provinciales</button>
+    <button class="chip" data-f="emblematico" aria-pressed="false">Emblemáticas</button>
+    <button class="chip" data-f="pendiente" aria-pressed="false">Pendientes</button>
+   </div>
+   <div class="search"><input id="q" type="search" placeholder="Buscar pico, provincia o sierra" aria-label="Buscar en el mapa"></div>
+   <ul id="list" aria-label="Cumbres"></ul>
+  </aside>
+  <div id="mapbox">
+   <svg id="topo" aria-hidden="true"></svg>
+   <div id="loading">Cargando el mapa…</div>
+   <svg id="map" role="img" aria-label="Mapa de España por comunidades con las cumbres"></svg>
+   <div class="crumb" id="crumb" hidden><button id="back">← España</button><span id="crumbName"></span></div>
+   <div class="maptools"><button id="zin" aria-label="Acercar">+</button><button id="zout" aria-label="Alejar">−</button><button id="zreset" aria-label="Ver España entera">⌂</button></div>
+   <div class="legend" aria-hidden="true">
+    <div><svg class="glyph aut" viewBox="-15 -9 30 18"><path d="M-12 6-4-5 0 0 5-8 12 6"/></svg>Techo autonómico</div>
+    <div><svg class="glyph" viewBox="-15 -9 30 18"><path d="M-12 6-4-5 0 0 5-8 12 6"/></svg>Coronado</div>
+    <div><svg class="glyph pend" viewBox="-15 -9 30 18"><path d="M-12 6-4-5 0 0 5-8 12 6"/></svg>Pendiente</div>
+   </div>
+   <div id="peek" hidden></div>
+   <div id="tip"></div>
+  </div>
+ </div>
+</section>
+
+<!-- CUMBRES -->
+<section class="view" id="v-cumbres" data-view="cumbres" aria-label="Cumbres" hidden>
+ <div class="wrap page">
+  <div class="phead">
+   <div><div class="eyebrow">Colección</div><h2>Las cumbres</h2></div>
+   <p class="lead">Cada techo y cada cumbre emblemática del cuaderno, con su dibujo. Toca una para ver su ficha.</p>
+  </div>
+  <div class="toolbar">
+   <div class="filters" id="cf" role="group" aria-label="Filtrar cumbres">
+    <button class="chip" data-f="todos" aria-pressed="true">Todas</button>
+    <button class="chip" data-f="autonomico" aria-pressed="false">Autonómicos</button>
+    <button class="chip" data-f="provincial" aria-pressed="false">Provinciales</button>
+    <button class="chip" data-f="emblematico" aria-pressed="false">Emblemáticas</button>
+    <button class="chip" data-f="pendiente" aria-pressed="false">Pendientes</button>
+   </div>
+   <label class="sel">Comunidad <select id="ccSel"><option value="">Todas</option></select></label>
+   <label class="sel">Orden <select id="ordSel"><option value="alt">Altitud</option><option value="fecha">Fecha de ascensión</option><option value="nombre">Nombre</option><option value="cc">Comunidad</option></select></label>
+  </div>
+  <div id="ccGastro"></div>
+  <div id="cards" class="cards"></div>
+ </div>
+</section>
+
+<!-- FICHA DE PICO -->
+<section class="view" id="v-pico" data-view="pico" aria-label="Ficha de cumbre" hidden></section>
+
+<!-- EXCURSIONES -->
+<section class="view" id="v-excursiones" data-view="excursiones" aria-label="Excursiones" hidden>
+ <div class="wrap page">
+  <div class="phead">
+   <div><div class="eyebrow">Diario de montaña</div><h2>Excursiones</h2></div>
+   <p class="lead">Cada salida con su fecha, desnivel, tiempo y recorrido. Aquí irán entrando también las nuevas excursiones del Garmin.</p>
+  </div>
+  <div class="toolbar">
+   <div class="filters" id="ef" role="group" aria-label="Filtrar excursiones">
+    <button class="chip" data-f="todas" aria-pressed="true">Todas</button>
+    <button class="chip" data-f="alta" aria-pressed="false">Alta exigencia</button>
+    <button class="chip" data-f="esqui" aria-pressed="false">Con esquís</button>
+    <button class="chip" data-f="track" aria-pressed="false">Con recorrido</button>
+   </div>
+   <div class="search inline"><input id="eq" type="search" placeholder="Buscar excursión" aria-label="Buscar excursión"></div>
+  </div>
+  <div id="exStats" class="big small"></div>
+  <div id="exList"></div>
+ </div>
+</section>
+
+<!-- EXCURSIÓN -->
+<section class="view" id="v-exc" data-view="exc" aria-label="Excursión" hidden></section>
+
+<!-- ALTURAS -->
+<section class="view" id="v-alturas" data-view="alturas" aria-label="Comparativa de alturas" hidden>
+ <div class="wrap page">
+  <div class="phead">
+   <div><div class="eyebrow">Lámina</div><h2>Las alturas comparadas</h2></div>
+   <p class="lead">Cada cumbre dibujada desde su relieve real y todas a la misma escala de altura. Las líneas de puntos marcan 1.000, 2.000 y 3.000 metros. Toca una para abrir su ficha.</p>
+  </div>
+  <div class="toolbar">
+   <div class="filters" id="af" role="group" aria-label="Qué cumbres comparar">
+    <button class="chip" data-f="autonomico" aria-pressed="true">Techos autonómicos</button>
+    <button class="chip" data-f="provincial" aria-pressed="false">Techos provinciales</button>
+    <button class="chip" data-f="emblematico" aria-pressed="false">Emblemáticas</button>
+   </div>
+  </div>
+  <div class="plate"><svg id="sky" role="img" aria-label="Comparativa de alturas de las cumbres"></svg></div>
+ </div>
+</section>
+
+<!-- RETO -->
+<section class="view" id="v-reto" data-view="reto" aria-label="El reto" hidden>
+ <div class="wrap page">
+  <div class="grid2">
+   <div>
+    <div class="eyebrow">El reto</div>
+    <h2 style="margin:10px 0 22px">Nacido en el confinamiento</h2>
+    <p>Durante los primeros meses de la pandemia surgió la idea de buscar espacios libres donde huir de aglomeraciones. Así nació el reto, o pasatiempo, de ascender a los picos más altos de cada una de las comunidades autónomas: una forma de juntar el turismo de zonas rurales, la gastronomía del lugar y, por supuesto, la montaña.</p>
+    <p>Toda excursión tiene tres fases, cada una divertida a su manera: la preparación y planificación, la excursión en sí con su alojamiento, marcha y comidas, y la documentación de la que nace este cuaderno. Con el tiempo se sumaron otras cimas emblemáticas de cada comunidad y los techos provinciales.</p>
+    <p>En 2026, con la ascensión al Puig Major, techo de las Islas Baleares, el objetivo inicial quedó cumplido. Pero las ganas de seguir conociendo montañas no terminan aquí: seguiremos descubriendo techos mientras el cuerpo, y en particular las rodillas, aguanten.</p>
+    <p class="quote">«El esfuerzo te lleva, la diversión te mantiene.»</p>
+   </div>
+   <figure class="framed"><img src="img/portada.jpg" alt="Montañero subiendo por una ladera pedregosa hacia la cima"></figure>
+  </div>
+  <div class="big">
+   <div><b class="acc">17</b><span>Techos autonómicos, objetivo cumplido en 2026</span></div>
+   <div><b>37</b><span>Techos provinciales</span></div>
+   <div><b>41.800 m</b><span>De desnivel positivo acumulado</span></div>
+   <div><b>500 km</b><span>Por senderos de media y alta montaña</span></div>
+  </div>
+  <h3 class="sec">Ascensiones por año</h3>
+  <div id="years"></div>
+  <h3 class="sec">Listado de techos</h3>
+  <div id="tabla" class="scroll"></div>
+  <h3 class="sec">Compañeros de aventuras</h3>
+  <p class="muted">Todo mi agradecimiento. Sin su compañía el viaje no hubiera existido.</p>
+  <ul class="comp" id="comp"></ul>
+ </div>
+</section>
+</main>
+
+<div id="lightbox" hidden><button class="close" id="lbClose" aria-label="Cerrar">×</button><button class="lbnav" id="lbPrev" aria-label="Anterior">‹</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button class="lbnav" id="lbNext" aria-label="Siguiente">›</button></div>
+
+<footer><div class="wrap">
+ <div><svg viewBox="0 0 180 50" aria-hidden="true"><path d="M1 49 22 24l9 9 18-26 13 17 9-8 16 20 10-12 12 14 19-30 13 18 8-6 30 29"/></svg>
+ <p class="ft">Un viaje por las cumbres de España</p>
+ <p class="muted small">Agustín del Prado · Actualización 2026</p></div>
+ <p class="muted" style="max-width:40ch">Mientras el cuerpo aguante y las ganas sigan, siempre nos quedarán techos y montañas que disfrutar.</p>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-composite-projections@1.4.0/d3-composite-projections.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

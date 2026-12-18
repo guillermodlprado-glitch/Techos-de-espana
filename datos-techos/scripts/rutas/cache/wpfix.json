@@ -1,0 +1,476 @@
+{
+"penalara-0|0": [
+40.8232691,
+-3.9624345,
+"Puerto de Cotos, Real Sitio de San Ildefonso, Segovia, Casti",
+"mountain_pass/yes"
+],
+"penalara-0|1": [
+40.8386419,
+-3.9711066,
+"Dos Hermanas, Valsaín, Real Sitio de San Ildefonso, Segovia,",
+"place/locality"
+],
+"penalara-0|3": [
+40.8551213,
+-3.9523288,
+"Risco de los Claveles, Real Sitio de San Ildefonso, Segovia,",
+"natural/peak"
+],
+"penalara-0|4": [
+40.8604396,
+-3.9476064,
+"Laguna de los Pájaros, Sexmo de Lozoya, Comunidad de Ciudad ",
+"natural/water"
+],
+"penalara-0|5": [
+40.8398616,
+-3.9573786,
+"Laguna Grande de Peñalara, Sexmo de Lozoya, Comunidad de Ciu",
+"water/lake"
+],
+"penalara-1|1": [
+40.8600848,
+-3.9653564,
+"Majada Aranguez, Valsaín, Real Sitio de San Ildefonso, Segov",
+"place/locality"
+],
+"penalara-1|5": [
+40.8734431,
+-3.9473609,
+"Alto de los Neveros, Real Sitio de San Ildefonso, Segovia, C",
+"natural/peak"
+],
+"aneto-0|0": [
+42.6809441,
+0.6546596,
+"La Besurta, Benasque, Ribagorza, Huesca, Aragón, España",
+"place/locality"
+],
+"aneto-0|1": [
+42.6693164,
+0.6508216,
+"Refugio de la Renclusa, Camino de Antonio, Benasque, Ribagor",
+"tourism/alpine_hut"
+],
+"aneto-0|2": [
+42.6544434,
+0.6466625,
+"Portillón Superior, Benasque, Ribagorza, Huesca, Aragón, Esp",
+"natural/saddle"
+],
+"aneto-0|3": [
+42.6340837,
+0.6530535,
+"Collado de Coronas, Benasque, Ribagorza, Huesca, Aragón, 224",
+"natural/saddle"
+],
+"aneto-1|1": [
+42.6191374,
+0.6299531,
+"Ibonet de Coronas, Benasque, Ribagorza, Huesca, Aragón, 2248",
+"place/locality"
+],
+"aneto-1|2": [
+42.6283308,
+0.6403057,
+"Ibones de Coronas, Benasque, Ribagorza, Huesca, Aragón, 2248",
+"place/locality"
+],
+"mulhacen-0|0": [
+36.969132,
+-3.3339082,
+"Hoya del Portillo, Bubión, Comarca de la Alpujarra Granadina",
+"place/locality"
+],
+"mulhacen-0|1": [
+37.0275508,
+-3.323652,
+"Refugio Poqueira, Carretera Antigua GR-411 de Capileira al V",
+"tourism/alpine_hut"
+],
+"mulhacen-0|3": [
+37.0442468,
+-3.3120776,
+"Mulhacén II, Capileira, Comarca de la Alpujarra Granadina, G",
+"natural/peak"
+],
+"mulhacen-0|5": [
+37.0546375,
+-3.3293898,
+"Laguna de la Caldera, Capileira, Comarca de la Alpujarra Gra",
+"natural/water"
+],
+"pico-del-lobo-0|0": [
+41.2044044,
+-3.472014,
+"La Pinilla, Comunidad de Villa y Tierra de Sepúlveda, Cerezo",
+"place/hamlet"
+],
+"pico-del-lobo-0|1": [
+41.2021607,
+-3.4537737,
+"Cerro del Aventadero, El Cardoso de la Sierra, Guadalajara, ",
+"natural/peak"
+],
+"pica-destats-0|0": [
+42.6187662,
+1.3900892,
+"Pla de Boet, Alins, Pallars Sobirà, Lleida, Catalunya, 25574",
+"place/locality"
+],
+"pica-destats-0|1": [
+42.6251157,
+1.3879408,
+"Refugi de Vallferrera, Carretera de la Vall Ferrera, Alins, ",
+"tourism/alpine_hut"
+],
+"pica-destats-0|2": [
+42.6505994,
+1.3831637,
+"Estany de Sotllo, Alins, Pallars Sobirà, Lleida, Catalunya, ",
+"water/lake"
+],
+"pica-destats-0|3": [
+42.6575268,
+1.3901358,
+"Estany d'Estats, Alins, Pallars Sobirà, Lleida, Catalunya, E",
+"water/lake"
+],
+"pica-destats-0|4": [
+42.6687706,
+1.3918653,
+"Port de Sotllo / Port de Sullo, Alins, Pallars Sobirà, Lleid",
+"mountain_pass/yes"
+],
+"pica-destats-0|5": [
+42.6714,
+1.39975,
+"Col de la Coumette, Auzat, Foix, Ariège, Occitanie, France m",
+"natural/saddle"
+],
+"mesa-de-los-tres-reyes-0|0": [
+42.8982642,
+-0.7994859,
+"Refugio de Linza, Senda de Linza a Petrechema, Ansó, La Jace",
+"tourism/alpine_hut"
+],
+"mesa-de-los-tres-reyes-0|1": [
+42.9138568,
+-0.7761044,
+"Paquiza Linzola, Ansó, La Jacetania, Huesca, Aragón, España",
+"natural/peak"
+],
+"pena-trevinca-0|0": [
+42.1744529,
+-6.7297,
+"Laguna de los Peces, Galende, Zamora, Castilla y León, Españ",
+"natural/water"
+],
+"pena-trevinca-0|1": [
+42.2238315,
+-6.7326883,
+"Alto de Riopedro, Encinedo, León, Castilla y León, España",
+"place/locality"
+],
+"pena-trevinca-0|2": [
+42.2086391,
+-6.7616598,
+"Refugio de la Majada de Trefacio, Sendero Laguna de los Pece",
+"tourism/alpine_hut"
+],
+"el-torreon-caceres-0|0": [
+40.3339969,
+-5.7391972,
+"El Travieso, Candelario, Salamanca, Castilla y León, 37710, ",
+"place/locality"
+],
+"el-torreon-caceres-0|2": [
+40.2928947,
+-5.7390298,
+"Paso del Diablo, Tornavacas, Cáceres, Extremadura, 10611, Es",
+"natural/saddle"
+],
+"pico-del-obispo-0|0": [
+38.0808634,
+-2.2108921,
+"Inazares, Moratalla, Noroeste, Región de Murcia, España",
+"place/hamlet"
+],
+"pico-del-obispo-0|1": [
+38.0976847,
+-2.2897914,
+"Majal de la Sima, Nerpio, Albacete, Castilla-La Mancha, Espa",
+"place/locality"
+],
+"aitxuri-0|0": [
+42.9791292,
+-2.3990537,
+"Arantzazu, Oñati, Gipuzkoa, Euskadi, 20567, España",
+"place/hamlet"
+],
+"aitxuri-0|1": [
+42.96317,
+-2.3649305,
+"Elorrola, Oñati, Gipuzkoa, Euskadi, 20567, España",
+"place/locality"
+],
+"aitxuri-0|2": [
+42.9617002,
+-2.3547156,
+"Urbia, Gipuzkoa, Euskadi, 20567, España",
+"place/locality"
+],
+"san-lorenzo-0|0": [
+42.2525462,
+-2.9693047,
+"Estación de esquí de Valdezcaray, Esquí, Ezcaray, La Rioja, ",
+"leisure/sports_centre"
+],
+"san-lorenzo-0|1": [
+42.2494333,
+-2.979337,
+"Colocobia, Ezcaray, La Rioja, España",
+"natural/peak"
+],
+"alto-de-las-barracas-0|1": [
+40.0716966,
+-1.1050894,
+"Pino Vicente, Barranco de la Hoz, Puebla de San Miguel, El R",
+"natural/tree"
+],
+"alto-de-las-barracas-0|3": [
+40.0712483,
+-1.0827492,
+"Collado del Buey, Puebla de San Miguel, El Rincón de Ademuz,",
+"natural/saddle"
+],
+"pena-vieja-0|0": [
+43.1535172,
+-4.8057396,
+"Mirador de El Cable, Senda Hachero, Fuente Dé, Camaleño, Can",
+"tourism/viewpoint"
+],
+"pena-vieja-0|2": [
+43.1772902,
+-4.816212,
+"Collado de la Canalona, Camaleño, Cantabria, 39588, España",
+"natural/saddle"
+],
+"torrecerredo-0|0": [
+43.2326157,
+-4.786934,
+"Collado de Pandébano, Bulnes, Cabrales, Asturias / Asturies,",
+"natural/saddle"
+],
+"torrecerredo-0|1": [
+43.2027154,
+-4.8212767,
+"Refugio de Urriellu, La Terenosa-Urriellu, Bulnes, Cabrales,",
+"tourism/alpine_hut"
+],
+"torrecerredo-0|2": [
+43.2067405,
+-4.8326076,
+"Brecha de los Cazadores, Bulnes, Cabrales, Asturias / Asturi",
+"natural/saddle"
+],
+"torrecerredo-0|3": [
+43.2091125,
+-4.8389255,
+"Horcada Arenera, Bulnes, Cabrales, Asturias / Asturies, 3355",
+"natural/saddle"
+],
+"teide-0|0": [
+28.2689588,
+-16.6140374,
+"Montaña Blanca, La Orotava, Santa Cruz de Tenerife, Islas Ca",
+"natural/peak"
+],
+"teide-0|1": [
+28.2741403,
+-16.6293854,
+"Refugio de Altavista, Ruta Mirador de la Fortaleza, La Orota",
+"amenity/shelter"
+],
+"teide-0|2": [
+28.2736906,
+-16.6389804,
+"La Rambleta, La Orotava, Santa Cruz de Tenerife, Islas Canar",
+"place/locality"
+],
+"puig-major-0|1": [
+39.7972621,
+2.7821137,
+"Cases de Neu, coma de n'Arbona, Fornalutx, Serra de Tramunta",
+"tourism/attraction"
+],
+"el-chullo-0|0": [
+37.1133625,
+-3.0298565,
+"Puerto de la Ragua, Ferreira, Comarca de Guadix, Granada, An",
+"mountain_pass/yes"
+],
+"el-torreon-cadiz-0|0": [
+36.765671,
+-5.4225115,
+"El Torreón, Grazalema, Sierra de Cádiz, Cádiz, Andalucía, 11",
+"natural/peak"
+],
+"pico-de-las-nieves-0|0": [
+27.9665465,
+-15.5849665,
+"Llanos de la Pez, Tejeda, Las Palmas, Islas Canarias, 35369,",
+"place/neighbourhood"
+],
+"las-cabras-0|0": [
+38.04706,
+-2.4034656,
+"Fuente de la Carrasca, Nerpio, Albacete, Castilla-La Mancha,",
+"place/hamlet"
+],
+"cerro-mogorrita-0|0": [
+40.339211,
+-1.7445133,
+"Cerro Cubillo, Cuenca, Castilla-La Mancha, España",
+"natural/peak"
+],
+"rocigalgo-0|0": [
+39.5956919,
+-4.6609759,
+"Las Becerras, Los Navalucillos, Toledo, Castilla-La Mancha, ",
+"place/locality"
+],
+"almanzor-0|0": [
+40.2751287,
+-5.23238,
+"La Plataforma de Gredos, San Juan de Gredos, Ávila, Castilla",
+"place/locality"
+],
+"almanzor-0|1": [
+40.2506428,
+-5.2798395,
+"Refugio Laguna Grande, Ávila, Zapardiel de la Ribera, Ávila,",
+"tourism/alpine_hut"
+],
+"almanzor-0|2": [
+40.2455931,
+-5.2978338,
+"Portilla del Crampón, Candeleda, Ávila, Castilla y León, 056",
+"natural/saddle"
+],
+"san-millan-0|0": [
+42.282228,
+-3.2063485,
+"Zárcia, Santa Cruz del Valle Urbión, Burgos, Castilla y León",
+"place/locality"
+],
+"pena-prieta-sur-0|0": [
+42.9708161,
+-4.757185,
+"Cardaño de Arriba, Velilla del Río Carrión, Palencia, Castil",
+"place/hamlet"
+],
+"pena-prieta-sur-0|1": [
+43.0107929,
+-4.7517931,
+"Las Lomas, Velilla del Río Carrión, Palencia, Castilla y Leó",
+"place/locality"
+],
+"pena-prieta-sur-0|2": [
+43.0210177,
+-4.7378289,
+"Mojón de las Tres Provincias, Boca de Huérgano, León, Castil",
+"natural/peak"
+],
+"tentudia-0|0": [
+38.0541717,
+-6.3385507,
+"Monasterio de Tentudía, BA-039, Calera de León, Badajoz, Ext",
+"amenity/place_of_worship"
+],
+"la-maliciosa-0|0": [
+40.752455,
+-3.9936722,
+"La Barranca, Navacerrada, Comunidad de Madrid, 28491, España",
+"place/locality"
+],
+"cabezas-de-hierro-0|0": [
+40.788913,
+-4.0035848,
+"Puerto de Navacerrada, Real Sitio de San Ildefonso, Segovia,",
+"mountain_pass/yes"
+],
+"cabezas-de-hierro-0|1": [
+40.7846948,
+-3.9797477,
+"Alto de las Guarramillas (Bola del Mundo), Real Sitio de San",
+"natural/peak"
+],
+"valdemartin-0|1": [
+40.7846948,
+-3.9797477,
+"Alto de las Guarramillas (Bola del Mundo), Real Sitio de San",
+"natural/peak"
+],
+"posets-0|0": [
+42.6156003,
+0.4596004,
+"Tuca Espigantosa, Ribagorza, Huesca, Aragón, 22468, España",
+"natural/peak"
+],
+"posets-0|1": [
+42.6274564,
+0.4573889,
+"Refugio Ángel Orús, Palanca, Sahún, Ribagorza, Huesca, Aragó",
+"tourism/alpine_hut"
+],
+"monte-perdido-0|0": [
+42.6492328,
+-0.0597318,
+"Pradera de Ordesa, Torla-Ordesa, Sobrarbe, Huesca, Aragón, 2",
+"place/locality"
+],
+"monte-perdido-0|3": [
+42.6633063,
+0.0149746,
+"Refugio de Goriz, Camino Brecha Rolando, Fanlo, Sobrarbe, Hu",
+"tourism/alpine_hut"
+],
+"vignemale-0|0": [
+42.771362,
+-0.1432096,
+"Glacier d'Ossoue, Gavarnie, Gavarnie-Gèdre, Argelès-Gazost, ",
+"natural/glacier"
+],
+"vignemale-0|1": [
+42.7793994,
+-0.1241463,
+"Refuge de Bayssellance, Nouveau sentier du lac de Labas, Cau",
+"tourism/alpine_hut"
+],
+"veleta-0|1": [
+37.0937723,
+-3.3862896,
+"Hoya de la Mora, Monachil, Comarca de la Vega de Granada, Gr",
+"place/locality"
+],
+"montarto-0|1": [
+42.6347143,
+0.8546504,
+"Refugi de la Restanca, Camin deth Montardo, Naut Aran, Val d",
+"tourism/alpine_hut"
+],
+"el-teleno-0|0": [
+42.3784787,
+-6.3335035,
+"Filiel, Lucillo, León, Castilla y León, 24723, España",
+"place/hamlet"
+],
+"roque-de-los-muchachos-0|0": [
+28.7591147,
+-17.8566531,
+"Morro de la Cebolla, Barlovento, Santa Cruz de Tenerife, Isl",
+"place/locality"
+]
+}

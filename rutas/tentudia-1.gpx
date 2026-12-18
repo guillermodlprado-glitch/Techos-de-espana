@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Techos de España (recorrido aproximado)" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ascensión</name><desc>Recorrido aproximado, no es un track GPS. Confianza: media.</desc></metadata>
+<wpt lat="38.054172" lon="-6.338551"><name>Monasterio de Tentudía</name><type>inicio</type></wpt>
+<wpt lat="38.054200" lon="-6.338400"><name>Cerro de Tentudía</name><type>cima</type></wpt>
+<trk><name>Ascensión</name><trkseg>
+<trkpt lat="38.054172" lon="-6.338551"><ele>1098</ele></trkpt>
+<trkpt lat="38.054187" lon="-6.338778"><ele>1098</ele></trkpt>
+<trkpt lat="38.054192" lon="-6.338862"><ele>1098</ele></trkpt>
+<trkpt lat="38.054127" lon="-6.338864"><ele>1098</ele></trkpt>
+<trkpt lat="38.054014" lon="-6.338828"><ele>1097</ele></trkpt>
+<trkpt lat="38.053921" lon="-6.338695"><ele>1098</ele></trkpt>
+<trkpt lat="38.053896" lon="-6.338561"><ele>1098</ele></trkpt>
+<trkpt lat="38.053953" lon="-6.338344"><ele>1098</ele></trkpt>
+<trkpt lat="38.053969" lon="-6.338281"><ele>1098</ele></trkpt>
+<trkpt lat="38.054100" lon="-6.338162"><ele>1098</ele></trkpt>
+<trkpt lat="38.053969" lon="-6.338281"><ele>1098</ele></trkpt>
+<trkpt lat="38.053953" lon="-6.338344"><ele>1098</ele></trkpt>
+<trkpt lat="38.053896" lon="-6.338561"><ele>1098</ele></trkpt>
+<trkpt lat="38.053921" lon="-6.338695"><ele>1098</ele></trkpt>
+<trkpt lat="38.054014" lon="-6.338828"><ele>1097</ele></trkpt>
+<trkpt lat="38.054127" lon="-6.338864"><ele>1098</ele></trkpt>
+<trkpt lat="38.054192" lon="-6.338862"><ele>1098</ele></trkpt>
+<trkpt lat="38.054187" lon="-6.338778"><ele>1098</ele></trkpt>
+<trkpt lat="38.054172" lon="-6.338551"><ele>1098</ele></trkpt>
+</trkseg></trk></gpx>
