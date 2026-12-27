@@ -28,7 +28,7 @@ for (const [c, [, al]] of Object.entries(CCAA)) al.forEach(a => aliasToCode[a] =
 const codeOf = name => aliasToCode[norm(name)] || null;
 const ccName = d => d.cc ? CCAA[d.cc][0] : (d.comunidad || '');
 
-const COMPANEROS = ['Myriam', 'Jorge', 'Guillermo', 'María', 'Javier', 'Patti', 'Carlos', 'Paco V.', 'Manolo', 'Sonsoles E.', 'Miguel', 'Germán', 'Juan', 'Carlos Javier', 'Ángel Luís', 'Cristóbal', 'Paco B.', 'Nicky', 'Alberto', 'Mercedes', 'Isa', 'Iñigo', 'Irene', 'Iván', 'Pedro', 'Puri', 'Mamen', 'Piti', 'Sonsoles M.G.', 'Susana', 'Arturo', 'Josep', 'Juanrra', 'Miguel Ángel', 'José Antonio', 'Juan Carlos', 'José Mª', 'Carlos', 'Jesús', 'Ángela'];
+const COMPANEROS = ['Myriam', 'Jorge', 'Guillermo', 'María', 'Javier', 'Patti', 'Carlos', 'Paco V.', 'Manolo', 'Sonsoles E.', 'Miguel', 'Germán', 'Juan', 'Carlos Javier', 'Ángel Luís', 'Cristóbal', 'Paco B.', 'Nicky', 'Alberto', 'Mercedes', 'Isa', 'Iñigo', 'Irene', 'Iván', 'Pedro', 'Puri', 'Mamen', 'Piti', 'Sonsoles M.G.', 'Susana', 'Arturo', 'Josep', 'Juanrra', 'Miguel Ángel', 'José Antonio', 'Juan Carlos', 'José Mª', 'Carlos', 'Jesús', 'Ángela', 'Turbón'];
 const TIPO = {autonomico: 'Techo autonómico', provincial: 'Techo provincial', emblematico: 'Cumbre emblemática'};
 
 // ---------- Dibujo a línea ----------
